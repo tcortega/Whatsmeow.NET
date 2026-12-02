@@ -116,32 +116,33 @@ namespace Whatsmeow.Protocol.V1 {
             "Q0VJUFRfVFlQRV9QTEFZRUQQBhIcChhSRUNFSVBUX1RZUEVfUExBWUVEX1NF",
             "TEYQBxIdChlSRUNFSVBUX1RZUEVfU0VSVkVSX0VSUk9SEAgSGQoVUkVDRUlQ",
             "VF9UWVBFX0lOQUNUSVZFEAkSGQoVUkVDRUlQVF9UWVBFX1BFRVJfTVNHEAoS",
-            "HQoZUkVDRUlQVF9UWVBFX0hJU1RPUllfU1lOQxALKlMKD1VuYXZhaWxhYmxl",
+            "HQoZUkVDRUlQVF9UWVBFX0hJU1RPUllfU1lOQxALKnUKD1VuYXZhaWxhYmxl",
             "VHlwZRIgChxVTkFWQUlMQUJMRV9UWVBFX1VOU1BFQ0lGSUVEEAASHgoaVU5B",
-            "VkFJTEFCTEVfVFlQRV9WSUVXX09OQ0UQASr6AgoPSGlzdG9yeVN5bmNUeXBl",
-            "EiEKHUhJU1RPUllfU1lOQ19UWVBFX1VOU1BFQ0lGSUVEEAASJwojSElTVE9S",
-            "WV9TWU5DX1RZUEVfSU5JVElBTF9CT09UU1RSQVAQARInCiNISVNUT1JZX1NZ",
-            "TkNfVFlQRV9JTklUSUFMX1NUQVRVU19WMxACEhoKFkhJU1RPUllfU1lOQ19U",
-            "WVBFX0ZVTEwQAxIcChhISVNUT1JZX1NZTkNfVFlQRV9SRUNFTlQQBBIfChtI",
-            "SVNUT1JZX1NZTkNfVFlQRV9QVVNIX05BTUUQBRInCiNISVNUT1JZX1NZTkNf",
-            "VFlQRV9OT05fQkxPQ0tJTkdfREFUQRAGEh8KG0hJU1RPUllfU1lOQ19UWVBF",
-            "X09OX0RFTUFORBAHEiAKHEhJU1RPUllfU1lOQ19UWVBFX05PX0hJU1RPUlkQ",
-            "CBIrCidISVNUT1JZX1NZTkNfVFlQRV9NRVNTQUdFX0FDQ0VTU19TVEFUVVMQ",
-            "CSqkAQoSSGlzdG9yeVN5bmNGYWlsdXJlEiQKIEhJU1RPUllfU1lOQ19GQUlM",
-            "VVJFX1VOU1BFQ0lGSUVEEAASIAocSElTVE9SWV9TWU5DX0ZBSUxVUkVfRVhQ",
-            "SVJFRBABEiAKHEhJU1RPUllfU1lOQ19GQUlMVVJFX0lOVkFMSUQQAhIkCiBI",
-            "SVNUT1JZX1NZTkNfRkFJTFVSRV9VTkFWQUlMQUJMRRADMqkCCgxFdmVudFNl",
-            "cnZpY2USVwoMU3RyZWFtRXZlbnRzEiEud2hhdHNtZW93LnYxLlN0cmVhbUV2",
-            "ZW50c1JlcXVlc3QaIi53aGF0c21lb3cudjEuU3RyZWFtRXZlbnRzUmVzcG9u",
-            "c2UwARJMCglBY2tFdmVudHMSHi53aGF0c21lb3cudjEuQWNrRXZlbnRzUmVx",
-            "dWVzdBofLndoYXRzbWVvdy52MS5BY2tFdmVudHNSZXNwb25zZRJyChVTdHJl",
-            "YW1FcGhlbWVyYWxFdmVudHMSKi53aGF0c21lb3cudjEuU3RyZWFtRXBoZW1l",
-            "cmFsRXZlbnRzUmVxdWVzdBorLndoYXRzbWVvdy52MS5TdHJlYW1FcGhlbWVy",
-            "YWxFdmVudHNSZXNwb25zZTABQsEBChBjb20ud2hhdHNtZW93LnYxQgtFdmVu",
-            "dHNQcm90b1ABWkZnaXRodWIuY29tL3Rjb3J0ZWdhL1doYXRzbWVvdy5ORVQv",
-            "c2lkZWNhci9nZW4vd2hhdHNtZW93L3YxO3doYXRzbWVvd3YxogIDV1hYqgIV",
-            "V2hhdHNtZW93LlByb3RvY29sLlYxygIMV2hhdHNtZW93XFYx4gIYV2hhdHNt",
-            "ZW93XFYxXEdQQk1ldGFkYXRh6gINV2hhdHNtZW93OjpWMWIGcHJvdG8z"));
+            "VkFJTEFCTEVfVFlQRV9WSUVXX09OQ0UQARIgChxVTkFWQUlMQUJMRV9UWVBF",
+            "X1NFTkRFUl9EUk9QEAIq+gIKD0hpc3RvcnlTeW5jVHlwZRIhCh1ISVNUT1JZ",
+            "X1NZTkNfVFlQRV9VTlNQRUNJRklFRBAAEicKI0hJU1RPUllfU1lOQ19UWVBF",
+            "X0lOSVRJQUxfQk9PVFNUUkFQEAESJwojSElTVE9SWV9TWU5DX1RZUEVfSU5J",
+            "VElBTF9TVEFUVVNfVjMQAhIaChZISVNUT1JZX1NZTkNfVFlQRV9GVUxMEAMS",
+            "HAoYSElTVE9SWV9TWU5DX1RZUEVfUkVDRU5UEAQSHwobSElTVE9SWV9TWU5D",
+            "X1RZUEVfUFVTSF9OQU1FEAUSJwojSElTVE9SWV9TWU5DX1RZUEVfTk9OX0JM",
+            "T0NLSU5HX0RBVEEQBhIfChtISVNUT1JZX1NZTkNfVFlQRV9PTl9ERU1BTkQQ",
+            "BxIgChxISVNUT1JZX1NZTkNfVFlQRV9OT19ISVNUT1JZEAgSKwonSElTVE9S",
+            "WV9TWU5DX1RZUEVfTUVTU0FHRV9BQ0NFU1NfU1RBVFVTEAkqpAEKEkhpc3Rv",
+            "cnlTeW5jRmFpbHVyZRIkCiBISVNUT1JZX1NZTkNfRkFJTFVSRV9VTlNQRUNJ",
+            "RklFRBAAEiAKHEhJU1RPUllfU1lOQ19GQUlMVVJFX0VYUElSRUQQARIgChxI",
+            "SVNUT1JZX1NZTkNfRkFJTFVSRV9JTlZBTElEEAISJAogSElTVE9SWV9TWU5D",
+            "X0ZBSUxVUkVfVU5BVkFJTEFCTEUQAzKpAgoMRXZlbnRTZXJ2aWNlElcKDFN0",
+            "cmVhbUV2ZW50cxIhLndoYXRzbWVvdy52MS5TdHJlYW1FdmVudHNSZXF1ZXN0",
+            "GiIud2hhdHNtZW93LnYxLlN0cmVhbUV2ZW50c1Jlc3BvbnNlMAESTAoJQWNr",
+            "RXZlbnRzEh4ud2hhdHNtZW93LnYxLkFja0V2ZW50c1JlcXVlc3QaHy53aGF0",
+            "c21lb3cudjEuQWNrRXZlbnRzUmVzcG9uc2UScgoVU3RyZWFtRXBoZW1lcmFs",
+            "RXZlbnRzEioud2hhdHNtZW93LnYxLlN0cmVhbUVwaGVtZXJhbEV2ZW50c1Jl",
+            "cXVlc3QaKy53aGF0c21lb3cudjEuU3RyZWFtRXBoZW1lcmFsRXZlbnRzUmVz",
+            "cG9uc2UwAULBAQoQY29tLndoYXRzbWVvdy52MUILRXZlbnRzUHJvdG9QAVpG",
+            "Z2l0aHViLmNvbS90Y29ydGVnYS9XaGF0c21lb3cuTkVUL3NpZGVjYXIvZ2Vu",
+            "L3doYXRzbWVvdy92MTt3aGF0c21lb3d2MaICA1dYWKoCFVdoYXRzbWVvdy5Q",
+            "cm90b2NvbC5WMcoCDFdoYXRzbWVvd1xWMeICGFdoYXRzbWVvd1xWMVxHUEJN",
+            "ZXRhZGF0YeoCDVdoYXRzbWVvdzo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Whatsmeow.Proto.WAWebProtobufsE2E.WAWebProtobufsE2EReflection.Descriptor, global::Whatsmeow.Protocol.V1.ChatstateReflection.Descriptor, global::Whatsmeow.Protocol.V1.ContactReflection.Descriptor, global::Whatsmeow.Protocol.V1.GroupReflection.Descriptor, global::Whatsmeow.Protocol.V1.MediaReflection.Descriptor, global::Whatsmeow.Protocol.V1.PresenceReflection.Descriptor, global::Whatsmeow.Protocol.V1.SessionReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Whatsmeow.Protocol.V1.ReceiptType), typeof(global::Whatsmeow.Protocol.V1.UnavailableType), typeof(global::Whatsmeow.Protocol.V1.HistorySyncType), typeof(global::Whatsmeow.Protocol.V1.HistorySyncFailure), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -233,10 +234,15 @@ namespace Whatsmeow.Protocol.V1 {
     /// </summary>
     [pbr::OriginalName("UNAVAILABLE_TYPE_UNSPECIFIED")] Unspecified = 0,
     /// <summary>
-    /// A view-once message. whatsmeow asks the phone for it (message.go:333-336) and dispatches an answer as a normal
-    /// message (message.go:891-898); whether the phone answers for a view-once is unknown, #36 checks it live.
+    /// A view-once message. whatsmeow does not ask the phone for it (message.go:318-320), so no copy that decrypts is
+    /// expected.
     /// </summary>
     [pbr::OriginalName("UNAVAILABLE_TYPE_VIEW_ONCE")] ViewOnce = 1,
+    /// <summary>
+    /// A message its sender dropped (`sender_drop`). whatsmeow does not ask the phone for it either (message.go:318-320);
+    /// what makes a sender drop one is unknown.
+    /// </summary>
+    [pbr::OriginalName("UNAVAILABLE_TYPE_SENDER_DROP")] SenderDrop = 2,
   }
 
   /// <summary>
@@ -1093,8 +1099,9 @@ namespace Whatsmeow.Protocol.V1 {
     public const int MessageFieldNumber = 2;
     private global::Whatsmeow.Proto.WAWebProtobufsE2E.Message message_;
     /// <summary>
-    /// The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, edit and similar wrappers removed). Unset
-    /// for a history poll's vote, which history carries decrypted on its poll, not as a message (poll_vote).
+    /// The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, spoiler, edit and similar wrappers
+    /// removed). Unset for a history poll's vote, which history carries decrypted on its poll, not as a message
+    /// (poll_vote).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

@@ -180,6 +180,7 @@ internal static class EventMapping
 		type switch
 		{
 			Protocol.V1.UnavailableType.ViewOnce => UnavailableType.ViewOnce,
+			Protocol.V1.UnavailableType.SenderDrop => UnavailableType.SenderDrop,
 			Protocol.V1.UnavailableType.Unspecified => UnavailableType.Unknown,
 			_ => UnavailableType.Unknown,
 		};

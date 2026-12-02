@@ -425,7 +425,7 @@ public sealed class MediaMessageTests(FakeSidecar fixture)
 	}
 
 	[Fact(Timeout = Timeout)]
-	public async Task Receive_AViewOnceArrivingUnavailable_IsUndecryptableMarkedUnavailableViewOnce()
+	public async Task Receive_AMessageArrivingUnavailable_IsUndecryptableMarkedWithItsType()
 	{
 		var ct = TestContext.Current.CancellationToken;
 		const string Session = "media-messages-unavailable";
@@ -433,7 +433,7 @@ public sealed class MediaMessageTests(FakeSidecar fixture)
 		using var received = new Received<UndecryptableMessageReceived>(client);
 		await ConnectAsync(client, ct);
 
-		foreach (var (id, type) in new[] { ("U1", "view_once"), ("U2", ""), ("U3", "a type whatsmeow does not name") })
+		foreach (var (id, type) in new[] { ("U1", "view_once"), ("U2", ""), ("U3", "a type whatsmeow does not name"), ("U4", "sender_drop") })
 		{
 			_ = await fixture.Fake.DeliverUndecryptableMessageAsync(
 				new DeliverUndecryptableMessageRequest
@@ -465,8 +465,9 @@ public sealed class MediaMessageTests(FakeSidecar fixture)
 				expected,
 				expected with { Id = MessageId.From("U2"), Unavailable = UnavailableType.Unknown },
 				expected with { Id = MessageId.From("U3"), Unavailable = UnavailableType.Unknown },
+				expected with { Id = MessageId.From("U4"), Unavailable = UnavailableType.SenderDrop },
 			],
-			await received.NextAsync(3, ct)
+			await received.NextAsync(4, ct)
 		);
 	}
 

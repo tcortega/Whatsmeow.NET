@@ -118,9 +118,12 @@ type UnavailableType int32
 const (
 	// No type, or a type this list does not have.
 	UnavailableType_UNAVAILABLE_TYPE_UNSPECIFIED UnavailableType = 0
-	// A view-once message. whatsmeow asks the phone for it (message.go:333-336) and dispatches an answer as a normal
-	// message (message.go:891-898); whether the phone answers for a view-once is unknown, #36 checks it live.
+	// A view-once message. whatsmeow does not ask the phone for it (message.go:318-320), so no copy that decrypts is
+	// expected.
 	UnavailableType_UNAVAILABLE_TYPE_VIEW_ONCE UnavailableType = 1
+	// A message its sender dropped (`sender_drop`). whatsmeow does not ask the phone for it either (message.go:318-320);
+	// what makes a sender drop one is unknown.
+	UnavailableType_UNAVAILABLE_TYPE_SENDER_DROP UnavailableType = 2
 )
 
 // Enum value maps for UnavailableType.
@@ -128,10 +131,12 @@ var (
 	UnavailableType_name = map[int32]string{
 		0: "UNAVAILABLE_TYPE_UNSPECIFIED",
 		1: "UNAVAILABLE_TYPE_VIEW_ONCE",
+		2: "UNAVAILABLE_TYPE_SENDER_DROP",
 	}
 	UnavailableType_value = map[string]int32{
 		"UNAVAILABLE_TYPE_UNSPECIFIED": 0,
 		"UNAVAILABLE_TYPE_VIEW_ONCE":   1,
+		"UNAVAILABLE_TYPE_SENDER_DROP": 2,
 	}
 )
 
@@ -462,8 +467,9 @@ type MessageEvent struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
 	// The message's identity.
 	Info *MessageInfo `protobuf:"bytes,1,opt,name=info,proto3" json:"info,omitempty"`
-	// The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, edit and similar wrappers removed). Unset
-	// for a history poll's vote, which history carries decrypted on its poll, not as a message (poll_vote).
+	// The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, spoiler, edit and similar wrappers
+	// removed). Unset for a history poll's vote, which history carries decrypted on its poll, not as a message
+	// (poll_vote).
 	Message *waE2E.Message `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	// True when whatsmeow unwrapped the content from a view-once wrapper (ViewOnceMessage, V2 or V2Extension).
 	ViewOnce bool `protobuf:"varint,3,opt,name=view_once,json=viewOnce,proto3" json:"view_once,omitempty"`
@@ -1892,10 +1898,11 @@ const file_whatsmeow_v1_events_proto_rawDesc = "" +
 	"\x15RECEIPT_TYPE_INACTIVE\x10\t\x12\x19\n" +
 	"\x15RECEIPT_TYPE_PEER_MSG\x10\n" +
 	"\x12\x1d\n" +
-	"\x19RECEIPT_TYPE_HISTORY_SYNC\x10\v*S\n" +
+	"\x19RECEIPT_TYPE_HISTORY_SYNC\x10\v*u\n" +
 	"\x0fUnavailableType\x12 \n" +
 	"\x1cUNAVAILABLE_TYPE_UNSPECIFIED\x10\x00\x12\x1e\n" +
-	"\x1aUNAVAILABLE_TYPE_VIEW_ONCE\x10\x01*\xfa\x02\n" +
+	"\x1aUNAVAILABLE_TYPE_VIEW_ONCE\x10\x01\x12 \n" +
+	"\x1cUNAVAILABLE_TYPE_SENDER_DROP\x10\x02*\xfa\x02\n" +
 	"\x0fHistorySyncType\x12!\n" +
 	"\x1dHISTORY_SYNC_TYPE_UNSPECIFIED\x10\x00\x12'\n" +
 	"#HISTORY_SYNC_TYPE_INITIAL_BOOTSTRAP\x10\x01\x12'\n" +

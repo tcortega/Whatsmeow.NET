@@ -201,6 +201,50 @@ public sealed class EventTests(FakeSidecar fixture)
 		Assert.DoesNotContain(fixture.Logs.Named("EventUnreadable"), r => r.Message.Contains(Session, StringComparison.Ordinal));
 	}
 
+	/// <summary>
+	/// Status updates are a non-goal (ARCHITECTURE §1): whatsmeow decrypts a status (client.go:323) and dispatches it as a
+	/// message, or as an undecryptable message when that fails, in status@broadcast. The sidecar records neither, and
+	/// whatsmeow still answers it.
+	/// </summary>
+	[Fact(Timeout = Timeout)]
+	public async Task AStatusUpdate_IsNotDeliveredAndIsStillAnswered()
+	{
+		var ct = TestContext.Current.CancellationToken;
+		const string Session = "events-status";
+		const string Status = "status@broadcast";
+		var client = await SessionSetup.LinkedAsync(fixture, Session, ct);
+		using var received = new Received<MessageReceived>(client);
+		using var undecryptable = new Received<UndecryptableMessageReceived>(client);
+		await client.ConnectAsync(ct);
+
+		var status = Deliveries.Message(Session, "S1", Status);
+		status.Sender = Deliveries.Chat;
+		_ = await fixture.Fake.DeliverMessageAsync(status, cancellationToken: ct);
+		await Deliveries.DeliverAsync(fixture.Fake, Session, ct, "M2");
+
+		Assert.Equal(Deliveries.Received(Session, "M2"), await received.NextAsync(ct));
+		var first = (await fixture.Fake.WaitForSentAsync(new WaitForSentRequest { SessionId = Session }, cancellationToken: ct)).Sent;
+		var second = (await fixture.Fake.WaitForSentAsync(new WaitForSentRequest { SessionId = Session, After = first.Index }, cancellationToken: ct)).Sent;
+		Assert.Equal(["S1", "M2"], [first.Receipt.Id, second.Receipt.Id]);
+
+		foreach (var (id, chat) in new[] { ("S3", Status), ("U4", Deliveries.Chat) })
+		{
+			_ = await fixture.Fake.DeliverUndecryptableMessageAsync(
+				new DeliverUndecryptableMessageRequest
+				{
+					SessionId = Session,
+					Id = id,
+					Chat = chat,
+					Sender = Deliveries.Chat,
+					MessageTime = Timestamp.FromDateTimeOffset(Deliveries.At),
+				},
+				cancellationToken: ct
+			);
+		}
+
+		Assert.Equal(MessageId.From("U4"), (await undecryptable.NextAsync(ct)).Id);
+	}
+
 	[Fact(Timeout = Timeout)]
 	public async Task SessionState_EveryTransitionArrivesInOrder()
 	{

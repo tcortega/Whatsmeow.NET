@@ -78,8 +78,8 @@ public static class Echo
 		// The handler comes first: events start when the session connects or its pairing yields Paired.
 		var echo = client.On<MessageReceived>(async (e, ct) =>
 		{
-			// Never a status (status@broadcast), which cannot be answered; never the account's own texts, nor an echo:
-			// two sessions that text each other would echo forever.
+			// Never a broadcast list's message (a chat on the broadcast server), which cannot be answered; never the
+			// account's own texts, nor an echo: two sessions that text each other would echo forever.
 			if (IsBroadcast(e.Source.Chat) || e.Source.IsFromMe || e.Content is not TextContent { Text: var text } || text.StartsWith(Prefix, StringComparison.Ordinal))
 				return;
 
@@ -191,8 +191,8 @@ public sealed partial class EchoHandler(ILogger<EchoHandler> logger) : IWhatsApp
 
 	public async ValueTask HandleAsync(MessageReceived e, IWhatsAppClient client, CancellationToken cancellationToken)
 	{
-		// Never a status (status@broadcast), which cannot be answered; never the account's own texts, nor an echo: two
-		// sessions that text each other would echo each other forever.
+		// Never a broadcast list's message (a chat on the broadcast server), which cannot be answered; never the
+		// account's own texts, nor an echo: two sessions that text each other would echo each other forever.
 		if (IsBroadcast(e.Source.Chat) || e.Source.IsFromMe || e.Content is not TextContent { Text: var text } || text.StartsWith(Prefix, StringComparison.Ordinal))
 			return;
 

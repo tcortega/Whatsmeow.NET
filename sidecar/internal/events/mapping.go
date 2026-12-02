@@ -29,13 +29,18 @@ import (
 // The key ties a repeated event to its first recording, so it keeps its seq: whatsmeow dispatches a message again
 // from its decrypted-event buffer after a crash between our commit and its buffer clear (message.go:459-477).
 //
+// A status update, a message or an undecryptable message in status@broadcast, is not recorded: status updates are a
+// non-goal (ARCHITECTURE §1), and whatsmeow answers one the sidecar does not record (ADR 0057). Some come as message
+// stanzas, and since tulir/whatsmeow#1355 the status stanzas most of them come in are decrypted too (client.go:323).
+//
 // It fails only when a poll vote's secret could not be read from the store (pollVote): the event is then neither
 // recorded nor answered.
 func toEvent(evt any, account *store.Device, votes voteDecrypter) (string, *whatsmeowv1.StreamEventsResponse, bool, error) {
 	switch e := evt.(type) {
 	case *waevents.Message:
 		// A history sync notification is the History slice's (internal/history): never a live message.
-		if onlySenderKey(e.Message) || e.Message.GetProtocolMessage().GetHistorySyncNotification() != nil {
+		if e.Info.Chat == types.StatusBroadcastJID || onlySenderKey(e.Message) ||
+			e.Message.GetProtocolMessage().GetHistorySyncNotification() != nil {
 			return "", nil, false, nil
 		}
 
@@ -51,6 +56,10 @@ func toEvent(evt any, account *store.Device, votes voteDecrypter) (string, *what
 			Message: event,
 		}}, true, nil
 	case *waevents.UndecryptableMessage:
+		if e.Info.Chat == types.StatusBroadcastJID {
+			return "", nil, false, nil
+		}
+
 		return key("u", &e.Info), &whatsmeowv1.StreamEventsResponse{Payload: &whatsmeowv1.StreamEventsResponse_UndecryptableMessage{
 			UndecryptableMessage: &whatsmeowv1.UndecryptableMessageEvent{
 				Info:            info(&e.Info),
@@ -113,16 +122,21 @@ func pollVote(e *waevents.Message, votes voteDecrypter) (*whatsmeowv1.PollVote, 
 // unavailableType is why WhatsApp sent no ciphertext, as events.proto has it; unspecified for none and for a type
 // the contract does not have.
 func unavailableType(t waevents.UnavailableType) whatsmeowv1.UnavailableType {
-	if t == waevents.UnavailableTypeViewOnce {
+	switch t {
+	case waevents.UnavailableTypeViewOnce:
 		return whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_VIEW_ONCE
+	case waevents.UnavailableTypeSenderDrop:
+		return whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_SENDER_DROP
+	case waevents.UnavailableTypeUnknown:
+		return whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_UNSPECIFIED
+	default:
+		return whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_UNSPECIFIED
 	}
-
-	return whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_UNSPECIFIED
 }
 
 // MessageEvent is a whatsmeow message as the contract's MessageEvent: a live one's, and a history message's, which the
 // History slice maps with it (internal/history), so a history message carries what a live one does. It carries what
-// the message's wrappers said (UnwrapRaw, types/events/events.go:377-425): view-once, ephemeral, and the destination a
+// the message's wrappers said (UnwrapRaw, types/events/events.go:385-445): view-once, ephemeral, and the destination a
 // device-sent message names. The raw message goes along only when whatsmeow unwrapped something, so a message without
 // wrappers is not recorded twice. A reaction's, an edit's or a revoke's target is read from its key (target), and a
 // reply's quote from its context (replyTo), where account, the session's device, names the account.
@@ -332,7 +346,7 @@ func pollCreation(m *waE2E.Message) *waE2E.PollCreationMessage {
 }
 
 // actionKey is the key of a reaction, a revoke, an edit or a poll vote, which whatsmeow unwrapped from its EditedMessage
-// (types/events/events.go:377-425); nil for every other message. A protocol message is a revoke only when its type is
+// (types/events/events.go:385-445); nil for every other message. A protocol message is a revoke only when its type is
 // set: REVOKE is the type's zero value.
 func actionKey(m *waE2E.Message) *waCommon.MessageKey {
 	if r := m.GetReactionMessage(); r != nil {

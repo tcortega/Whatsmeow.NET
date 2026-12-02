@@ -21,7 +21,7 @@ public sealed class EchoBotTests(FakeSidecar fixture, SidecarBinaries binaries)
 {
 	private const int Timeout = 120_000;
 	private const string Lid = "900000042@lid";
-	private const string Status = "status@broadcast";
+	private const string BroadcastList = "1700000000@broadcast";
 	private static readonly string[] s_sessions = ["alice", "bob"];
 
 	[Fact(Timeout = Timeout)]
@@ -42,9 +42,9 @@ public sealed class EchoBotTests(FakeSidecar fixture, SidecarBinaries binaries)
 
 		foreach (var session in s_sessions)
 		{
-			// A status, the account's own text from its phone, and another session's echo, are never echoed: a status
-			// cannot be answered, and the others would loop.
-			_ = await fake.DeliverMessageAsync(Text(session, "S1", "a status", chat: Status), cancellationToken: ct);
+			// A broadcast list's message, the account's own text from its phone, and another session's echo, are never
+			// echoed: a broadcast list cannot be answered, and the others would loop.
+			_ = await fake.DeliverMessageAsync(Text(session, "B1", "to a broadcast list", chat: BroadcastList), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(FromThePhone(session, "M0", "sent from the phone"), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(Text(session, "M1", "echo: from the other session"), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(Text(session, "M2", $"hello {session}"), cancellationToken: ct);
@@ -52,9 +52,9 @@ public sealed class EchoBotTests(FakeSidecar fixture, SidecarBinaries binaries)
 			var echo = await NextMessageAsync(fake, session, after: 0, ct);
 			Assert.Equal(Echo(echo, $"echo: hello {session}"), echo.Message);
 
-			// The status runs in a chat of its own, in no order with the texts: once the sample's handler finished it,
-			// the next message sent is a later text's echo, and the handler did not fail.
-			await HandledAsync(Hosts.Handled(host), session, Status, ct);
+			// The broadcast list's message runs in a chat of its own, in no order with the texts: once the sample's handler
+			// finished it, the next message sent is a later text's echo, and the handler did not fail.
+			await HandledAsync(Hosts.Handled(host), session, BroadcastList, ct);
 			_ = await fake.DeliverMessageAsync(Text(session, "M3", $"again {session}"), cancellationToken: ct);
 			var next = await NextMessageAsync(fake, session, echo.Index, ct);
 			Assert.Equal(Echo(next, $"echo: again {session}"), next.Message);
