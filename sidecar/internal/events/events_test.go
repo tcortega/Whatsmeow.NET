@@ -612,6 +612,27 @@ func senderKeyOnly(id string) *waevents.Message {
 	return evt
 }
 
+// TestAStatusUpdateIsNotRecorded: since tulir/whatsmeow#1355 whatsmeow decrypts the status stanzas most status updates
+// come in (client.go:323), as it did the few that come as message stanzas, and dispatches each as a Message, or an
+// UndecryptableMessage when it fails. Status updates are a non-goal (ARCHITECTURE §1), so neither is recorded, and
+// whatsmeow answers them (ADR 0057).
+func TestAStatusUpdateIsNotRecorded(t *testing.T) {
+	t.Parallel()
+
+	source := types.MessageSource{Chat: types.StatusBroadcastJID, Sender: jid("111@lid"), IsGroup: true}
+	text := &waE2E.Message{Conversation: proto.String("a status")}
+
+	for _, evt := range []any{
+		(&waevents.Message{Info: types.MessageInfo{MessageSource: source, ID: "S1"}, RawMessage: text}).UnwrapRaw(),
+		&waevents.UndecryptableMessage{Info: types.MessageInfo{MessageSource: source, ID: "S2"}},
+		&waevents.UndecryptableMessage{Info: types.MessageInfo{MessageSource: source, ID: "S3"}, IsUnavailable: true},
+	} {
+		if _, got, ok, err := toEvent(evt, nil, nil); ok || err != nil {
+			t.Errorf("%T in status@broadcast = %v, %v, %v; want it not recorded", evt, got, ok, err)
+		}
+	}
+}
+
 func TestASenderKeyOnlyPartIsNotRecordedSoTheContentIs(t *testing.T) {
 	t.Parallel()
 
@@ -825,6 +846,9 @@ func TestAViewOnceMessageAndAnUnavailableOneSayWhatTheyAre(t *testing.T) {
 		{unavailable(waevents.UnavailableTypeViewOnce), undecryptable(&whatsmeowv1.UndecryptableMessageEvent{
 			Info: info, Unavailable: true, UnavailableType: whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_VIEW_ONCE,
 		})},
+		{unavailable(waevents.UnavailableTypeSenderDrop), undecryptable(&whatsmeowv1.UndecryptableMessageEvent{
+			Info: info, Unavailable: true, UnavailableType: whatsmeowv1.UnavailableType_UNAVAILABLE_TYPE_SENDER_DROP,
+		})},
 		// No type, as for a group message whose sender key never came (message.go:419), and one this list does not have.
 		{unavailable(waevents.UnavailableTypeUnknown), undecryptable(&whatsmeowv1.UndecryptableMessageEvent{Info: info, Unavailable: true})},
 		{unavailable("hidden"), undecryptable(&whatsmeowv1.UndecryptableMessageEvent{Info: info, Unavailable: true})},
@@ -860,9 +884,9 @@ func TestAMessagesWrappersSayWhatTheyWere_AndTheRawMessageIsKeptWhenUnwrapped(t 
 		evt  *waevents.Message
 		want *whatsmeowv1.StreamEventsResponse
 	}{
-		// A disappearing message (types/events/events.go:390-393).
+		// A disappearing message (types/events/events.go:398-401).
 		{unwrap(ephemeral), event(&whatsmeowv1.MessageEvent{Message: text, Ephemeral: true, RawMessage: ephemeral})},
-		// Sent from the account's phone: the chat it went to is in the device-sent wrapper (events.go:378-384).
+		// Sent from the account's phone: the chat it went to is in the device-sent wrapper (events.go:386-392).
 		{unwrap(deviceSent), event(&whatsmeowv1.MessageEvent{Message: text, Ephemeral: true, DeviceSentDestination: "222@lid", RawMessage: deviceSent})},
 		// The destination is WhatsApp data in a proto2 string: invalid UTF-8 becomes U+FFFD (server.Text).
 		{unwrap(badDestination), event(&whatsmeowv1.MessageEvent{Message: plainDSM, DeviceSentDestination: "222\uFFFD@lid", RawMessage: badDestination})},

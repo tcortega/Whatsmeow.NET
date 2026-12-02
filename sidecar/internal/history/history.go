@@ -1004,6 +1004,9 @@ func syncType(n int32) whatsmeowv1.HistorySyncType {
 		return whatsmeowv1.HistorySyncType_HISTORY_SYNC_TYPE_NO_HISTORY
 	case waE2E.HistorySyncType_MESSAGE_ACCESS_STATUS:
 		return whatsmeowv1.HistorySyncType_HISTORY_SYNC_TYPE_MESSAGE_ACCESS_STATUS
+	case waE2E.HistorySyncType_RECENT_CONVERSATIONS_ON_DEMAND:
+		// The answer to a request the sidecar never sends; the contract does not list it (ARCHITECTURE §14 History).
+		return whatsmeowv1.HistorySyncType_HISTORY_SYNC_TYPE_UNSPECIFIED
 	default:
 		return whatsmeowv1.HistorySyncType_HISTORY_SYNC_TYPE_UNSPECIFIED
 	}

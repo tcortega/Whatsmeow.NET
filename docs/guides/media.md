@@ -50,7 +50,8 @@ Which range phones expect for a `Waveform` is [unknown]; 64 values peaking near 
 
 A received media message is a `MessageReceived` whose content is `ImageContent`, `VideoContent`, `AudioContent`, `DocumentContent` or `StickerContent`, each with its `Media` and its metadata.
 Images, videos and audio also have `IsViewOnce`.
-A companion device can get a view once message without its content: it arrives as `UndecryptableMessageReceived` with `Unavailable` set to `ViewOnce`, and whether the phone ever sends it is [unknown] (§14 Media messages).
+A companion device can get a view once message without its content: it arrives as `UndecryptableMessageReceived` with `Unavailable` set to `ViewOnce`.
+whatsmeow does not ask the phone for it, so no copy that decrypts is expected [inferred: whatsmeow's message.go at the pin, §14 Media messages].
 
 ## Expired media
 

@@ -24,10 +24,11 @@ public sealed class WhatsmeowSidecar : IAsyncDisposable
 	/// <summary>
 	/// The contract revisions this client speaks (ADR 0015). Protocol 2 adds the group photo calls; an external
 	/// sidecar of protocol 1 is still accepted, and answers those two calls as calls it does not have (ADR 0070).
+	/// Protocol 3 adds the sender-drop unavailable type, which an older sidecar reports as unknown.
 	/// </summary>
 	internal const int MinProtocol = 1;
 
-	internal const int MaxProtocol = 2;
+	internal const int MaxProtocol = 3;
 
 	private readonly WhatsmeowSidecarOptions _options;
 	private readonly int _minProtocol;

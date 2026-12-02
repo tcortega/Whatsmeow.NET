@@ -89,8 +89,9 @@ message MessageInfo {
 message MessageEvent {
   // The message's identity.
   MessageInfo info = 1;
-  // The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, edit and similar wrappers removed). Unset
-  // for a history poll's vote, which history carries decrypted on its poll, not as a message (poll_vote).
+  // The content as whatsmeow unwraps it (device-sent, ephemeral, view-once, spoiler, edit and similar wrappers
+  // removed). Unset for a history poll's vote, which history carries decrypted on its poll, not as a message
+  // (poll_vote).
   WAWebProtobufsE2E.Message message = 2;
   // True when whatsmeow unwrapped the content from a view-once wrapper (ViewOnceMessage, V2 or V2Extension).
   bool view_once = 3;
@@ -200,9 +201,12 @@ message UndecryptableMessageEvent {
 enum UnavailableType {
   // No type, or a type this list does not have.
   UNAVAILABLE_TYPE_UNSPECIFIED = 0;
-  // A view-once message. whatsmeow asks the phone for it (message.go:333-336) and dispatches an answer as a normal
-  // message (message.go:891-898); whether the phone answers for a view-once is unknown, #36 checks it live.
+  // A view-once message. whatsmeow does not ask the phone for it (message.go:318-320), so no copy that decrypts is
+  // expected.
   UNAVAILABLE_TYPE_VIEW_ONCE = 1;
+  // A message its sender dropped (`sender_drop`). whatsmeow does not ask the phone for it either (message.go:318-320);
+  // what makes a sender drop one is unknown.
+  UNAVAILABLE_TYPE_SENDER_DROP = 2;
 }
 
 // ConnectionStateEvent is a session state transition, in order with the session's other events.

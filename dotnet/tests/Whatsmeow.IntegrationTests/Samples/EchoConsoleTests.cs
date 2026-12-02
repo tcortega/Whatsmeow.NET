@@ -24,7 +24,7 @@ public sealed class EchoConsoleTests(FakeSidecar fixture, SidecarBinaries binari
 	// The user who texts the sample, its own on the shared fake: another test registers Deliveries.Chat with another LID.
 	private const string Phone = "5511900000043@s.whatsapp.net";
 	private const string Lid = "900000043@lid";
-	private const string Status = "status@broadcast";
+	private const string BroadcastList = "1700000000@broadcast";
 
 	[Fact(Timeout = Timeout)]
 	public async Task FullCycle_TheSample_PairsByQrCode_AndEchoesEachTextOnce()
@@ -41,9 +41,9 @@ public sealed class EchoConsoleTests(FakeSidecar fixture, SidecarBinaries binari
 			// After the sample's handler, so a message it recorded is one the sample's handler finished.
 			using var handled = new Received<MessageReceived>(client);
 
-			// A status cannot be answered, and the account's own text and an echo would loop: none is echoed, so the
-			// next message sent is the later text's echo.
-			_ = await fake.DeliverMessageAsync(Text(client, "S1", "a status", chat: Status), cancellationToken: ct);
+			// A broadcast list cannot be answered, and the account's own text and an echo would loop: none is echoed, so
+			// the next message sent is the later text's echo.
+			_ = await fake.DeliverMessageAsync(Text(client, "B1", "to a broadcast list", chat: BroadcastList), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(Text(client, "M1", "echo: from another echo"), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(Text(client, "M2", "hello", isFromMe: true), cancellationToken: ct);
 			_ = await fake.DeliverMessageAsync(Text(client, "M3", "hello console"), cancellationToken: ct);
@@ -52,9 +52,9 @@ public sealed class EchoConsoleTests(FakeSidecar fixture, SidecarBinaries binari
 			Assert.Equal(new E2E.Message { Conversation = "echo: hello console" }, echo.Message.Message);
 			Assert.Equal(Lid, echo.Message.Chat);
 
-			// The status runs in a chat of its own, in no order with the texts: once the sample's handler finished it,
-			// it had not failed.
-			while ((await handled.NextAsync(ct)).Source.Chat != Jid.Parse(Status))
+			// The broadcast list's message runs in a chat of its own, in no order with the texts: once the sample's handler
+			// finished it, it had not failed.
+			while ((await handled.NextAsync(ct)).Source.Chat != Jid.Parse(BroadcastList))
 				continue;
 			Assert.Empty(errors);
 		}
