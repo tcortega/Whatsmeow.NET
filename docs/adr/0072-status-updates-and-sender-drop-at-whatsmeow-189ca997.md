@@ -1,9 +1,9 @@
 # 0072. At whatsmeow 189ca997 no status update is delivered, and a sender-dropped message says so, protocol 3
 
-- Status: Proposed
+- Status: Accepted, 2026-12-02
 - Date: 2026-12-02
 - Evidence: whatsmeow at `c88388f983b4` and `189ca997a8a8` (lines below), tulir/whatsmeow#1323 and #1355, the PR 220 bump report, and the tests named below
-- Amends: ARCHITECTURE §1 (status updates), §14 (the pin), the delivery and media guides
+- Amends: ARCHITECTURE §1 (status updates), §14 (the pin), the media and external-mode guides
 
 ## Context
 
