@@ -26,7 +26,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           string.Concat(
             "Cjt3YURldmljZUNhcGFiaWxpdGllcy9XQVdlYlByb3RvYnVmc0RldmljZUNh",
             "cGFiaWxpdGllcy5wcm90bxIgV0FXZWJQcm90b2J1ZnNEZXZpY2VDYXBhYmls",
-            "aXRpZXMiyRkKEkRldmljZUNhcGFiaWxpdGllcxJ9ChRjaGF0TG9ja1N1cHBv",
+            "aXRpZXMi9x0KEkRldmljZUNhcGFiaWxpdGllcxJ9ChRjaGF0TG9ja1N1cHBv",
             "cnRMZXZlbBgBIAEoDjJJLldBV2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0",
             "aWVzLkRldmljZUNhcGFiaWxpdGllcy5DaGF0TG9ja1N1cHBvcnRMZXZlbFIU",
             "Y2hhdExvY2tTdXBwb3J0TGV2ZWwSZQoMbGlkTWlncmF0aW9uGAIgASgLMkEu",
@@ -63,58 +63,74 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
             "Y2VDYXBhYmlsaXRpZXMuQml6QWlXZWJPbmJvYXJkaW5nUhJiaXpBaVdlYk9u",
             "Ym9hcmRpbmcSdwoScGhvbmVOdW1iZXJTaGFyaW5nGA4gASgLMkcuV0FXZWJQ",
             "cm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXMuRGV2aWNlQ2FwYWJpbGl0aWVz",
-            "LlBob25lTnVtYmVyU2hhcmluZ1IScGhvbmVOdW1iZXJTaGFyaW5nGr4BChJS",
-            "ZXZlcnNlSGlzdG9yeVN5bmMSeQoPZW5hYmxlZFByb2R1Y3RzGAEgAygOMk8u",
-            "V0FXZWJQcm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXMuRGV2aWNlQ2FwYWJp",
-            "bGl0aWVzLlJldmVyc2VIaXN0b3J5U3luYy5Qcm9kdWN0Ug9lbmFibGVkUHJv",
-            "ZHVjdHMiLQoHUHJvZHVjdBIXChNQUk9EVUNUX1VOU1BFQ0lGSUVEEAASCQoF",
-            "SEFUQ0gQARqpAQoIQWlUaHJlYWQSbgoMc3VwcG9ydExldmVsGAEgASgOMkou",
-            "V0FXZWJQcm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXMuRGV2aWNlQ2FwYWJp",
-            "bGl0aWVzLkFpVGhyZWFkLlN1cHBvcnRMZXZlbFIMc3VwcG9ydExldmVsIi0K",
-            "DFN1cHBvcnRMZXZlbBIICgROT05FEAASCQoFSU5GUkEQARIICgRGVUxMEAIa",
-            "SgoSUGhvbmVOdW1iZXJTaGFyaW5nEjQKFXBob25lU2hhcmluZ1N1cHBvcnRl",
-            "ZBgBIAEoCFIVcGhvbmVTaGFyaW5nU3VwcG9ydGVkGi4KEkJpekFpV2ViT25i",
-            "b2FyZGluZxIYCgd2ZXJzaW9uGAEgASgNUgd2ZXJzaW9uGkAKGEhvc3RXcml0",
-            "ZU11dGF0aW9uU3VwcG9ydBIkCg1tdXRhdGlvbk5hbWVzGAEgAygJUg1tdXRh",
-            "dGlvbk5hbWVzGpIBChhOZXdzbGV0dGVyQ2hhdHNNaWdyYXRpb24SLAoRZWZm",
-            "ZWN0aXZlTWlncmF0ZWQYASABKAhSEWVmZmVjdGl2ZU1pZ3JhdGVkEigKD2Nv",
-            "dW50ZG93bkVuZHNBdBgCIAEoA1IPY291bnRkb3duRW5kc0F0Eh4KCnJvbGxl",
-            "ZEJhY2sYAyABKAhSCnJvbGxlZEJhY2saPAoOQ29udGFjdFJlZnJlc2gSKgoQ",
-            "cmVmcmVzaFN1cHBvcnRlZBgBIAEoCFIQcmVmcmVzaFN1cHBvcnRlZBpVChFC",
-            "aXpBaVNldHRpbmdzU3luYxJAChtoYW5kb2ZmUmVtb3ZhbFRpbWluZ0VuYWJs",
-            "ZWQYASABKAhSG2hhbmRvZmZSZW1vdmFsVGltaW5nRW5hYmxlZBp1Cg9BaUZi",
-            "aWRNaWdyYXRpb24SOgoYY2hhdERiTWlncmF0aW9uVGltZXN0YW1wGAEgASgE",
-            "UhhjaGF0RGJNaWdyYXRpb25UaW1lc3RhbXASJgoOc3VwcG9ydFZlcnNpb24Y",
-            "AiABKA1SDnN1cHBvcnRWZXJzaW9uGjUKDVVzZXJIYXNBdmF0YXISJAoNdXNl",
-            "ckhhc0F2YXRhchgBIAEoCFINdXNlckhhc0F2YXRhchrHAgoRQnVzaW5lc3NC",
-            "cm9hZGNhc3QSLAoRaW1wb3J0TGlzdEVuYWJsZWQYASABKAhSEWltcG9ydExp",
-            "c3RFbmFibGVkEjgKF2NvbXBhbmlvblN1cHBvcnRFbmFibGVkGAIgASgIUhdj",
-            "b21wYW5pb25TdXBwb3J0RW5hYmxlZBIwChNjYW1wYWlnblN5bmNFbmFibGVk",
-            "GAMgASgIUhNjYW1wYWlnblN5bmNFbmFibGVkEjAKE2luc2lnaHRzU3luY0Vu",
-            "YWJsZWQYBCABKAhSE2luc2lnaHRzU3luY0VuYWJsZWQSJgoOcmVjaXBpZW50",
-            "TGltaXQYBSABKAVSDnJlY2lwaWVudExpbWl0Ej4KGnByb0NvbXBhbmlvblN1",
-            "cHBvcnRFbmFibGVkGAYgASgIUhpwcm9Db21wYW5pb25TdXBwb3J0RW5hYmxl",
-            "ZBpKCgxMSURNaWdyYXRpb24SOgoYY2hhdERiTWlncmF0aW9uVGltZXN0YW1w",
-            "GAEgASgEUhhjaGF0RGJNaWdyYXRpb25UaW1lc3RhbXAiVQobTWVtYmVyTmFt",
-            "ZVRhZ1ByaW1hcnlTdXBwb3J0EgwKCERJU0FCTEVEEAASFAoQUkVDRUlWRVJf",
-            "RU5BQkxFRBABEhIKDlNFTkRFUl9FTkFCTEVEEAIiNwoUQ2hhdExvY2tTdXBw",
-            "b3J0TGV2ZWwSCAoETk9ORRAAEgsKB01JTklNQUwQARIICgRGVUxMEAJCrQIK",
-            "JGNvbS5XQVdlYlByb3RvYnVmc0RldmljZUNhcGFiaWxpdGllc0IlV0FXZWJQ",
-            "cm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXNQcm90b1ABWi5nby5tYXUuZmkv",
-            "d2hhdHNtZW93L3Byb3RvL3dhRGV2aWNlQ2FwYWJpbGl0aWVzogIDV1hYqgIw",
-            "V2hhdHNtZW93LlByb3RvLldBV2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0",
-            "aWVzygIgV0FXZWJQcm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXPiAixXQVdl",
-            "YlByb3RvYnVmc0RldmljZUNhcGFiaWxpdGllc1xHUEJNZXRhZGF0YeoCIFdB",
-            "V2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0aWVz"));
+            "LlBob25lTnVtYmVyU2hhcmluZ1IScGhvbmVOdW1iZXJTaGFyaW5nEpIBChty",
+            "ZWNlbnRDb252ZXJzYXRpb25zT25EZW1hbmQYDyABKAsyUC5XQVdlYlByb3Rv",
+            "YnVmc0RldmljZUNhcGFiaWxpdGllcy5EZXZpY2VDYXBhYmlsaXRpZXMuUmVj",
+            "ZW50Q29udmVyc2F0aW9uc09uRGVtYW5kUhtyZWNlbnRDb252ZXJzYXRpb25z",
+            "T25EZW1hbmQScQoQYWlNdXNlSmFydmlzR3ppcBgQIAEoCzJFLldBV2ViUHJv",
+            "dG9idWZzRGV2aWNlQ2FwYWJpbGl0aWVzLkRldmljZUNhcGFiaWxpdGllcy5B",
+            "aU11c2VKYXJ2aXNHemlwUhBhaU11c2VKYXJ2aXNHemlwElwKCWRyYWZ0U3lu",
+            "YxgRIAEoCzI+LldBV2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0aWVzLkRl",
+            "dmljZUNhcGFiaWxpdGllcy5EcmFmdFN5bmNSCWRyYWZ0U3luYxq+AQoSUmV2",
+            "ZXJzZUhpc3RvcnlTeW5jEnkKD2VuYWJsZWRQcm9kdWN0cxgBIAMoDjJPLldB",
+            "V2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0aWVzLkRldmljZUNhcGFiaWxp",
+            "dGllcy5SZXZlcnNlSGlzdG9yeVN5bmMuUHJvZHVjdFIPZW5hYmxlZFByb2R1",
+            "Y3RzIi0KB1Byb2R1Y3QSFwoTUFJPRFVDVF9VTlNQRUNJRklFRBAAEgkKBUhB",
+            "VENIEAEaqQEKCEFpVGhyZWFkEm4KDHN1cHBvcnRMZXZlbBgBIAEoDjJKLldB",
+            "V2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0aWVzLkRldmljZUNhcGFiaWxp",
+            "dGllcy5BaVRocmVhZC5TdXBwb3J0TGV2ZWxSDHN1cHBvcnRMZXZlbCItCgxT",
+            "dXBwb3J0TGV2ZWwSCAoETk9ORRAAEgkKBUlORlJBEAESCAoERlVMTBACGiUK",
+            "CURyYWZ0U3luYxIYCgd2ZXJzaW9uGAEgASgNUgd2ZXJzaW9uGjoKEEFpTXVz",
+            "ZUphcnZpc0d6aXASJgoOc3VwcG9ydFZlcnNpb24YASABKA1SDnN1cHBvcnRW",
+            "ZXJzaW9uGjsKG1JlY2VudENvbnZlcnNhdGlvbnNPbkRlbWFuZBIcCglzdXBw",
+            "b3J0ZWQYASABKAhSCXN1cHBvcnRlZBpKChJQaG9uZU51bWJlclNoYXJpbmcS",
+            "NAoVcGhvbmVTaGFyaW5nU3VwcG9ydGVkGAEgASgIUhVwaG9uZVNoYXJpbmdT",
+            "dXBwb3J0ZWQaLgoSQml6QWlXZWJPbmJvYXJkaW5nEhgKB3ZlcnNpb24YASAB",
+            "KA1SB3ZlcnNpb24aQAoYSG9zdFdyaXRlTXV0YXRpb25TdXBwb3J0EiQKDW11",
+            "dGF0aW9uTmFtZXMYASADKAlSDW11dGF0aW9uTmFtZXMaugEKGE5ld3NsZXR0",
+            "ZXJDaGF0c01pZ3JhdGlvbhIsChFlZmZlY3RpdmVNaWdyYXRlZBgBIAEoCFIR",
+            "ZWZmZWN0aXZlTWlncmF0ZWQSKAoPY291bnRkb3duRW5kc0F0GAIgASgDUg9j",
+            "b3VudGRvd25FbmRzQXQSHgoKcm9sbGVkQmFjaxgDIAEoCFIKcm9sbGVkQmFj",
+            "axImCg5jaGFubmVsc0ZvbGRlchgEIAEoCFIOY2hhbm5lbHNGb2xkZXIaPAoO",
+            "Q29udGFjdFJlZnJlc2gSKgoQcmVmcmVzaFN1cHBvcnRlZBgBIAEoCFIQcmVm",
+            "cmVzaFN1cHBvcnRlZBpVChFCaXpBaVNldHRpbmdzU3luYxJAChtoYW5kb2Zm",
+            "UmVtb3ZhbFRpbWluZ0VuYWJsZWQYASABKAhSG2hhbmRvZmZSZW1vdmFsVGlt",
+            "aW5nRW5hYmxlZBp1Cg9BaUZiaWRNaWdyYXRpb24SOgoYY2hhdERiTWlncmF0",
+            "aW9uVGltZXN0YW1wGAEgASgEUhhjaGF0RGJNaWdyYXRpb25UaW1lc3RhbXAS",
+            "JgoOc3VwcG9ydFZlcnNpb24YAiABKA1SDnN1cHBvcnRWZXJzaW9uGjUKDVVz",
+            "ZXJIYXNBdmF0YXISJAoNdXNlckhhc0F2YXRhchgBIAEoCFINdXNlckhhc0F2",
+            "YXRhchrHAgoRQnVzaW5lc3NCcm9hZGNhc3QSLAoRaW1wb3J0TGlzdEVuYWJs",
+            "ZWQYASABKAhSEWltcG9ydExpc3RFbmFibGVkEjgKF2NvbXBhbmlvblN1cHBv",
+            "cnRFbmFibGVkGAIgASgIUhdjb21wYW5pb25TdXBwb3J0RW5hYmxlZBIwChNj",
+            "YW1wYWlnblN5bmNFbmFibGVkGAMgASgIUhNjYW1wYWlnblN5bmNFbmFibGVk",
+            "EjAKE2luc2lnaHRzU3luY0VuYWJsZWQYBCABKAhSE2luc2lnaHRzU3luY0Vu",
+            "YWJsZWQSJgoOcmVjaXBpZW50TGltaXQYBSABKAVSDnJlY2lwaWVudExpbWl0",
+            "Ej4KGnByb0NvbXBhbmlvblN1cHBvcnRFbmFibGVkGAYgASgIUhpwcm9Db21w",
+            "YW5pb25TdXBwb3J0RW5hYmxlZBpKCgxMSURNaWdyYXRpb24SOgoYY2hhdERi",
+            "TWlncmF0aW9uVGltZXN0YW1wGAEgASgEUhhjaGF0RGJNaWdyYXRpb25UaW1l",
+            "c3RhbXAiVQobTWVtYmVyTmFtZVRhZ1ByaW1hcnlTdXBwb3J0EgwKCERJU0FC",
+            "TEVEEAASFAoQUkVDRUlWRVJfRU5BQkxFRBABEhIKDlNFTkRFUl9FTkFCTEVE",
+            "EAIiNwoUQ2hhdExvY2tTdXBwb3J0TGV2ZWwSCAoETk9ORRAAEgsKB01JTklN",
+            "QUwQARIICgRGVUxMEAJCrQIKJGNvbS5XQVdlYlByb3RvYnVmc0RldmljZUNh",
+            "cGFiaWxpdGllc0IlV0FXZWJQcm90b2J1ZnNEZXZpY2VDYXBhYmlsaXRpZXNQ",
+            "cm90b1ABWi5nby5tYXUuZmkvd2hhdHNtZW93L3Byb3RvL3dhRGV2aWNlQ2Fw",
+            "YWJpbGl0aWVzogIDV1hYqgIwV2hhdHNtZW93LlByb3RvLldBV2ViUHJvdG9i",
+            "dWZzRGV2aWNlQ2FwYWJpbGl0aWVzygIgV0FXZWJQcm90b2J1ZnNEZXZpY2VD",
+            "YXBhYmlsaXRpZXPiAixXQVdlYlByb3RvYnVmc0RldmljZUNhcGFiaWxpdGll",
+            "c1xHUEJNZXRhZGF0YeoCIFdBV2ViUHJvdG9idWZzRGV2aWNlQ2FwYWJpbGl0",
+            "aWVz"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Parser, new[]{ "ChatLockSupportLevel", "LidMigration", "BusinessBroadcast", "UserHasAvatar", "MemberNameTagPrimarySupport", "AiThread", "AiFbidMigration", "BizAiSettingsSync", "ContactRefresh", "ReverseHistorySync", "NewsletterChatsMigration", "HostWriteMutationSupport", "BizAiWebOnboarding", "PhoneNumberSharing" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.MemberNameTagPrimarySupport), typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ChatLockSupportLevel) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync.Parser, new[]{ "EnabledProducts" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync.Types.Product) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Parser, new[]{ "ChatLockSupportLevel", "LidMigration", "BusinessBroadcast", "UserHasAvatar", "MemberNameTagPrimarySupport", "AiThread", "AiFbidMigration", "BizAiSettingsSync", "ContactRefresh", "ReverseHistorySync", "NewsletterChatsMigration", "HostWriteMutationSupport", "BizAiWebOnboarding", "PhoneNumberSharing", "RecentConversationsOnDemand", "AiMuseJarvisGzip", "DraftSync" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.MemberNameTagPrimarySupport), typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ChatLockSupportLevel) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync.Parser, new[]{ "EnabledProducts" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ReverseHistorySync.Types.Product) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiThread), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiThread.Parser, new[]{ "SupportLevel" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiThread.Types.SupportLevel) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync.Parser, new[]{ "Version" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip.Parser, new[]{ "SupportVersion" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand.Parser, new[]{ "Supported" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.PhoneNumberSharing), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.PhoneNumberSharing.Parser, new[]{ "PhoneSharingSupported" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.BizAiWebOnboarding), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.BizAiWebOnboarding.Parser, new[]{ "Version" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.HostWriteMutationSupport), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.HostWriteMutationSupport.Parser, new[]{ "MutationNames" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.NewsletterChatsMigration), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.NewsletterChatsMigration.Parser, new[]{ "EffectiveMigrated", "CountdownEndsAt", "RolledBack" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.NewsletterChatsMigration), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.NewsletterChatsMigration.Parser, new[]{ "EffectiveMigrated", "CountdownEndsAt", "RolledBack", "ChannelsFolder" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ContactRefresh), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.ContactRefresh.Parser, new[]{ "RefreshSupported" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.BizAiSettingsSync), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.BizAiSettingsSync.Parser, new[]{ "HandoffRemovalTimingEnabled" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiFbidMigration), global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiFbidMigration.Parser, new[]{ "ChatDbMigrationTimestamp", "SupportVersion" }, null, null, null, null),
@@ -178,6 +194,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       hostWriteMutationSupport_ = other.hostWriteMutationSupport_ != null ? other.hostWriteMutationSupport_.Clone() : null;
       bizAiWebOnboarding_ = other.bizAiWebOnboarding_ != null ? other.bizAiWebOnboarding_.Clone() : null;
       phoneNumberSharing_ = other.phoneNumberSharing_ != null ? other.phoneNumberSharing_.Clone() : null;
+      recentConversationsOnDemand_ = other.recentConversationsOnDemand_ != null ? other.recentConversationsOnDemand_.Clone() : null;
+      aiMuseJarvisGzip_ = other.aiMuseJarvisGzip_ != null ? other.aiMuseJarvisGzip_.Clone() : null;
+      draftSync_ = other.draftSync_ != null ? other.draftSync_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -385,6 +404,42 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       }
     }
 
+    /// <summary>Field number for the "recentConversationsOnDemand" field.</summary>
+    public const int RecentConversationsOnDemandFieldNumber = 15;
+    private global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand recentConversationsOnDemand_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand RecentConversationsOnDemand {
+      get { return recentConversationsOnDemand_; }
+      set {
+        recentConversationsOnDemand_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "aiMuseJarvisGzip" field.</summary>
+    public const int AiMuseJarvisGzipFieldNumber = 16;
+    private global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip aiMuseJarvisGzip_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip AiMuseJarvisGzip {
+      get { return aiMuseJarvisGzip_; }
+      set {
+        aiMuseJarvisGzip_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "draftSync" field.</summary>
+    public const int DraftSyncFieldNumber = 17;
+    private global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync draftSync_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync DraftSync {
+      get { return draftSync_; }
+      set {
+        draftSync_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -414,6 +469,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       if (!object.Equals(HostWriteMutationSupport, other.HostWriteMutationSupport)) return false;
       if (!object.Equals(BizAiWebOnboarding, other.BizAiWebOnboarding)) return false;
       if (!object.Equals(PhoneNumberSharing, other.PhoneNumberSharing)) return false;
+      if (!object.Equals(RecentConversationsOnDemand, other.RecentConversationsOnDemand)) return false;
+      if (!object.Equals(AiMuseJarvisGzip, other.AiMuseJarvisGzip)) return false;
+      if (!object.Equals(DraftSync, other.DraftSync)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -435,6 +493,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       if (hostWriteMutationSupport_ != null) hash ^= HostWriteMutationSupport.GetHashCode();
       if (bizAiWebOnboarding_ != null) hash ^= BizAiWebOnboarding.GetHashCode();
       if (phoneNumberSharing_ != null) hash ^= PhoneNumberSharing.GetHashCode();
+      if (recentConversationsOnDemand_ != null) hash ^= RecentConversationsOnDemand.GetHashCode();
+      if (aiMuseJarvisGzip_ != null) hash ^= AiMuseJarvisGzip.GetHashCode();
+      if (draftSync_ != null) hash ^= DraftSync.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -509,6 +570,18 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         output.WriteRawTag(114);
         output.WriteMessage(PhoneNumberSharing);
       }
+      if (recentConversationsOnDemand_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(RecentConversationsOnDemand);
+      }
+      if (aiMuseJarvisGzip_ != null) {
+        output.WriteRawTag(130, 1);
+        output.WriteMessage(AiMuseJarvisGzip);
+      }
+      if (draftSync_ != null) {
+        output.WriteRawTag(138, 1);
+        output.WriteMessage(DraftSync);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -575,6 +648,18 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         output.WriteRawTag(114);
         output.WriteMessage(PhoneNumberSharing);
       }
+      if (recentConversationsOnDemand_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(RecentConversationsOnDemand);
+      }
+      if (aiMuseJarvisGzip_ != null) {
+        output.WriteRawTag(130, 1);
+        output.WriteMessage(AiMuseJarvisGzip);
+      }
+      if (draftSync_ != null) {
+        output.WriteRawTag(138, 1);
+        output.WriteMessage(DraftSync);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -626,6 +711,15 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       }
       if (phoneNumberSharing_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(PhoneNumberSharing);
+      }
+      if (recentConversationsOnDemand_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RecentConversationsOnDemand);
+      }
+      if (aiMuseJarvisGzip_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(AiMuseJarvisGzip);
+      }
+      if (draftSync_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(DraftSync);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -716,6 +810,24 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           PhoneNumberSharing = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.PhoneNumberSharing();
         }
         PhoneNumberSharing.MergeFrom(other.PhoneNumberSharing);
+      }
+      if (other.recentConversationsOnDemand_ != null) {
+        if (recentConversationsOnDemand_ == null) {
+          RecentConversationsOnDemand = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand();
+        }
+        RecentConversationsOnDemand.MergeFrom(other.RecentConversationsOnDemand);
+      }
+      if (other.aiMuseJarvisGzip_ != null) {
+        if (aiMuseJarvisGzip_ == null) {
+          AiMuseJarvisGzip = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip();
+        }
+        AiMuseJarvisGzip.MergeFrom(other.AiMuseJarvisGzip);
+      }
+      if (other.draftSync_ != null) {
+        if (draftSync_ == null) {
+          DraftSync = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync();
+        }
+        DraftSync.MergeFrom(other.DraftSync);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -828,6 +940,27 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
             input.ReadMessage(PhoneNumberSharing);
             break;
           }
+          case 122: {
+            if (recentConversationsOnDemand_ == null) {
+              RecentConversationsOnDemand = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand();
+            }
+            input.ReadMessage(RecentConversationsOnDemand);
+            break;
+          }
+          case 130: {
+            if (aiMuseJarvisGzip_ == null) {
+              AiMuseJarvisGzip = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip();
+            }
+            input.ReadMessage(AiMuseJarvisGzip);
+            break;
+          }
+          case 138: {
+            if (draftSync_ == null) {
+              DraftSync = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync();
+            }
+            input.ReadMessage(DraftSync);
+            break;
+          }
         }
       }
     #endif
@@ -937,6 +1070,27 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
               PhoneNumberSharing = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.PhoneNumberSharing();
             }
             input.ReadMessage(PhoneNumberSharing);
+            break;
+          }
+          case 122: {
+            if (recentConversationsOnDemand_ == null) {
+              RecentConversationsOnDemand = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.RecentConversationsOnDemand();
+            }
+            input.ReadMessage(RecentConversationsOnDemand);
+            break;
+          }
+          case 130: {
+            if (aiMuseJarvisGzip_ == null) {
+              AiMuseJarvisGzip = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.AiMuseJarvisGzip();
+            }
+            input.ReadMessage(AiMuseJarvisGzip);
+            break;
+          }
+          case 138: {
+            if (draftSync_ == null) {
+              DraftSync = new global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Types.DraftSync();
+            }
+            input.ReadMessage(DraftSync);
             break;
           }
         }
@@ -1393,6 +1547,651 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
       }
 
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class DraftSync : pb::IMessage<DraftSync>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<DraftSync> _parser = new pb::MessageParser<DraftSync>(() => new DraftSync());
+        private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<DraftSync> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[2]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DraftSync() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DraftSync(DraftSync other) : this() {
+          _hasBits0 = other._hasBits0;
+          version_ = other.version_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DraftSync Clone() {
+          return new DraftSync(this);
+        }
+
+        /// <summary>Field number for the "version" field.</summary>
+        public const int VersionFieldNumber = 1;
+        private readonly static uint VersionDefaultValue = 0;
+
+        private uint version_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public uint Version {
+          get { if ((_hasBits0 & 1) != 0) { return version_; } else { return VersionDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            version_ = value;
+          }
+        }
+        /// <summary>Gets whether the "version" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasVersion {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "version" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearVersion() {
+          _hasBits0 &= ~1;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as DraftSync);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(DraftSync other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Version != other.Version) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (HasVersion) hash ^= Version.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (HasVersion) {
+            output.WriteRawTag(8);
+            output.WriteUInt32(Version);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (HasVersion) {
+            output.WriteRawTag(8);
+            output.WriteUInt32(Version);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (HasVersion) {
+            size += 1 + pb::CodedOutputStream.ComputeUInt32Size(Version);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(DraftSync other) {
+          if (other == null) {
+            return;
+          }
+          if (other.HasVersion) {
+            Version = other.Version;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                Version = input.ReadUInt32();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                Version = input.ReadUInt32();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class AiMuseJarvisGzip : pb::IMessage<AiMuseJarvisGzip>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<AiMuseJarvisGzip> _parser = new pb::MessageParser<AiMuseJarvisGzip>(() => new AiMuseJarvisGzip());
+        private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<AiMuseJarvisGzip> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[3]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AiMuseJarvisGzip() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AiMuseJarvisGzip(AiMuseJarvisGzip other) : this() {
+          _hasBits0 = other._hasBits0;
+          supportVersion_ = other.supportVersion_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AiMuseJarvisGzip Clone() {
+          return new AiMuseJarvisGzip(this);
+        }
+
+        /// <summary>Field number for the "supportVersion" field.</summary>
+        public const int SupportVersionFieldNumber = 1;
+        private readonly static uint SupportVersionDefaultValue = 0;
+
+        private uint supportVersion_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public uint SupportVersion {
+          get { if ((_hasBits0 & 1) != 0) { return supportVersion_; } else { return SupportVersionDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            supportVersion_ = value;
+          }
+        }
+        /// <summary>Gets whether the "supportVersion" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasSupportVersion {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "supportVersion" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearSupportVersion() {
+          _hasBits0 &= ~1;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as AiMuseJarvisGzip);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(AiMuseJarvisGzip other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (SupportVersion != other.SupportVersion) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (HasSupportVersion) hash ^= SupportVersion.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (HasSupportVersion) {
+            output.WriteRawTag(8);
+            output.WriteUInt32(SupportVersion);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (HasSupportVersion) {
+            output.WriteRawTag(8);
+            output.WriteUInt32(SupportVersion);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (HasSupportVersion) {
+            size += 1 + pb::CodedOutputStream.ComputeUInt32Size(SupportVersion);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(AiMuseJarvisGzip other) {
+          if (other == null) {
+            return;
+          }
+          if (other.HasSupportVersion) {
+            SupportVersion = other.SupportVersion;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                SupportVersion = input.ReadUInt32();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                SupportVersion = input.ReadUInt32();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class RecentConversationsOnDemand : pb::IMessage<RecentConversationsOnDemand>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<RecentConversationsOnDemand> _parser = new pb::MessageParser<RecentConversationsOnDemand>(() => new RecentConversationsOnDemand());
+        private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<RecentConversationsOnDemand> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[4]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public RecentConversationsOnDemand() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public RecentConversationsOnDemand(RecentConversationsOnDemand other) : this() {
+          _hasBits0 = other._hasBits0;
+          supported_ = other.supported_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public RecentConversationsOnDemand Clone() {
+          return new RecentConversationsOnDemand(this);
+        }
+
+        /// <summary>Field number for the "supported" field.</summary>
+        public const int SupportedFieldNumber = 1;
+        private readonly static bool SupportedDefaultValue = false;
+
+        private bool supported_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Supported {
+          get { if ((_hasBits0 & 1) != 0) { return supported_; } else { return SupportedDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            supported_ = value;
+          }
+        }
+        /// <summary>Gets whether the "supported" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasSupported {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "supported" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearSupported() {
+          _hasBits0 &= ~1;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as RecentConversationsOnDemand);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(RecentConversationsOnDemand other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Supported != other.Supported) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (HasSupported) hash ^= Supported.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (HasSupported) {
+            output.WriteRawTag(8);
+            output.WriteBool(Supported);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (HasSupported) {
+            output.WriteRawTag(8);
+            output.WriteBool(Supported);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (HasSupported) {
+            size += 1 + 1;
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(RecentConversationsOnDemand other) {
+          if (other == null) {
+            return;
+          }
+          if (other.HasSupported) {
+            Supported = other.Supported;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                Supported = input.ReadBool();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                Supported = input.ReadBool();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class PhoneNumberSharing : pb::IMessage<PhoneNumberSharing>
       #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
           , pb::IBufferMessage
@@ -1408,7 +2207,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[2]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[5]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1623,7 +2422,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[3]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[6]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1837,7 +2636,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[4]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[7]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2025,7 +2824,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[5]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[8]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2049,6 +2848,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           effectiveMigrated_ = other.effectiveMigrated_;
           countdownEndsAt_ = other.countdownEndsAt_;
           rolledBack_ = other.rolledBack_;
+          channelsFolder_ = other.channelsFolder_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -2139,6 +2939,33 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           _hasBits0 &= ~4;
         }
 
+        /// <summary>Field number for the "channelsFolder" field.</summary>
+        public const int ChannelsFolderFieldNumber = 4;
+        private readonly static bool ChannelsFolderDefaultValue = false;
+
+        private bool channelsFolder_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool ChannelsFolder {
+          get { if ((_hasBits0 & 8) != 0) { return channelsFolder_; } else { return ChannelsFolderDefaultValue; } }
+          set {
+            _hasBits0 |= 8;
+            channelsFolder_ = value;
+          }
+        }
+        /// <summary>Gets whether the "channelsFolder" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasChannelsFolder {
+          get { return (_hasBits0 & 8) != 0; }
+        }
+        /// <summary>Clears the value of the "channelsFolder" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearChannelsFolder() {
+          _hasBits0 &= ~8;
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -2157,6 +2984,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           if (EffectiveMigrated != other.EffectiveMigrated) return false;
           if (CountdownEndsAt != other.CountdownEndsAt) return false;
           if (RolledBack != other.RolledBack) return false;
+          if (ChannelsFolder != other.ChannelsFolder) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -2167,6 +2995,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           if (HasEffectiveMigrated) hash ^= EffectiveMigrated.GetHashCode();
           if (HasCountdownEndsAt) hash ^= CountdownEndsAt.GetHashCode();
           if (HasRolledBack) hash ^= RolledBack.GetHashCode();
+          if (HasChannelsFolder) hash ^= ChannelsFolder.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -2197,6 +3026,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
             output.WriteRawTag(24);
             output.WriteBool(RolledBack);
           }
+          if (HasChannelsFolder) {
+            output.WriteRawTag(32);
+            output.WriteBool(ChannelsFolder);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -2219,6 +3052,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
             output.WriteRawTag(24);
             output.WriteBool(RolledBack);
           }
+          if (HasChannelsFolder) {
+            output.WriteRawTag(32);
+            output.WriteBool(ChannelsFolder);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -2236,6 +3073,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
             size += 1 + pb::CodedOutputStream.ComputeInt64Size(CountdownEndsAt);
           }
           if (HasRolledBack) {
+            size += 1 + 1;
+          }
+          if (HasChannelsFolder) {
             size += 1 + 1;
           }
           if (_unknownFields != null) {
@@ -2258,6 +3098,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
           }
           if (other.HasRolledBack) {
             RolledBack = other.RolledBack;
+          }
+          if (other.HasChannelsFolder) {
+            ChannelsFolder = other.ChannelsFolder;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -2288,6 +3131,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
               }
               case 24: {
                 RolledBack = input.ReadBool();
+                break;
+              }
+              case 32: {
+                ChannelsFolder = input.ReadBool();
                 break;
               }
             }
@@ -2321,6 +3168,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
                 RolledBack = input.ReadBool();
                 break;
               }
+              case 32: {
+                ChannelsFolder = input.ReadBool();
+                break;
+              }
             }
           }
         }
@@ -2344,7 +3195,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[6]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[9]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2559,7 +3410,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[7]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[10]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2774,7 +3625,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[8]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[11]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3041,7 +3892,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[9]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[12]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3256,7 +4107,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[10]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[13]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3731,7 +4582,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[11]; }
+          get { return global::Whatsmeow.Proto.WAWebProtobufsDeviceCapabilities.DeviceCapabilities.Descriptor.NestedTypes[14]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

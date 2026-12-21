@@ -30,7 +30,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             "b2J1ZnNBZWEucHJvdG8aN3dhQ2hhdExvY2tTZXR0aW5ncy9XQVdlYlByb3Rv",
             "YnVmc0NoYXRMb2NrU2V0dGluZ3MucHJvdG8aHXdhRTJFL1dBV2ViUHJvdG9i",
             "dWZzRTJFLnByb3RvGhd3YUNvbW1vbi9XQUNvbW1vbi5wcm90bxodd2FXZWIv",
-            "V0FXZWJQcm90b2J1ZnNXZWIucHJvdG8ihw8KC0hpc3RvcnlTeW5jElIKCHN5",
+            "V0FXZWJQcm90b2J1ZnNXZWIucHJvdG8ioQ8KC0hpc3RvcnlTeW5jElIKCHN5",
             "bmNUeXBlGAEgAigOMjYuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5IaXN0",
             "b3J5U3luYy5IaXN0b3J5U3luY1R5cGVSCHN5bmNUeXBlEk0KDWNvbnZlcnNh",
             "dGlvbnMYAiADKAsyJy5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkNvbnZl",
@@ -68,211 +68,224 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             "Yy5PbWl0dGVkQ29udmVyc2F0aW9uTWV0YWRhdGFSG29taXR0ZWRDb252ZXJz",
             "YXRpb25NZXRhZGF0YRJUCiVvbWl0dGVkQ29udmVyc2F0aW9uTWV0YWRhdGFT",
             "bmFwc2hvdElEGBogASgJUiVvbWl0dGVkQ29udmVyc2F0aW9uTWV0YWRhdGFT",
-            "bmFwc2hvdElEIjcKEkJvdEFJV2FpdExpc3RTdGF0ZRIPCgtJTl9XQUlUTElT",
-            "VBAAEhAKDEFJX0FWQUlMQUJMRRABIq4BCg9IaXN0b3J5U3luY1R5cGUSFQoR",
-            "SU5JVElBTF9CT09UU1RSQVAQABIVChFJTklUSUFMX1NUQVRVU19WMxABEggK",
-            "BEZVTEwQAhIKCgZSRUNFTlQQAxINCglQVVNIX05BTUUQBBIVChFOT05fQkxP",
-            "Q0tJTkdfREFUQRAFEg0KCU9OX0RFTUFORBAGEiIKHlJFQ0VOVF9DT05WRVJT",
-            "QVRJT05TX09OX0RFTUFORBAJIqgdCgxDb252ZXJzYXRpb24SDgoCSUQYASAC",
-            "KAlSAklEEkUKCG1lc3NhZ2VzGAIgAygLMikuV0FXZWJQcm90b2J1ZnNIaXN0",
-            "b3J5U3luYy5IaXN0b3J5U3luY01zZ1IIbWVzc2FnZXMSFgoGbmV3SklEGAMg",
-            "ASgJUgZuZXdKSUQSFgoGb2xkSklEGAQgASgJUgZvbGRKSUQSKgoQbGFzdE1z",
-            "Z1RpbWVzdGFtcBgFIAEoBFIQbGFzdE1zZ1RpbWVzdGFtcBIgCgt1bnJlYWRD",
-            "b3VudBgGIAEoDVILdW5yZWFkQ291bnQSGgoIcmVhZE9ubHkYByABKAhSCHJl",
-            "YWRPbmx5EjIKFGVuZE9mSGlzdG9yeVRyYW5zZmVyGAggASgIUhRlbmRPZkhp",
-            "c3RvcnlUcmFuc2ZlchIwChNlcGhlbWVyYWxFeHBpcmF0aW9uGAkgASgNUhNl",
-            "cGhlbWVyYWxFeHBpcmF0aW9uEjwKGWVwaGVtZXJhbFNldHRpbmdUaW1lc3Rh",
-            "bXAYCiABKANSGWVwaGVtZXJhbFNldHRpbmdUaW1lc3RhbXASfAoYZW5kT2ZI",
-            "aXN0b3J5VHJhbnNmZXJUeXBlGAsgASgOMkAuV0FXZWJQcm90b2J1ZnNIaXN0",
-            "b3J5U3luYy5Db252ZXJzYXRpb24uRW5kT2ZIaXN0b3J5VHJhbnNmZXJUeXBl",
-            "UhhlbmRPZkhpc3RvcnlUcmFuc2ZlclR5cGUSNAoVY29udmVyc2F0aW9uVGlt",
-            "ZXN0YW1wGAwgASgEUhVjb252ZXJzYXRpb25UaW1lc3RhbXASEgoEbmFtZRgN",
-            "IAEoCVIEbmFtZRIUCgVwSGFzaBgOIAEoCVIFcEhhc2gSGAoHbm90U3BhbRgP",
-            "IAEoCFIHbm90U3BhbRIaCghhcmNoaXZlZBgQIAEoCFIIYXJjaGl2ZWQSTwoQ",
-            "ZGlzYXBwZWFyaW5nTW9kZRgRIAEoCzIjLldBV2ViUHJvdG9idWZzRTJFLkRp",
-            "c2FwcGVhcmluZ01vZGVSEGRpc2FwcGVhcmluZ01vZGUSLgoSdW5yZWFkTWVu",
-            "dGlvbkNvdW50GBIgASgNUhJ1bnJlYWRNZW50aW9uQ291bnQSJgoObWFya2Vk",
-            "QXNVbnJlYWQYEyABKAhSDm1hcmtlZEFzVW5yZWFkEk0KC3BhcnRpY2lwYW50",
-            "GBQgAygLMisuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5Hcm91cFBhcnRp",
-            "Y2lwYW50UgtwYXJ0aWNpcGFudBIYCgd0Y1Rva2VuGBUgASgMUgd0Y1Rva2Vu",
-            "EioKEHRjVG9rZW5UaW1lc3RhbXAYFiABKARSEHRjVG9rZW5UaW1lc3RhbXAS",
-            "PAoZY29udGFjdFByaW1hcnlJZGVudGl0eUtleRgXIAEoDFIZY29udGFjdFBy",
-            "aW1hcnlJZGVudGl0eUtleRIWCgZwaW5uZWQYGCABKA1SBnBpbm5lZBIgCgtt",
-            "dXRlRW5kVGltZRgZIAEoBFILbXV0ZUVuZFRpbWUSSgoJd2FsbHBhcGVyGBog",
-            "ASgLMiwuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5XYWxscGFwZXJTZXR0",
-            "aW5nc1IJd2FsbHBhcGVyElQKD21lZGlhVmlzaWJpbGl0eRgbIAEoDjIqLldB",
-            "V2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuTWVkaWFWaXNpYmlsaXR5Ug9tZWRp",
-            "YVZpc2liaWxpdHkSNgoWdGNUb2tlblNlbmRlclRpbWVzdGFtcBgcIAEoBFIW",
-            "dGNUb2tlblNlbmRlclRpbWVzdGFtcBIcCglzdXNwZW5kZWQYHSABKAhSCXN1",
-            "c3BlbmRlZBIeCgp0ZXJtaW5hdGVkGB4gASgIUgp0ZXJtaW5hdGVkEhwKCWNy",
-            "ZWF0ZWRBdBgfIAEoBFIJY3JlYXRlZEF0EhwKCWNyZWF0ZWRCeRggIAEoCVIJ",
-            "Y3JlYXRlZEJ5EiAKC2Rlc2NyaXB0aW9uGCEgASgJUgtkZXNjcmlwdGlvbhIY",
-            "CgdzdXBwb3J0GCIgASgIUgdzdXBwb3J0EiQKDWlzUGFyZW50R3JvdXAYIyAB",
-            "KAhSDWlzUGFyZW50R3JvdXASJAoNcGFyZW50R3JvdXBJRBglIAEoCVINcGFy",
-            "ZW50R3JvdXBJRBIsChFpc0RlZmF1bHRTdWJncm91cBgkIAEoCFIRaXNEZWZh",
-            "dWx0U3ViZ3JvdXASIAoLZGlzcGxheU5hbWUYJiABKAlSC2Rpc3BsYXlOYW1l",
-            "EhQKBXBuSklEGCcgASgJUgVwbkpJRBIeCgpzaGFyZU93blBuGCggASgIUgpz",
-            "aGFyZU93blBuEjQKFXBuaER1cGxpY2F0ZUxpZFRocmVhZBgpIAEoCFIVcG5o",
-            "RHVwbGljYXRlTGlkVGhyZWFkEhYKBmxpZEpJRBgqIAEoCVIGbGlkSklEEhoK",
-            "CHVzZXJuYW1lGCsgASgJUgh1c2VybmFtZRIkCg1saWRPcmlnaW5UeXBlGCwg",
-            "ASgJUg1saWRPcmlnaW5UeXBlEiQKDWNvbW1lbnRzQ291bnQYLSABKA1SDWNv",
-            "bW1lbnRzQ291bnQSFgoGbG9ja2VkGC4gASgIUgZsb2NrZWQSZQoVc3lzdGVt",
-            "TWVzc2FnZVRvSW5zZXJ0GC8gASgOMi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5",
-            "U3luYy5Qcml2YWN5U3lzdGVtTWVzc2FnZVIVc3lzdGVtTWVzc2FnZVRvSW5z",
-            "ZXJ0EioKEGNhcGlDcmVhdGVkR3JvdXAYMCABKAhSEGNhcGlDcmVhdGVkR3Jv",
-            "dXASHgoKYWNjb3VudExpZBgxIAEoCVIKYWNjb3VudExpZBIiCgxsaW1pdFNo",
-            "YXJpbmcYMiABKAhSDGxpbWl0U2hhcmluZxJCChxsaW1pdFNoYXJpbmdTZXR0",
-            "aW5nVGltZXN0YW1wGDMgASgDUhxsaW1pdFNoYXJpbmdTZXR0aW5nVGltZXN0",
-            "YW1wElAKE2xpbWl0U2hhcmluZ1RyaWdnZXIYNCABKA4yHi5XQUNvbW1vbi5M",
-            "aW1pdFNoYXJpbmcuVHJpZ2dlclITbGltaXRTaGFyaW5nVHJpZ2dlchI8Chls",
-            "aW1pdFNoYXJpbmdJbml0aWF0ZWRCeU1lGDUgASgIUhlsaW1pdFNoYXJpbmdJ",
-            "bml0aWF0ZWRCeU1lEjIKFG1haWJhQWlUaHJlYWRFbmFibGVkGDYgASgIUhRt",
-            "YWliYUFpVGhyZWFkRW5hYmxlZBI6Chhpc01hcmtldGluZ01lc3NhZ2VUaHJl",
-            "YWQYNyABKAhSGGlzTWFya2V0aW5nTWVzc2FnZVRocmVhZBIuChJpc1NlbmRl",
-            "ck5ld0FjY291bnQYOCABKAhSEmlzU2VuZGVyTmV3QWNjb3VudBIsChFhZnRl",
-            "clJlYWREdXJhdGlvbhg5IAEoDVIRYWZ0ZXJSZWFkRHVyYXRpb24SLgoSaXNT",
-            "ZW5kZXJTdXNwaWNpb3VzGDogASgIUhJpc1NlbmRlclN1c3BpY2lvdXMSXQoM",
-            "YXBwZWFsU3RhdHVzGDsgASgOMjkuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3lu",
-            "Yy5Db252ZXJzYXRpb24uR3JvdXBBcHBlYWxTdGF0dXNSDGFwcGVhbFN0YXR1",
-            "cxIqChBhcHBlYWxVcGRhdGVUaW1lGDwgASgEUhBhcHBlYWxVcGRhdGVUaW1l",
-            "Ej4KGmF1dGhBZ2VudFBhcmVudENvbXBhbnlOYW1lGD0gASgJUhphdXRoQWdl",
-            "bnRQYXJlbnRDb21wYW55TmFtZRI4ChdhdXRoQWdlbnRPYmFQaG9uZU51bWJl",
-            "chg+IAEoCVIXYXV0aEFnZW50T2JhUGhvbmVOdW1iZXISaAoUaWRlbnRpdHlW",
-            "ZXJpZmljYXRpb24YPyABKAsyNC5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5j",
-            "LklkZW50aXR5VmVyaWZpY2F0aW9uU3RhdGVSFGlkZW50aXR5VmVyaWZpY2F0",
-            "aW9uEjcKC2FjcDJTZXR0aW5nGEAgASgLMhUuV0FDb21tb24uQUNQMlNldHRp",
-            "bmdSC2FjcDJTZXR0aW5nEjAKE2FjcDJIaXN0b3J5V2l0aGhlbGQYQSABKAhS",
-            "E2FjcDJIaXN0b3J5V2l0aGhlbGQSTQoNZ3JvdXBSb290S2V5cxhCIAMoCzIn",
-            "LldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuR3JvdXBSb290S2V5Ug1ncm91",
-            "cFJvb3RLZXlzEiAKC2lzV29ya0dyb3VwGEMgASgIUgtpc1dvcmtHcm91cBIg",
-            "Cgtub25FMkVlVHlwZRhEIAEoBVILbm9uRTJFZVR5cGUSiwEKJ2NvbnRhY3RB",
-            "Y2NvdW50RW5jcnlwdGlvbkF0dGVzdGF0aW9uVHlwZRhFIAEoDjIxLldBV2Vi",
-            "UHJvdG9idWZzQWVhLk5vbkUyRUVBdHRlc3RhdGlvbi5BY2NvdW50VHlwZVIn",
-            "Y29udGFjdEFjY291bnRFbmNyeXB0aW9uQXR0ZXN0YXRpb25UeXBlImIKEUdy",
-            "b3VwQXBwZWFsU3RhdHVzEg0KCU5PX0FQUEVBTBAAEhQKEEFQUEVBTF9JTl9S",
-            "RVZJRVcQARITCg9BUFBFQUxfQVBQUk9WRUQQAhITCg9BUFBFQUxfUkVKRUNU",
-            "RUQQAyKAAgoYRW5kT2ZIaXN0b3J5VHJhbnNmZXJUeXBlEjAKLENPTVBMRVRF",
-            "X0JVVF9NT1JFX01FU1NBR0VTX1JFTUFJTl9PTl9QUklNQVJZEAASMgouQ09N",
-            "UExFVEVfQU5EX05PX01PUkVfTUVTU0FHRV9SRU1BSU5fT05fUFJJTUFSWRAB",
-            "EjoKNkNPTVBMRVRFX09OX0RFTUFORF9TWU5DX0JVVF9NT1JFX01TR19SRU1B",
-            "SU5fT05fUFJJTUFSWRACEkIKPkNPTVBMRVRFX09OX0RFTUFORF9TWU5DX1dJ",
-            "VEhfTU9SRV9NU0dfT05fUFJJTUFSWV9CVVRfTk9fQUNDRVNTEAMijwIKB0Fj",
-            "Y291bnQSEAoDbGlkGAEgASgJUgNsaWQSGgoIdXNlcm5hbWUYAiABKAlSCHVz",
-            "ZXJuYW1lEiAKC2NvdW50cnlDb2RlGAMgASgJUgtjb3VudHJ5Q29kZRIsChFp",
-            "c1VzZXJuYW1lRGVsZXRlZBgEIAEoCFIRaXNVc2VybmFtZURlbGV0ZWQSUwoM",
-            "cG5MZWFyblN0YXRlGAYgASgOMi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3lu",
-            "Yy5BY2NvdW50LlBuTGVhcm5TdGF0ZVIMcG5MZWFyblN0YXRlIjEKDFBuTGVh",
-            "cm5TdGF0ZRIJCgVVTlNFVBAAEgoKBlNIQVJFRBABEgoKBkhJRERFThACIuQB",
-            "ChBHcm91cFBhcnRpY2lwYW50EhgKB3VzZXJKSUQYASACKAlSB3VzZXJKSUQS",
-            "RAoEcmFuaxgCIAEoDjIwLldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuR3Jv",
-            "dXBQYXJ0aWNpcGFudC5SYW5rUgRyYW5rEkAKC21lbWJlckxhYmVsGAMgASgL",
-            "Mh4uV0FXZWJQcm90b2J1ZnNFMkUuTWVtYmVyTGFiZWxSC21lbWJlckxhYmVs",
-            "Ii4KBFJhbmsSCwoHUkVHVUxBUhAAEgkKBUFETUlOEAESDgoKU1VQRVJBRE1J",
-            "ThACIsUBCg9QYXN0UGFydGljaXBhbnQSGAoHdXNlckpJRBgBIAEoCVIHdXNl",
-            "ckpJRBJYCgtsZWF2ZVJlYXNvbhgCIAEoDjI2LldBV2ViUHJvdG9idWZzSGlz",
-            "dG9yeVN5bmMuUGFzdFBhcnRpY2lwYW50LkxlYXZlUmVhc29uUgtsZWF2ZVJl",
-            "YXNvbhIYCgdsZWF2ZVRTGAMgASgEUgdsZWF2ZVRTIiQKC0xlYXZlUmVhc29u",
-            "EggKBExFRlQQABILCgdSRU1PVkVEEAEimgIKG09taXR0ZWRDb252ZXJzYXRp",
-            "b25NZXRhZGF0YRIeCgpzbmFwc2hvdElEGAEgASgJUgpzbmFwc2hvdElEEjAK",
-            "E3NuYXBzaG90VGltZXN0YW1wTVMYAiABKARSE3NuYXBzaG90VGltZXN0YW1w",
-            "TVMSHgoKYmF0Y2hJbmRleBgDIAEoDVIKYmF0Y2hJbmRleBIeCgpiYXRjaENv",
-            "dW50GAQgASgNUgpiYXRjaENvdW50EhoKCGNvbXBsZXRlGAUgASgIUghjb21w",
-            "bGV0ZRJNCg1jb252ZXJzYXRpb25zGAYgAygLMicuV0FXZWJQcm90b2J1ZnNI",
-            "aXN0b3J5U3luYy5Db252ZXJzYXRpb25SDWNvbnZlcnNhdGlvbnMiVQoZSWRl",
-            "bnRpdHlWZXJpZmljYXRpb25TdGF0ZRIaCgh2ZXJpZmllZBgBIAEoCFIIdmVy",
-            "aWZpZWQSHAoJYWN0aW9uU2VxGAIgASgEUglhY3Rpb25TZXEiXAoMR3JvdXBS",
-            "b290S2V5EhQKBWtleUlEGAEgASgJUgVrZXlJRBIYCgdyb290S2V5GAIgASgM",
-            "Ugdyb290S2V5EhwKCWlzQ3VycmVudBgDIAEoCFIJaXNDdXJyZW50IkcKF1Bo",
-            "b25lTnVtYmVyVG9MSURNYXBwaW5nEhQKBXBuSklEGAEgASgJUgVwbkpJRBIW",
-            "CgZsaWRKSUQYAiABKAlSBmxpZEpJRCKTAQoNSW5saW5lQ29udGFjdBIUCgVw",
-            "bkpJRBgBIAEoCVIFcG5KSUQSFgoGbGlkSklEGAIgASgJUgZsaWRKSUQSGgoI",
-            "ZnVsbE5hbWUYAyABKAlSCGZ1bGxOYW1lEhwKCWZpcnN0TmFtZRgEIAEoCVIJ",
-            "Zmlyc3ROYW1lEhoKCHVzZXJuYW1lGAUgASgJUgh1c2VybmFtZSJtCg5IaXN0",
-            "b3J5U3luY01zZxI7CgdtZXNzYWdlGAEgASgLMiEuV0FXZWJQcm90b2J1ZnNX",
-            "ZWIuV2ViTWVzc2FnZUluZm9SB21lc3NhZ2USHgoKbXNnT3JkZXJJRBgCIAEo",
-            "BFIKbXNnT3JkZXJJRCI2CghQdXNobmFtZRIOCgJJRBgBIAEoCVICSUQSGgoI",
-            "cHVzaG5hbWUYAiABKAlSCHB1c2huYW1lImMKEVdhbGxwYXBlclNldHRpbmdz",
-            "EhoKCGZpbGVuYW1lGAEgASgJUghmaWxlbmFtZRIYCgdvcGFjaXR5GAIgASgN",
-            "UgdvcGFjaXR5EhgKB2lzR2VuQWkYAyABKAhSB2lzR2VuQWkimgwKDkdsb2Jh",
-            "bFNldHRpbmdzEl4KE2xpZ2h0VGhlbWVXYWxscGFwZXIYASABKAsyLC5XQVdl",
-            "YlByb3RvYnVmc0hpc3RvcnlTeW5jLldhbGxwYXBlclNldHRpbmdzUhNsaWdo",
-            "dFRoZW1lV2FsbHBhcGVyElQKD21lZGlhVmlzaWJpbGl0eRgCIAEoDjIqLldB",
-            "V2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuTWVkaWFWaXNpYmlsaXR5Ug9tZWRp",
-            "YVZpc2liaWxpdHkSXAoSZGFya1RoZW1lV2FsbHBhcGVyGAMgASgLMiwuV0FX",
-            "ZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5XYWxscGFwZXJTZXR0aW5nc1ISZGFy",
-            "a1RoZW1lV2FsbHBhcGVyElsKEGF1dG9Eb3dubG9hZFdpRmkYBCABKAsyLy5X",
-            "QVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkF1dG9Eb3dubG9hZFNldHRpbmdz",
-            "UhBhdXRvRG93bmxvYWRXaUZpEmMKFGF1dG9Eb3dubG9hZENlbGx1bGFyGAUg",
-            "ASgLMi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5BdXRvRG93bmxvYWRT",
-            "ZXR0aW5nc1IUYXV0b0Rvd25sb2FkQ2VsbHVsYXISYQoTYXV0b0Rvd25sb2Fk",
-            "Um9hbWluZxgGIAEoCzIvLldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuQXV0",
-            "b0Rvd25sb2FkU2V0dGluZ3NSE2F1dG9Eb3dubG9hZFJvYW1pbmcSTgoic2hv",
-            "d0luZGl2aWR1YWxOb3RpZmljYXRpb25zUHJldmlldxgHIAEoCFIic2hvd0lu",
-            "ZGl2aWR1YWxOb3RpZmljYXRpb25zUHJldmlldxJECh1zaG93R3JvdXBOb3Rp",
-            "ZmljYXRpb25zUHJldmlldxgIIAEoCFIdc2hvd0dyb3VwTm90aWZpY2F0aW9u",
-            "c1ByZXZpZXcSOgoYZGlzYXBwZWFyaW5nTW9kZUR1cmF0aW9uGAkgASgFUhhk",
-            "aXNhcHBlYXJpbmdNb2RlRHVyYXRpb24SPAoZZGlzYXBwZWFyaW5nTW9kZVRp",
-            "bWVzdGFtcBgKIAEoA1IZZGlzYXBwZWFyaW5nTW9kZVRpbWVzdGFtcBJdChJh",
-            "dmF0YXJVc2VyU2V0dGluZ3MYCyABKAsyLS5XQVdlYlByb3RvYnVmc0hpc3Rv",
-            "cnlTeW5jLkF2YXRhclVzZXJTZXR0aW5nc1ISYXZhdGFyVXNlclNldHRpbmdz",
-            "EhoKCGZvbnRTaXplGAwgASgFUghmb250U2l6ZRI0ChVzZWN1cml0eU5vdGlm",
-            "aWNhdGlvbnMYDSABKAhSFXNlY3VyaXR5Tm90aWZpY2F0aW9ucxIuChJhdXRv",
-            "VW5hcmNoaXZlQ2hhdHMYDiABKAhSEmF1dG9VbmFyY2hpdmVDaGF0cxIqChB2",
-            "aWRlb1F1YWxpdHlNb2RlGA8gASgFUhB2aWRlb1F1YWxpdHlNb2RlEioKEHBo",
-            "b3RvUXVhbGl0eU1vZGUYECABKAVSEHBob3RvUXVhbGl0eU1vZGUSdwoeaW5k",
-            "aXZpZHVhbE5vdGlmaWNhdGlvblNldHRpbmdzGBEgASgLMi8uV0FXZWJQcm90",
-            "b2J1ZnNIaXN0b3J5U3luYy5Ob3RpZmljYXRpb25TZXR0aW5nc1IeaW5kaXZp",
-            "ZHVhbE5vdGlmaWNhdGlvblNldHRpbmdzEm0KGWdyb3VwTm90aWZpY2F0aW9u",
-            "U2V0dGluZ3MYEiABKAsyLy5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLk5v",
-            "dGlmaWNhdGlvblNldHRpbmdzUhlncm91cE5vdGlmaWNhdGlvblNldHRpbmdz",
-            "ElwKEGNoYXRMb2NrU2V0dGluZ3MYEyABKAsyMC5XQVdlYlByb3RvYnVmc0No",
-            "YXRMb2NrU2V0dGluZ3MuQ2hhdExvY2tTZXR0aW5nc1IQY2hhdExvY2tTZXR0",
-            "aW5ncxJAChtjaGF0RGJMaWRNaWdyYXRpb25UaW1lc3RhbXAYFCABKANSG2No",
-            "YXREYkxpZE1pZ3JhdGlvblRpbWVzdGFtcCK4AQoUQXV0b0Rvd25sb2FkU2V0",
-            "dGluZ3MSJgoOZG93bmxvYWRJbWFnZXMYASABKAhSDmRvd25sb2FkSW1hZ2Vz",
-            "EiQKDWRvd25sb2FkQXVkaW8YAiABKAhSDWRvd25sb2FkQXVkaW8SJAoNZG93",
-            "bmxvYWRWaWRlbxgDIAEoCFINZG93bmxvYWRWaWRlbxIsChFkb3dubG9hZERv",
-            "Y3VtZW50cxgEIAEoCFIRZG93bmxvYWREb2N1bWVudHMiuQMKD1N0aWNrZXJN",
-            "ZXRhZGF0YRIQCgNVUkwYASABKAlSA1VSTBIeCgpmaWxlU0hBMjU2GAIgASgM",
-            "UgpmaWxlU0hBMjU2EiQKDWZpbGVFbmNTSEEyNTYYAyABKAxSDWZpbGVFbmNT",
-            "SEEyNTYSGgoIbWVkaWFLZXkYBCABKAxSCG1lZGlhS2V5EhoKCG1pbWV0eXBl",
-            "GAUgASgJUghtaW1ldHlwZRIWCgZoZWlnaHQYBiABKA1SBmhlaWdodBIUCgV3",
-            "aWR0aBgHIAEoDVIFd2lkdGgSHgoKZGlyZWN0UGF0aBgIIAEoCVIKZGlyZWN0",
-            "UGF0aBIeCgpmaWxlTGVuZ3RoGAkgASgEUgpmaWxlTGVuZ3RoEhYKBndlaWdo",
-            "dBgKIAEoAlIGd2VpZ2h0EiwKEWxhc3RTdGlja2VyU2VudFRTGAsgASgDUhFs",
-            "YXN0U3RpY2tlclNlbnRUUxIaCghpc0xvdHRpZRgMIAEoCFIIaXNMb3R0aWUS",
-            "HAoJaW1hZ2VIYXNoGA0gASgJUglpbWFnZUhhc2gSKAoPaXNBdmF0YXJTdGlj",
-            "a2VyGA4gASgIUg9pc0F2YXRhclN0aWNrZXIihgEKEFBhc3RQYXJ0aWNpcGFu",
-            "dHMSGgoIZ3JvdXBKSUQYASABKAlSCGdyb3VwSklEElYKEHBhc3RQYXJ0aWNp",
-            "cGFudHMYAiADKAsyKi5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLlBhc3RQ",
-            "YXJ0aWNpcGFudFIQcGFzdFBhcnRpY2lwYW50cyJEChJBdmF0YXJVc2VyU2V0",
-            "dGluZ3MSEgoERkJJRBgBIAEoCVIERkJJRBIaCghwYXNzd29yZBgCIAEoCVII",
-            "cGFzc3dvcmQijAIKFE5vdGlmaWNhdGlvblNldHRpbmdzEiYKDm1lc3NhZ2VW",
-            "aWJyYXRlGAEgASgJUg5tZXNzYWdlVmlicmF0ZRIiCgxtZXNzYWdlUG9wdXAY",
-            "AiABKAlSDG1lc3NhZ2VQb3B1cBIiCgxtZXNzYWdlTGlnaHQYAyABKAlSDG1l",
-            "c3NhZ2VMaWdodBI6Chhsb3dQcmlvcml0eU5vdGlmaWNhdGlvbnMYBCABKAhS",
-            "GGxvd1ByaW9yaXR5Tm90aWZpY2F0aW9ucxImCg5yZWFjdGlvbnNNdXRlZBgF",
-            "IAEoCFIOcmVhY3Rpb25zTXV0ZWQSIAoLY2FsbFZpYnJhdGUYBiABKAlSC2Nh",
-            "bGxWaWJyYXRlKi8KD01lZGlhVmlzaWJpbGl0eRILCgdERUZBVUxUEAASBwoD",
-            "T0ZGEAESBgoCT04QAipFChRQcml2YWN5U3lzdGVtTWVzc2FnZRIMCghFMkVF",
-            "X01TRxABEg4KCk5FMkVFX1NFTEYQAhIPCgtORTJFRV9PVEhFUhADQvwBCh1j",
-            "b20uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luY0IeV0FXZWJQcm90b2J1ZnNI",
-            "aXN0b3J5U3luY1Byb3RvUAFaJ2dvLm1hdS5maS93aGF0c21lb3cvcHJvdG8v",
-            "d2FIaXN0b3J5U3luY6ICA1dYWKoCKVdoYXRzbWVvdy5Qcm90by5XQVdlYlBy",
-            "b3RvYnVmc0hpc3RvcnlTeW5jygIZV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3lu",
-            "Y+ICJVdBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmNcR1BCTWV0YWRhdGHqAhlX",
-            "QVdlYlByb3RvYnVmc0hpc3RvcnlTeW5j"));
+            "bmFwc2hvdElEEhgKB3NwaWVLZXkYGyABKAxSB3NwaWVLZXkiNwoSQm90QUlX",
+            "YWl0TGlzdFN0YXRlEg8KC0lOX1dBSVRMSVNUEAASEAoMQUlfQVZBSUxBQkxF",
+            "EAEirgEKD0hpc3RvcnlTeW5jVHlwZRIVChFJTklUSUFMX0JPT1RTVFJBUBAA",
+            "EhUKEUlOSVRJQUxfU1RBVFVTX1YzEAESCAoERlVMTBACEgoKBlJFQ0VOVBAD",
+            "Eg0KCVBVU0hfTkFNRRAEEhUKEU5PTl9CTE9DS0lOR19EQVRBEAUSDQoJT05f",
+            "REVNQU5EEAYSIgoeUkVDRU5UX0NPTlZFUlNBVElPTlNfT05fREVNQU5EEAki",
+            "rh4KDENvbnZlcnNhdGlvbhIOCgJJRBgBIAIoCVICSUQSRQoIbWVzc2FnZXMY",
+            "AiADKAsyKS5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkhpc3RvcnlTeW5j",
+            "TXNnUghtZXNzYWdlcxIWCgZuZXdKSUQYAyABKAlSBm5ld0pJRBIWCgZvbGRK",
+            "SUQYBCABKAlSBm9sZEpJRBIqChBsYXN0TXNnVGltZXN0YW1wGAUgASgEUhBs",
+            "YXN0TXNnVGltZXN0YW1wEiAKC3VucmVhZENvdW50GAYgASgNUgt1bnJlYWRD",
+            "b3VudBIaCghyZWFkT25seRgHIAEoCFIIcmVhZE9ubHkSMgoUZW5kT2ZIaXN0",
+            "b3J5VHJhbnNmZXIYCCABKAhSFGVuZE9mSGlzdG9yeVRyYW5zZmVyEjAKE2Vw",
+            "aGVtZXJhbEV4cGlyYXRpb24YCSABKA1SE2VwaGVtZXJhbEV4cGlyYXRpb24S",
+            "PAoZZXBoZW1lcmFsU2V0dGluZ1RpbWVzdGFtcBgKIAEoA1IZZXBoZW1lcmFs",
+            "U2V0dGluZ1RpbWVzdGFtcBJ8ChhlbmRPZkhpc3RvcnlUcmFuc2ZlclR5cGUY",
+            "CyABKA4yQC5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkNvbnZlcnNhdGlv",
+            "bi5FbmRPZkhpc3RvcnlUcmFuc2ZlclR5cGVSGGVuZE9mSGlzdG9yeVRyYW5z",
+            "ZmVyVHlwZRI0ChVjb252ZXJzYXRpb25UaW1lc3RhbXAYDCABKARSFWNvbnZl",
+            "cnNhdGlvblRpbWVzdGFtcBISCgRuYW1lGA0gASgJUgRuYW1lEhQKBXBIYXNo",
+            "GA4gASgJUgVwSGFzaBIYCgdub3RTcGFtGA8gASgIUgdub3RTcGFtEhoKCGFy",
+            "Y2hpdmVkGBAgASgIUghhcmNoaXZlZBJPChBkaXNhcHBlYXJpbmdNb2RlGBEg",
+            "ASgLMiMuV0FXZWJQcm90b2J1ZnNFMkUuRGlzYXBwZWFyaW5nTW9kZVIQZGlz",
+            "YXBwZWFyaW5nTW9kZRIuChJ1bnJlYWRNZW50aW9uQ291bnQYEiABKA1SEnVu",
+            "cmVhZE1lbnRpb25Db3VudBImCg5tYXJrZWRBc1VucmVhZBgTIAEoCFIObWFy",
+            "a2VkQXNVbnJlYWQSTQoLcGFydGljaXBhbnQYFCADKAsyKy5XQVdlYlByb3Rv",
+            "YnVmc0hpc3RvcnlTeW5jLkdyb3VwUGFydGljaXBhbnRSC3BhcnRpY2lwYW50",
+            "EhgKB3RjVG9rZW4YFSABKAxSB3RjVG9rZW4SKgoQdGNUb2tlblRpbWVzdGFt",
+            "cBgWIAEoBFIQdGNUb2tlblRpbWVzdGFtcBI8Chljb250YWN0UHJpbWFyeUlk",
+            "ZW50aXR5S2V5GBcgASgMUhljb250YWN0UHJpbWFyeUlkZW50aXR5S2V5EhYK",
+            "BnBpbm5lZBgYIAEoDVIGcGlubmVkEiAKC211dGVFbmRUaW1lGBkgASgEUgtt",
+            "dXRlRW5kVGltZRJKCgl3YWxscGFwZXIYGiABKAsyLC5XQVdlYlByb3RvYnVm",
+            "c0hpc3RvcnlTeW5jLldhbGxwYXBlclNldHRpbmdzUgl3YWxscGFwZXISVAoP",
+            "bWVkaWFWaXNpYmlsaXR5GBsgASgOMiouV0FXZWJQcm90b2J1ZnNIaXN0b3J5",
+            "U3luYy5NZWRpYVZpc2liaWxpdHlSD21lZGlhVmlzaWJpbGl0eRI2ChZ0Y1Rv",
+            "a2VuU2VuZGVyVGltZXN0YW1wGBwgASgEUhZ0Y1Rva2VuU2VuZGVyVGltZXN0",
+            "YW1wEhwKCXN1c3BlbmRlZBgdIAEoCFIJc3VzcGVuZGVkEh4KCnRlcm1pbmF0",
+            "ZWQYHiABKAhSCnRlcm1pbmF0ZWQSHAoJY3JlYXRlZEF0GB8gASgEUgljcmVh",
+            "dGVkQXQSHAoJY3JlYXRlZEJ5GCAgASgJUgljcmVhdGVkQnkSIAoLZGVzY3Jp",
+            "cHRpb24YISABKAlSC2Rlc2NyaXB0aW9uEhgKB3N1cHBvcnQYIiABKAhSB3N1",
+            "cHBvcnQSJAoNaXNQYXJlbnRHcm91cBgjIAEoCFINaXNQYXJlbnRHcm91cBIk",
+            "Cg1wYXJlbnRHcm91cElEGCUgASgJUg1wYXJlbnRHcm91cElEEiwKEWlzRGVm",
+            "YXVsdFN1Ymdyb3VwGCQgASgIUhFpc0RlZmF1bHRTdWJncm91cBIgCgtkaXNw",
+            "bGF5TmFtZRgmIAEoCVILZGlzcGxheU5hbWUSFAoFcG5KSUQYJyABKAlSBXBu",
+            "SklEEh4KCnNoYXJlT3duUG4YKCABKAhSCnNoYXJlT3duUG4SNAoVcG5oRHVw",
+            "bGljYXRlTGlkVGhyZWFkGCkgASgIUhVwbmhEdXBsaWNhdGVMaWRUaHJlYWQS",
+            "FgoGbGlkSklEGCogASgJUgZsaWRKSUQSGgoIdXNlcm5hbWUYKyABKAlSCHVz",
+            "ZXJuYW1lEiQKDWxpZE9yaWdpblR5cGUYLCABKAlSDWxpZE9yaWdpblR5cGUS",
+            "JAoNY29tbWVudHNDb3VudBgtIAEoDVINY29tbWVudHNDb3VudBIWCgZsb2Nr",
+            "ZWQYLiABKAhSBmxvY2tlZBJlChVzeXN0ZW1NZXNzYWdlVG9JbnNlcnQYLyAB",
+            "KA4yLy5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLlByaXZhY3lTeXN0ZW1N",
+            "ZXNzYWdlUhVzeXN0ZW1NZXNzYWdlVG9JbnNlcnQSKgoQY2FwaUNyZWF0ZWRH",
+            "cm91cBgwIAEoCFIQY2FwaUNyZWF0ZWRHcm91cBIeCgphY2NvdW50TGlkGDEg",
+            "ASgJUgphY2NvdW50TGlkEiIKDGxpbWl0U2hhcmluZxgyIAEoCFIMbGltaXRT",
+            "aGFyaW5nEkIKHGxpbWl0U2hhcmluZ1NldHRpbmdUaW1lc3RhbXAYMyABKANS",
+            "HGxpbWl0U2hhcmluZ1NldHRpbmdUaW1lc3RhbXASUAoTbGltaXRTaGFyaW5n",
+            "VHJpZ2dlchg0IAEoDjIeLldBQ29tbW9uLkxpbWl0U2hhcmluZy5UcmlnZ2Vy",
+            "UhNsaW1pdFNoYXJpbmdUcmlnZ2VyEjwKGWxpbWl0U2hhcmluZ0luaXRpYXRl",
+            "ZEJ5TWUYNSABKAhSGWxpbWl0U2hhcmluZ0luaXRpYXRlZEJ5TWUSMgoUbWFp",
+            "YmFBaVRocmVhZEVuYWJsZWQYNiABKAhSFG1haWJhQWlUaHJlYWRFbmFibGVk",
+            "EjoKGGlzTWFya2V0aW5nTWVzc2FnZVRocmVhZBg3IAEoCFIYaXNNYXJrZXRp",
+            "bmdNZXNzYWdlVGhyZWFkEi4KEmlzU2VuZGVyTmV3QWNjb3VudBg4IAEoCFIS",
+            "aXNTZW5kZXJOZXdBY2NvdW50EiwKEWFmdGVyUmVhZER1cmF0aW9uGDkgASgN",
+            "UhFhZnRlclJlYWREdXJhdGlvbhIuChJpc1NlbmRlclN1c3BpY2lvdXMYOiAB",
+            "KAhSEmlzU2VuZGVyU3VzcGljaW91cxJdCgxhcHBlYWxTdGF0dXMYOyABKA4y",
+            "OS5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkNvbnZlcnNhdGlvbi5Hcm91",
+            "cEFwcGVhbFN0YXR1c1IMYXBwZWFsU3RhdHVzEioKEGFwcGVhbFVwZGF0ZVRp",
+            "bWUYPCABKARSEGFwcGVhbFVwZGF0ZVRpbWUSPgoaYXV0aEFnZW50UGFyZW50",
+            "Q29tcGFueU5hbWUYPSABKAlSGmF1dGhBZ2VudFBhcmVudENvbXBhbnlOYW1l",
+            "EjgKF2F1dGhBZ2VudE9iYVBob25lTnVtYmVyGD4gASgJUhdhdXRoQWdlbnRP",
+            "YmFQaG9uZU51bWJlchJoChRpZGVudGl0eVZlcmlmaWNhdGlvbhg/IAEoCzI0",
+            "LldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuSWRlbnRpdHlWZXJpZmljYXRp",
+            "b25TdGF0ZVIUaWRlbnRpdHlWZXJpZmljYXRpb24SNwoLYWNwMlNldHRpbmcY",
+            "QCABKAsyFS5XQUNvbW1vbi5BQ1AyU2V0dGluZ1ILYWNwMlNldHRpbmcSMAoT",
+            "YWNwMkhpc3RvcnlXaXRoaGVsZBhBIAEoCFITYWNwMkhpc3RvcnlXaXRoaGVs",
+            "ZBJNCg1ncm91cFJvb3RLZXlzGEIgAygLMicuV0FXZWJQcm90b2J1ZnNIaXN0",
+            "b3J5U3luYy5Hcm91cFJvb3RLZXlSDWdyb3VwUm9vdEtleXMSIAoLaXNXb3Jr",
+            "R3JvdXAYQyABKAhSC2lzV29ya0dyb3VwEiAKC25vbkUyRWVUeXBlGEQgASgF",
+            "Ugtub25FMkVlVHlwZRKLAQonY29udGFjdEFjY291bnRFbmNyeXB0aW9uQXR0",
+            "ZXN0YXRpb25UeXBlGEUgASgOMjEuV0FXZWJQcm90b2J1ZnNBZWEuTm9uRTJF",
+            "RUF0dGVzdGF0aW9uLkFjY291bnRUeXBlUidjb250YWN0QWNjb3VudEVuY3J5",
+            "cHRpb25BdHRlc3RhdGlvblR5cGUSQAobdW5yZWFkUmVwbHlUb015TWVzc2Fn",
+            "ZUNvdW50GEYgASgNUht1bnJlYWRSZXBseVRvTXlNZXNzYWdlQ291bnQSQgoF",
+            "ZHJhZnQYRyABKAsyLC5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLkNvbnZl",
+            "cnNhdGlvbkRyYWZ0UgVkcmFmdCJiChFHcm91cEFwcGVhbFN0YXR1cxINCglO",
+            "T19BUFBFQUwQABIUChBBUFBFQUxfSU5fUkVWSUVXEAESEwoPQVBQRUFMX0FQ",
+            "UFJPVkVEEAISEwoPQVBQRUFMX1JFSkVDVEVEEAMigAIKGEVuZE9mSGlzdG9y",
+            "eVRyYW5zZmVyVHlwZRIwCixDT01QTEVURV9CVVRfTU9SRV9NRVNTQUdFU19S",
+            "RU1BSU5fT05fUFJJTUFSWRAAEjIKLkNPTVBMRVRFX0FORF9OT19NT1JFX01F",
+            "U1NBR0VfUkVNQUlOX09OX1BSSU1BUlkQARI6CjZDT01QTEVURV9PTl9ERU1B",
+            "TkRfU1lOQ19CVVRfTU9SRV9NU0dfUkVNQUlOX09OX1BSSU1BUlkQAhJCCj5D",
+            "T01QTEVURV9PTl9ERU1BTkRfU1lOQ19XSVRIX01PUkVfTVNHX09OX1BSSU1B",
+            "UllfQlVUX05PX0FDQ0VTUxADIpACCgxHcm91cFJvb3RLZXkSFAoFa2V5SUQY",
+            "ASABKAlSBWtleUlEEhgKB3Jvb3RLZXkYAiABKAxSB3Jvb3RLZXkSHAoJaXND",
+            "dXJyZW50GAMgASgIUglpc0N1cnJlbnQSLgoSY3JlYXRlZFRpbWVzdGFtcE1T",
+            "GAQgASgDUhJjcmVhdGVkVGltZXN0YW1wTVMSTwoJa2V5U291cmNlGAUgASgO",
+            "MjEuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5Hcm91cFJvb3RLZXkuS2V5",
+            "U291cmNlUglrZXlTb3VyY2UiMQoJS2V5U291cmNlEgsKB1VOS05PV04QABIL",
+            "CgdUUlVTVEVEEAESCgoGTUVNQkVSEAIijwIKB0FjY291bnQSEAoDbGlkGAEg",
+            "ASgJUgNsaWQSGgoIdXNlcm5hbWUYAiABKAlSCHVzZXJuYW1lEiAKC2NvdW50",
+            "cnlDb2RlGAMgASgJUgtjb3VudHJ5Q29kZRIsChFpc1VzZXJuYW1lRGVsZXRl",
+            "ZBgEIAEoCFIRaXNVc2VybmFtZURlbGV0ZWQSUwoMcG5MZWFyblN0YXRlGAYg",
+            "ASgOMi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5BY2NvdW50LlBuTGVh",
+            "cm5TdGF0ZVIMcG5MZWFyblN0YXRlIjEKDFBuTGVhcm5TdGF0ZRIJCgVVTlNF",
+            "VBAAEgoKBlNIQVJFRBABEgoKBkhJRERFThACIuQBChBHcm91cFBhcnRpY2lw",
+            "YW50EhgKB3VzZXJKSUQYASACKAlSB3VzZXJKSUQSRAoEcmFuaxgCIAEoDjIw",
+            "LldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuR3JvdXBQYXJ0aWNpcGFudC5S",
+            "YW5rUgRyYW5rEkAKC21lbWJlckxhYmVsGAMgASgLMh4uV0FXZWJQcm90b2J1",
+            "ZnNFMkUuTWVtYmVyTGFiZWxSC21lbWJlckxhYmVsIi4KBFJhbmsSCwoHUkVH",
+            "VUxBUhAAEgkKBUFETUlOEAESDgoKU1VQRVJBRE1JThACIsUBCg9QYXN0UGFy",
+            "dGljaXBhbnQSGAoHdXNlckpJRBgBIAEoCVIHdXNlckpJRBJYCgtsZWF2ZVJl",
+            "YXNvbhgCIAEoDjI2LldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuUGFzdFBh",
+            "cnRpY2lwYW50LkxlYXZlUmVhc29uUgtsZWF2ZVJlYXNvbhIYCgdsZWF2ZVRT",
+            "GAMgASgEUgdsZWF2ZVRTIiQKC0xlYXZlUmVhc29uEggKBExFRlQQABILCgdS",
+            "RU1PVkVEEAEimgIKG09taXR0ZWRDb252ZXJzYXRpb25NZXRhZGF0YRIeCgpz",
+            "bmFwc2hvdElEGAEgASgJUgpzbmFwc2hvdElEEjAKE3NuYXBzaG90VGltZXN0",
+            "YW1wTVMYAiABKARSE3NuYXBzaG90VGltZXN0YW1wTVMSHgoKYmF0Y2hJbmRl",
+            "eBgDIAEoDVIKYmF0Y2hJbmRleBIeCgpiYXRjaENvdW50GAQgASgNUgpiYXRj",
+            "aENvdW50EhoKCGNvbXBsZXRlGAUgASgIUghjb21wbGV0ZRJNCg1jb252ZXJz",
+            "YXRpb25zGAYgAygLMicuV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5Db252",
+            "ZXJzYXRpb25SDWNvbnZlcnNhdGlvbnMiVQoZSWRlbnRpdHlWZXJpZmljYXRp",
+            "b25TdGF0ZRIaCgh2ZXJpZmllZBgBIAEoCFIIdmVyaWZpZWQSHAoJYWN0aW9u",
+            "U2VxGAIgASgEUglhY3Rpb25TZXEimwEKEUNvbnZlcnNhdGlvbkRyYWZ0EjQK",
+            "B2NvbnRlbnQYASABKAsyGi5XQVdlYlByb3RvYnVmc0UyRS5NZXNzYWdlUgdj",
+            "b250ZW50EigKD2VkaXRUaW1lc3RhbXBNUxgCIAEoA1IPZWRpdFRpbWVzdGFt",
+            "cE1TEiYKDmVkaXRvckRldmljZUlEGAMgASgNUg5lZGl0b3JEZXZpY2VJRCJH",
+            "ChdQaG9uZU51bWJlclRvTElETWFwcGluZxIUCgVwbkpJRBgBIAEoCVIFcG5K",
+            "SUQSFgoGbGlkSklEGAIgASgJUgZsaWRKSUQikwEKDUlubGluZUNvbnRhY3QS",
+            "FAoFcG5KSUQYASABKAlSBXBuSklEEhYKBmxpZEpJRBgCIAEoCVIGbGlkSklE",
+            "EhoKCGZ1bGxOYW1lGAMgASgJUghmdWxsTmFtZRIcCglmaXJzdE5hbWUYBCAB",
+            "KAlSCWZpcnN0TmFtZRIaCgh1c2VybmFtZRgFIAEoCVIIdXNlcm5hbWUibQoO",
+            "SGlzdG9yeVN5bmNNc2cSOwoHbWVzc2FnZRgBIAEoCzIhLldBV2ViUHJvdG9i",
+            "dWZzV2ViLldlYk1lc3NhZ2VJbmZvUgdtZXNzYWdlEh4KCm1zZ09yZGVySUQY",
+            "AiABKARSCm1zZ09yZGVySUQiNgoIUHVzaG5hbWUSDgoCSUQYASABKAlSAklE",
+            "EhoKCHB1c2huYW1lGAIgASgJUghwdXNobmFtZSJjChFXYWxscGFwZXJTZXR0",
+            "aW5ncxIaCghmaWxlbmFtZRgBIAEoCVIIZmlsZW5hbWUSGAoHb3BhY2l0eRgC",
+            "IAEoDVIHb3BhY2l0eRIYCgdpc0dlbkFpGAMgASgIUgdpc0dlbkFpIpoMCg5H",
+            "bG9iYWxTZXR0aW5ncxJeChNsaWdodFRoZW1lV2FsbHBhcGVyGAEgASgLMiwu",
+            "V0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5XYWxscGFwZXJTZXR0aW5nc1IT",
+            "bGlnaHRUaGVtZVdhbGxwYXBlchJUCg9tZWRpYVZpc2liaWxpdHkYAiABKA4y",
+            "Ki5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jLk1lZGlhVmlzaWJpbGl0eVIP",
+            "bWVkaWFWaXNpYmlsaXR5ElwKEmRhcmtUaGVtZVdhbGxwYXBlchgDIAEoCzIs",
+            "LldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuV2FsbHBhcGVyU2V0dGluZ3NS",
+            "EmRhcmtUaGVtZVdhbGxwYXBlchJbChBhdXRvRG93bmxvYWRXaUZpGAQgASgL",
+            "Mi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3luYy5BdXRvRG93bmxvYWRTZXR0",
+            "aW5nc1IQYXV0b0Rvd25sb2FkV2lGaRJjChRhdXRvRG93bmxvYWRDZWxsdWxh",
+            "chgFIAEoCzIvLldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmMuQXV0b0Rvd25s",
+            "b2FkU2V0dGluZ3NSFGF1dG9Eb3dubG9hZENlbGx1bGFyEmEKE2F1dG9Eb3du",
+            "bG9hZFJvYW1pbmcYBiABKAsyLy5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5j",
+            "LkF1dG9Eb3dubG9hZFNldHRpbmdzUhNhdXRvRG93bmxvYWRSb2FtaW5nEk4K",
+            "InNob3dJbmRpdmlkdWFsTm90aWZpY2F0aW9uc1ByZXZpZXcYByABKAhSInNo",
+            "b3dJbmRpdmlkdWFsTm90aWZpY2F0aW9uc1ByZXZpZXcSRAodc2hvd0dyb3Vw",
+            "Tm90aWZpY2F0aW9uc1ByZXZpZXcYCCABKAhSHXNob3dHcm91cE5vdGlmaWNh",
+            "dGlvbnNQcmV2aWV3EjoKGGRpc2FwcGVhcmluZ01vZGVEdXJhdGlvbhgJIAEo",
+            "BVIYZGlzYXBwZWFyaW5nTW9kZUR1cmF0aW9uEjwKGWRpc2FwcGVhcmluZ01v",
+            "ZGVUaW1lc3RhbXAYCiABKANSGWRpc2FwcGVhcmluZ01vZGVUaW1lc3RhbXAS",
+            "XQoSYXZhdGFyVXNlclNldHRpbmdzGAsgASgLMi0uV0FXZWJQcm90b2J1ZnNI",
+            "aXN0b3J5U3luYy5BdmF0YXJVc2VyU2V0dGluZ3NSEmF2YXRhclVzZXJTZXR0",
+            "aW5ncxIaCghmb250U2l6ZRgMIAEoBVIIZm9udFNpemUSNAoVc2VjdXJpdHlO",
+            "b3RpZmljYXRpb25zGA0gASgIUhVzZWN1cml0eU5vdGlmaWNhdGlvbnMSLgoS",
+            "YXV0b1VuYXJjaGl2ZUNoYXRzGA4gASgIUhJhdXRvVW5hcmNoaXZlQ2hhdHMS",
+            "KgoQdmlkZW9RdWFsaXR5TW9kZRgPIAEoBVIQdmlkZW9RdWFsaXR5TW9kZRIq",
+            "ChBwaG90b1F1YWxpdHlNb2RlGBAgASgFUhBwaG90b1F1YWxpdHlNb2RlEncK",
+            "HmluZGl2aWR1YWxOb3RpZmljYXRpb25TZXR0aW5ncxgRIAEoCzIvLldBV2Vi",
+            "UHJvdG9idWZzSGlzdG9yeVN5bmMuTm90aWZpY2F0aW9uU2V0dGluZ3NSHmlu",
+            "ZGl2aWR1YWxOb3RpZmljYXRpb25TZXR0aW5ncxJtChlncm91cE5vdGlmaWNh",
+            "dGlvblNldHRpbmdzGBIgASgLMi8uV0FXZWJQcm90b2J1ZnNIaXN0b3J5U3lu",
+            "Yy5Ob3RpZmljYXRpb25TZXR0aW5nc1IZZ3JvdXBOb3RpZmljYXRpb25TZXR0",
+            "aW5ncxJcChBjaGF0TG9ja1NldHRpbmdzGBMgASgLMjAuV0FXZWJQcm90b2J1",
+            "ZnNDaGF0TG9ja1NldHRpbmdzLkNoYXRMb2NrU2V0dGluZ3NSEGNoYXRMb2Nr",
+            "U2V0dGluZ3MSQAobY2hhdERiTGlkTWlncmF0aW9uVGltZXN0YW1wGBQgASgD",
+            "UhtjaGF0RGJMaWRNaWdyYXRpb25UaW1lc3RhbXAiuAEKFEF1dG9Eb3dubG9h",
+            "ZFNldHRpbmdzEiYKDmRvd25sb2FkSW1hZ2VzGAEgASgIUg5kb3dubG9hZElt",
+            "YWdlcxIkCg1kb3dubG9hZEF1ZGlvGAIgASgIUg1kb3dubG9hZEF1ZGlvEiQK",
+            "DWRvd25sb2FkVmlkZW8YAyABKAhSDWRvd25sb2FkVmlkZW8SLAoRZG93bmxv",
+            "YWREb2N1bWVudHMYBCABKAhSEWRvd25sb2FkRG9jdW1lbnRzIvYDCg9TdGlj",
+            "a2VyTWV0YWRhdGESEAoDVVJMGAEgASgJUgNVUkwSHgoKZmlsZVNIQTI1NhgC",
+            "IAEoDFIKZmlsZVNIQTI1NhIkCg1maWxlRW5jU0hBMjU2GAMgASgMUg1maWxl",
+            "RW5jU0hBMjU2EhoKCG1lZGlhS2V5GAQgASgMUghtZWRpYUtleRIaCghtaW1l",
+            "dHlwZRgFIAEoCVIIbWltZXR5cGUSFgoGaGVpZ2h0GAYgASgNUgZoZWlnaHQS",
+            "FAoFd2lkdGgYByABKA1SBXdpZHRoEh4KCmRpcmVjdFBhdGgYCCABKAlSCmRp",
+            "cmVjdFBhdGgSHgoKZmlsZUxlbmd0aBgJIAEoBFIKZmlsZUxlbmd0aBIWCgZ3",
+            "ZWlnaHQYCiABKAJSBndlaWdodBIsChFsYXN0U3RpY2tlclNlbnRUUxgLIAEo",
+            "A1IRbGFzdFN0aWNrZXJTZW50VFMSGgoIaXNMb3R0aWUYDCABKAhSCGlzTG90",
+            "dGllEhwKCWltYWdlSGFzaBgNIAEoCVIJaW1hZ2VIYXNoEigKD2lzQXZhdGFy",
+            "U3RpY2tlchgOIAEoCFIPaXNBdmF0YXJTdGlja2VyEjsKBWF1ZGlvGA8gASgL",
+            "MiUuV0FXZWJQcm90b2J1ZlN5bmNBY3Rpb24uU3RpY2tlckF1ZGlvUgVhdWRp",
+            "byKGAQoQUGFzdFBhcnRpY2lwYW50cxIaCghncm91cEpJRBgBIAEoCVIIZ3Jv",
+            "dXBKSUQSVgoQcGFzdFBhcnRpY2lwYW50cxgCIAMoCzIqLldBV2ViUHJvdG9i",
+            "dWZzSGlzdG9yeVN5bmMuUGFzdFBhcnRpY2lwYW50UhBwYXN0UGFydGljaXBh",
+            "bnRzIkQKEkF2YXRhclVzZXJTZXR0aW5ncxISCgRGQklEGAEgASgJUgRGQklE",
+            "EhoKCHBhc3N3b3JkGAIgASgJUghwYXNzd29yZCKMAgoUTm90aWZpY2F0aW9u",
+            "U2V0dGluZ3MSJgoObWVzc2FnZVZpYnJhdGUYASABKAlSDm1lc3NhZ2VWaWJy",
+            "YXRlEiIKDG1lc3NhZ2VQb3B1cBgCIAEoCVIMbWVzc2FnZVBvcHVwEiIKDG1l",
+            "c3NhZ2VMaWdodBgDIAEoCVIMbWVzc2FnZUxpZ2h0EjoKGGxvd1ByaW9yaXR5",
+            "Tm90aWZpY2F0aW9ucxgEIAEoCFIYbG93UHJpb3JpdHlOb3RpZmljYXRpb25z",
+            "EiYKDnJlYWN0aW9uc011dGVkGAUgASgIUg5yZWFjdGlvbnNNdXRlZBIgCgtj",
+            "YWxsVmlicmF0ZRgGIAEoCVILY2FsbFZpYnJhdGUqLwoPTWVkaWFWaXNpYmls",
+            "aXR5EgsKB0RFRkFVTFQQABIHCgNPRkYQARIGCgJPThACKkUKFFByaXZhY3lT",
+            "eXN0ZW1NZXNzYWdlEgwKCEUyRUVfTVNHEAESDgoKTkUyRUVfU0VMRhACEg8K",
+            "C05FMkVFX09USEVSEANC/AEKHWNvbS5XQVdlYlByb3RvYnVmc0hpc3RvcnlT",
+            "eW5jQh5XQVdlYlByb3RvYnVmc0hpc3RvcnlTeW5jUHJvdG9QAVonZ28ubWF1",
+            "LmZpL3doYXRzbWVvdy9wcm90by93YUhpc3RvcnlTeW5jogIDV1hYqgIpV2hh",
+            "dHNtZW93LlByb3RvLldBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmPKAhlXQVdl",
+            "YlByb3RvYnVmc0hpc3RvcnlTeW5j4gIlV0FXZWJQcm90b2J1ZnNIaXN0b3J5",
+            "U3luY1xHUEJNZXRhZGF0YeoCGVdBV2ViUHJvdG9idWZzSGlzdG9yeVN5bmM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Whatsmeow.Proto.WAWebProtobufSyncAction.WAWebProtobufSyncActionReflection.Descriptor, global::Whatsmeow.Proto.WAWebProtobufsAea.WAWebProtobufsAeaReflection.Descriptor, global::Whatsmeow.Proto.WAWebProtobufsChatLockSettings.WAWebProtobufsChatLockSettingsReflection.Descriptor, global::Whatsmeow.Proto.WAWebProtobufsE2E.WAWebProtobufsE2EReflection.Descriptor, global::Whatsmeow.Proto.WACommon.WACommonReflection.Descriptor, global::Whatsmeow.Proto.WAWebProtobufsWeb.WAWebProtobufsWebReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.MediaVisibility), typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PrivacySystemMessage), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Parser, new[]{ "SyncType", "Conversations", "StatusV3Messages", "ChunkOrder", "Progress", "Pushnames", "GlobalSettings", "ThreadIDUserSecret", "ThreadDsTimeframeOffset", "RecentStickers", "PastParticipants", "CallLogRecords", "AiWaitListState", "PhoneNumberToLidMappings", "CompanionMetaNonce", "ShareableChatIdentifierEncryptionKey", "Accounts", "NctSalt", "InlineContacts", "InlineContactsProvided", "FavoriteStickers", "OmittedConversationMetadata", "OmittedConversationMetadataSnapshotID" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Types.BotAIWaitListState), typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Types.HistorySyncType) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Parser, new[]{ "ID", "Messages", "NewJID", "OldJID", "LastMsgTimestamp", "UnreadCount", "ReadOnly", "EndOfHistoryTransfer", "EphemeralExpiration", "EphemeralSettingTimestamp", "EndOfHistoryTransferType", "ConversationTimestamp", "Name", "PHash", "NotSpam", "Archived", "DisappearingMode", "UnreadMentionCount", "MarkedAsUnread", "Participant", "TcToken", "TcTokenTimestamp", "ContactPrimaryIdentityKey", "Pinned", "MuteEndTime", "Wallpaper", "MediaVisibility", "TcTokenSenderTimestamp", "Suspended", "Terminated", "CreatedAt", "CreatedBy", "Description", "Support", "IsParentGroup", "ParentGroupID", "IsDefaultSubgroup", "DisplayName", "PnJID", "ShareOwnPn", "PnhDuplicateLidThread", "LidJID", "Username", "LidOriginType", "CommentsCount", "Locked", "SystemMessageToInsert", "CapiCreatedGroup", "AccountLid", "LimitSharing", "LimitSharingSettingTimestamp", "LimitSharingTrigger", "LimitSharingInitiatedByMe", "MaibaAiThreadEnabled", "IsMarketingMessageThread", "IsSenderNewAccount", "AfterReadDuration", "IsSenderSuspicious", "AppealStatus", "AppealUpdateTime", "AuthAgentParentCompanyName", "AuthAgentObaPhoneNumber", "IdentityVerification", "Acp2Setting", "Acp2HistoryWithheld", "GroupRootKeys", "IsWorkGroup", "NonE2EeType", "ContactAccountEncryptionAttestationType" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Types.GroupAppealStatus), typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Types.EndOfHistoryTransferType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Parser, new[]{ "SyncType", "Conversations", "StatusV3Messages", "ChunkOrder", "Progress", "Pushnames", "GlobalSettings", "ThreadIDUserSecret", "ThreadDsTimeframeOffset", "RecentStickers", "PastParticipants", "CallLogRecords", "AiWaitListState", "PhoneNumberToLidMappings", "CompanionMetaNonce", "ShareableChatIdentifierEncryptionKey", "Accounts", "NctSalt", "InlineContacts", "InlineContactsProvided", "FavoriteStickers", "OmittedConversationMetadata", "OmittedConversationMetadataSnapshotID", "SpieKey" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Types.BotAIWaitListState), typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySync.Types.HistorySyncType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Parser, new[]{ "ID", "Messages", "NewJID", "OldJID", "LastMsgTimestamp", "UnreadCount", "ReadOnly", "EndOfHistoryTransfer", "EphemeralExpiration", "EphemeralSettingTimestamp", "EndOfHistoryTransferType", "ConversationTimestamp", "Name", "PHash", "NotSpam", "Archived", "DisappearingMode", "UnreadMentionCount", "MarkedAsUnread", "Participant", "TcToken", "TcTokenTimestamp", "ContactPrimaryIdentityKey", "Pinned", "MuteEndTime", "Wallpaper", "MediaVisibility", "TcTokenSenderTimestamp", "Suspended", "Terminated", "CreatedAt", "CreatedBy", "Description", "Support", "IsParentGroup", "ParentGroupID", "IsDefaultSubgroup", "DisplayName", "PnJID", "ShareOwnPn", "PnhDuplicateLidThread", "LidJID", "Username", "LidOriginType", "CommentsCount", "Locked", "SystemMessageToInsert", "CapiCreatedGroup", "AccountLid", "LimitSharing", "LimitSharingSettingTimestamp", "LimitSharingTrigger", "LimitSharingInitiatedByMe", "MaibaAiThreadEnabled", "IsMarketingMessageThread", "IsSenderNewAccount", "AfterReadDuration", "IsSenderSuspicious", "AppealStatus", "AppealUpdateTime", "AuthAgentParentCompanyName", "AuthAgentObaPhoneNumber", "IdentityVerification", "Acp2Setting", "Acp2HistoryWithheld", "GroupRootKeys", "IsWorkGroup", "NonE2EeType", "ContactAccountEncryptionAttestationType", "UnreadReplyToMyMessageCount", "Draft" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Types.GroupAppealStatus), typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Conversation.Types.EndOfHistoryTransferType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Parser, new[]{ "KeyID", "RootKey", "IsCurrent", "CreatedTimestampMS", "KeySource" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Account), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Account.Parser, new[]{ "Lid", "Username", "CountryCode", "IsUsernameDeleted", "PnLearnState" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.Account.Types.PnLearnState) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupParticipant), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupParticipant.Parser, new[]{ "UserJID", "Rank", "MemberLabel" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupParticipant.Types.Rank) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PastParticipant), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PastParticipant.Parser, new[]{ "UserJID", "LeaveReason", "LeaveTS" }, null, new[]{ typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PastParticipant.Types.LeaveReason) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.OmittedConversationMetadata), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.OmittedConversationMetadata.Parser, new[]{ "SnapshotID", "SnapshotTimestampMS", "BatchIndex", "BatchCount", "Complete", "Conversations" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.IdentityVerificationState), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.IdentityVerificationState.Parser, new[]{ "Verified", "ActionSeq" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Parser, new[]{ "KeyID", "RootKey", "IsCurrent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft.Parser, new[]{ "Content", "EditTimestampMS", "EditorDeviceID" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PhoneNumberToLIDMapping), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PhoneNumberToLIDMapping.Parser, new[]{ "PnJID", "LidJID" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.InlineContact), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.InlineContact.Parser, new[]{ "PnJID", "LidJID", "FullName", "FirstName", "Username" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySyncMsg), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.HistorySyncMsg.Parser, new[]{ "Message", "MsgOrderID" }, null, null, null, null),
@@ -280,7 +293,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WallpaperSettings), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WallpaperSettings.Parser, new[]{ "Filename", "Opacity", "IsGenAi" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GlobalSettings), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GlobalSettings.Parser, new[]{ "LightThemeWallpaper", "MediaVisibility", "DarkThemeWallpaper", "AutoDownloadWiFi", "AutoDownloadCellular", "AutoDownloadRoaming", "ShowIndividualNotificationsPreview", "ShowGroupNotificationsPreview", "DisappearingModeDuration", "DisappearingModeTimestamp", "AvatarUserSettings", "FontSize", "SecurityNotifications", "AutoUnarchiveChats", "VideoQualityMode", "PhotoQualityMode", "IndividualNotificationSettings", "GroupNotificationSettings", "ChatLockSettings", "ChatDbLidMigrationTimestamp" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.AutoDownloadSettings), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.AutoDownloadSettings.Parser, new[]{ "DownloadImages", "DownloadAudio", "DownloadVideo", "DownloadDocuments" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.StickerMetadata), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.StickerMetadata.Parser, new[]{ "URL", "FileSHA256", "FileEncSHA256", "MediaKey", "Mimetype", "Height", "Width", "DirectPath", "FileLength", "Weight", "LastStickerSentTS", "IsLottie", "ImageHash", "IsAvatarSticker" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.StickerMetadata), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.StickerMetadata.Parser, new[]{ "URL", "FileSHA256", "FileEncSHA256", "MediaKey", "Mimetype", "Height", "Width", "DirectPath", "FileLength", "Weight", "LastStickerSentTS", "IsLottie", "ImageHash", "IsAvatarSticker", "Audio" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PastParticipants), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.PastParticipants.Parser, new[]{ "GroupJID", "PastParticipants_" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.AvatarUserSettings), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.AvatarUserSettings.Parser, new[]{ "FBID", "Password" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebProtobufsHistorySync.NotificationSettings), global::Whatsmeow.Proto.WAWebProtobufsHistorySync.NotificationSettings.Parser, new[]{ "MessageVibrate", "MessagePopup", "MessageLight", "LowPriorityNotifications", "ReactionsMuted", "CallVibrate" }, null, null, null, null)
@@ -365,6 +378,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       favoriteStickers_ = other.favoriteStickers_.Clone();
       omittedConversationMetadata_ = other.omittedConversationMetadata_ != null ? other.omittedConversationMetadata_.Clone() : null;
       omittedConversationMetadataSnapshotID_ = other.omittedConversationMetadataSnapshotID_;
+      spieKey_ = other.spieKey_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -800,6 +814,32 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       omittedConversationMetadataSnapshotID_ = null;
     }
 
+    /// <summary>Field number for the "spieKey" field.</summary>
+    public const int SpieKeyFieldNumber = 27;
+    private readonly static pb::ByteString SpieKeyDefaultValue = pb::ByteString.Empty;
+
+    private pb::ByteString spieKey_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString SpieKey {
+      get { return spieKey_ ?? SpieKeyDefaultValue; }
+      set {
+        spieKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "spieKey" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSpieKey {
+      get { return spieKey_ != null; }
+    }
+    /// <summary>Clears the value of the "spieKey" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSpieKey() {
+      spieKey_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -838,6 +878,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       if(!favoriteStickers_.Equals(other.favoriteStickers_)) return false;
       if (!object.Equals(OmittedConversationMetadata, other.OmittedConversationMetadata)) return false;
       if (OmittedConversationMetadataSnapshotID != other.OmittedConversationMetadataSnapshotID) return false;
+      if (SpieKey != other.SpieKey) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -868,6 +909,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       hash ^= favoriteStickers_.GetHashCode();
       if (omittedConversationMetadata_ != null) hash ^= OmittedConversationMetadata.GetHashCode();
       if (HasOmittedConversationMetadataSnapshotID) hash ^= OmittedConversationMetadataSnapshotID.GetHashCode();
+      if (HasSpieKey) hash ^= SpieKey.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -948,6 +990,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(210, 1);
         output.WriteString(OmittedConversationMetadataSnapshotID);
       }
+      if (HasSpieKey) {
+        output.WriteRawTag(218, 1);
+        output.WriteBytes(SpieKey);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1020,6 +1066,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(210, 1);
         output.WriteString(OmittedConversationMetadataSnapshotID);
       }
+      if (HasSpieKey) {
+        output.WriteRawTag(218, 1);
+        output.WriteBytes(SpieKey);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1078,6 +1128,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (HasOmittedConversationMetadataSnapshotID) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(OmittedConversationMetadataSnapshotID);
+      }
+      if (HasSpieKey) {
+        size += 2 + pb::CodedOutputStream.ComputeBytesSize(SpieKey);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1145,6 +1198,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (other.HasOmittedConversationMetadataSnapshotID) {
         OmittedConversationMetadataSnapshotID = other.OmittedConversationMetadataSnapshotID;
+      }
+      if (other.HasSpieKey) {
+        SpieKey = other.SpieKey;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1263,6 +1319,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             OmittedConversationMetadataSnapshotID = input.ReadString();
             break;
           }
+          case 218: {
+            SpieKey = input.ReadBytes();
+            break;
+          }
         }
       }
     #endif
@@ -1378,6 +1438,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
           }
           case 210: {
             OmittedConversationMetadataSnapshotID = input.ReadString();
+            break;
+          }
+          case 218: {
+            SpieKey = input.ReadBytes();
             break;
           }
         }
@@ -1519,6 +1583,8 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       isWorkGroup_ = other.isWorkGroup_;
       nonE2EeType_ = other.nonE2EeType_;
       contactAccountEncryptionAttestationType_ = other.contactAccountEncryptionAttestationType_;
+      unreadReplyToMyMessageCount_ = other.unreadReplyToMyMessageCount_;
+      draft_ = other.draft_ != null ? other.draft_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3265,6 +3331,45 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       _hasBits1 &= ~2048;
     }
 
+    /// <summary>Field number for the "unreadReplyToMyMessageCount" field.</summary>
+    public const int UnreadReplyToMyMessageCountFieldNumber = 70;
+    private readonly static uint UnreadReplyToMyMessageCountDefaultValue = 0;
+
+    private uint unreadReplyToMyMessageCount_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public uint UnreadReplyToMyMessageCount {
+      get { if ((_hasBits1 & 4096) != 0) { return unreadReplyToMyMessageCount_; } else { return UnreadReplyToMyMessageCountDefaultValue; } }
+      set {
+        _hasBits1 |= 4096;
+        unreadReplyToMyMessageCount_ = value;
+      }
+    }
+    /// <summary>Gets whether the "unreadReplyToMyMessageCount" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasUnreadReplyToMyMessageCount {
+      get { return (_hasBits1 & 4096) != 0; }
+    }
+    /// <summary>Clears the value of the "unreadReplyToMyMessageCount" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearUnreadReplyToMyMessageCount() {
+      _hasBits1 &= ~4096;
+    }
+
+    /// <summary>Field number for the "draft" field.</summary>
+    public const int DraftFieldNumber = 71;
+    private global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft draft_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft Draft {
+      get { return draft_; }
+      set {
+        draft_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3349,6 +3454,8 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       if (IsWorkGroup != other.IsWorkGroup) return false;
       if (NonE2EeType != other.NonE2EeType) return false;
       if (ContactAccountEncryptionAttestationType != other.ContactAccountEncryptionAttestationType) return false;
+      if (UnreadReplyToMyMessageCount != other.UnreadReplyToMyMessageCount) return false;
+      if (!object.Equals(Draft, other.Draft)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3425,6 +3532,8 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       if (HasIsWorkGroup) hash ^= IsWorkGroup.GetHashCode();
       if (HasNonE2EeType) hash ^= NonE2EeType.GetHashCode();
       if (HasContactAccountEncryptionAttestationType) hash ^= ContactAccountEncryptionAttestationType.GetHashCode();
+      if (HasUnreadReplyToMyMessageCount) hash ^= UnreadReplyToMyMessageCount.GetHashCode();
+      if (draft_ != null) hash ^= Draft.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3710,6 +3819,14 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(168, 4);
         output.WriteEnum((int) ContactAccountEncryptionAttestationType);
       }
+      if (HasUnreadReplyToMyMessageCount) {
+        output.WriteRawTag(176, 4);
+        output.WriteUInt32(UnreadReplyToMyMessageCount);
+      }
+      if (draft_ != null) {
+        output.WriteRawTag(186, 4);
+        output.WriteMessage(Draft);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3987,6 +4104,14 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(168, 4);
         output.WriteEnum((int) ContactAccountEncryptionAttestationType);
       }
+      if (HasUnreadReplyToMyMessageCount) {
+        output.WriteRawTag(176, 4);
+        output.WriteUInt32(UnreadReplyToMyMessageCount);
+      }
+      if (draft_ != null) {
+        output.WriteRawTag(186, 4);
+        output.WriteMessage(Draft);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4197,6 +4322,12 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (HasContactAccountEncryptionAttestationType) {
         size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) ContactAccountEncryptionAttestationType);
+      }
+      if (HasUnreadReplyToMyMessageCount) {
+        size += 2 + pb::CodedOutputStream.ComputeUInt32Size(UnreadReplyToMyMessageCount);
+      }
+      if (draft_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Draft);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -4422,6 +4553,15 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (other.HasContactAccountEncryptionAttestationType) {
         ContactAccountEncryptionAttestationType = other.ContactAccountEncryptionAttestationType;
+      }
+      if (other.HasUnreadReplyToMyMessageCount) {
+        UnreadReplyToMyMessageCount = other.UnreadReplyToMyMessageCount;
+      }
+      if (other.draft_ != null) {
+        if (draft_ == null) {
+          Draft = new global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft();
+        }
+        Draft.MergeFrom(other.Draft);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4728,6 +4868,17 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
           }
           case 552: {
             ContactAccountEncryptionAttestationType = (global::Whatsmeow.Proto.WAWebProtobufsAea.NonE2EEAttestation.Types.AccountType) input.ReadEnum();
+            break;
+          }
+          case 560: {
+            UnreadReplyToMyMessageCount = input.ReadUInt32();
+            break;
+          }
+          case 570: {
+            if (draft_ == null) {
+              Draft = new global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft();
+            }
+            input.ReadMessage(Draft);
             break;
           }
         }
@@ -5037,6 +5188,17 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             ContactAccountEncryptionAttestationType = (global::Whatsmeow.Proto.WAWebProtobufsAea.NonE2EEAttestation.Types.AccountType) input.ReadEnum();
             break;
           }
+          case 560: {
+            UnreadReplyToMyMessageCount = input.ReadUInt32();
+            break;
+          }
+          case 570: {
+            if (draft_ == null) {
+              Draft = new global::Whatsmeow.Proto.WAWebProtobufsHistorySync.ConversationDraft();
+            }
+            input.ReadMessage(Draft);
+            break;
+          }
         }
       }
     }
@@ -5067,6 +5229,441 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
   }
 
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GroupRootKey : pb::IMessage<GroupRootKey>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GroupRootKey> _parser = new pb::MessageParser<GroupRootKey>(() => new GroupRootKey());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GroupRootKey> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[2]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GroupRootKey() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GroupRootKey(GroupRootKey other) : this() {
+      _hasBits0 = other._hasBits0;
+      keyID_ = other.keyID_;
+      rootKey_ = other.rootKey_;
+      isCurrent_ = other.isCurrent_;
+      createdTimestampMS_ = other.createdTimestampMS_;
+      keySource_ = other.keySource_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GroupRootKey Clone() {
+      return new GroupRootKey(this);
+    }
+
+    /// <summary>Field number for the "keyID" field.</summary>
+    public const int KeyIDFieldNumber = 1;
+    private readonly static string KeyIDDefaultValue = "";
+
+    private string keyID_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string KeyID {
+      get { return keyID_ ?? KeyIDDefaultValue; }
+      set {
+        keyID_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "keyID" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasKeyID {
+      get { return keyID_ != null; }
+    }
+    /// <summary>Clears the value of the "keyID" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearKeyID() {
+      keyID_ = null;
+    }
+
+    /// <summary>Field number for the "rootKey" field.</summary>
+    public const int RootKeyFieldNumber = 2;
+    private readonly static pb::ByteString RootKeyDefaultValue = pb::ByteString.Empty;
+
+    private pb::ByteString rootKey_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString RootKey {
+      get { return rootKey_ ?? RootKeyDefaultValue; }
+      set {
+        rootKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "rootKey" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasRootKey {
+      get { return rootKey_ != null; }
+    }
+    /// <summary>Clears the value of the "rootKey" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearRootKey() {
+      rootKey_ = null;
+    }
+
+    /// <summary>Field number for the "isCurrent" field.</summary>
+    public const int IsCurrentFieldNumber = 3;
+    private readonly static bool IsCurrentDefaultValue = false;
+
+    private bool isCurrent_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IsCurrent {
+      get { if ((_hasBits0 & 1) != 0) { return isCurrent_; } else { return IsCurrentDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        isCurrent_ = value;
+      }
+    }
+    /// <summary>Gets whether the "isCurrent" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasIsCurrent {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "isCurrent" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIsCurrent() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "createdTimestampMS" field.</summary>
+    public const int CreatedTimestampMSFieldNumber = 4;
+    private readonly static long CreatedTimestampMSDefaultValue = 0L;
+
+    private long createdTimestampMS_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long CreatedTimestampMS {
+      get { if ((_hasBits0 & 2) != 0) { return createdTimestampMS_; } else { return CreatedTimestampMSDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        createdTimestampMS_ = value;
+      }
+    }
+    /// <summary>Gets whether the "createdTimestampMS" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCreatedTimestampMS {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "createdTimestampMS" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCreatedTimestampMS() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "keySource" field.</summary>
+    public const int KeySourceFieldNumber = 5;
+    private readonly static global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource KeySourceDefaultValue = global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource.Unknown;
+
+    private global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource keySource_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource KeySource {
+      get { if ((_hasBits0 & 4) != 0) { return keySource_; } else { return KeySourceDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        keySource_ = value;
+      }
+    }
+    /// <summary>Gets whether the "keySource" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasKeySource {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "keySource" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearKeySource() {
+      _hasBits0 &= ~4;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GroupRootKey);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GroupRootKey other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (KeyID != other.KeyID) return false;
+      if (RootKey != other.RootKey) return false;
+      if (IsCurrent != other.IsCurrent) return false;
+      if (CreatedTimestampMS != other.CreatedTimestampMS) return false;
+      if (KeySource != other.KeySource) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasKeyID) hash ^= KeyID.GetHashCode();
+      if (HasRootKey) hash ^= RootKey.GetHashCode();
+      if (HasIsCurrent) hash ^= IsCurrent.GetHashCode();
+      if (HasCreatedTimestampMS) hash ^= CreatedTimestampMS.GetHashCode();
+      if (HasKeySource) hash ^= KeySource.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasKeyID) {
+        output.WriteRawTag(10);
+        output.WriteString(KeyID);
+      }
+      if (HasRootKey) {
+        output.WriteRawTag(18);
+        output.WriteBytes(RootKey);
+      }
+      if (HasIsCurrent) {
+        output.WriteRawTag(24);
+        output.WriteBool(IsCurrent);
+      }
+      if (HasCreatedTimestampMS) {
+        output.WriteRawTag(32);
+        output.WriteInt64(CreatedTimestampMS);
+      }
+      if (HasKeySource) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) KeySource);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasKeyID) {
+        output.WriteRawTag(10);
+        output.WriteString(KeyID);
+      }
+      if (HasRootKey) {
+        output.WriteRawTag(18);
+        output.WriteBytes(RootKey);
+      }
+      if (HasIsCurrent) {
+        output.WriteRawTag(24);
+        output.WriteBool(IsCurrent);
+      }
+      if (HasCreatedTimestampMS) {
+        output.WriteRawTag(32);
+        output.WriteInt64(CreatedTimestampMS);
+      }
+      if (HasKeySource) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) KeySource);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasKeyID) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(KeyID);
+      }
+      if (HasRootKey) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(RootKey);
+      }
+      if (HasIsCurrent) {
+        size += 1 + 1;
+      }
+      if (HasCreatedTimestampMS) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(CreatedTimestampMS);
+      }
+      if (HasKeySource) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) KeySource);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GroupRootKey other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasKeyID) {
+        KeyID = other.KeyID;
+      }
+      if (other.HasRootKey) {
+        RootKey = other.RootKey;
+      }
+      if (other.HasIsCurrent) {
+        IsCurrent = other.IsCurrent;
+      }
+      if (other.HasCreatedTimestampMS) {
+        CreatedTimestampMS = other.CreatedTimestampMS;
+      }
+      if (other.HasKeySource) {
+        KeySource = other.KeySource;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            KeyID = input.ReadString();
+            break;
+          }
+          case 18: {
+            RootKey = input.ReadBytes();
+            break;
+          }
+          case 24: {
+            IsCurrent = input.ReadBool();
+            break;
+          }
+          case 32: {
+            CreatedTimestampMS = input.ReadInt64();
+            break;
+          }
+          case 40: {
+            KeySource = (global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            KeyID = input.ReadString();
+            break;
+          }
+          case 18: {
+            RootKey = input.ReadBytes();
+            break;
+          }
+          case 24: {
+            IsCurrent = input.ReadBool();
+            break;
+          }
+          case 32: {
+            CreatedTimestampMS = input.ReadInt64();
+            break;
+          }
+          case 40: {
+            KeySource = (global::Whatsmeow.Proto.WAWebProtobufsHistorySync.GroupRootKey.Types.KeySource) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the GroupRootKey message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      public enum KeySource {
+        [pbr::OriginalName("UNKNOWN")] Unknown = 0,
+        [pbr::OriginalName("TRUSTED")] Trusted = 1,
+        [pbr::OriginalName("MEMBER")] Member = 2,
+      }
+
+    }
+    #endregion
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Account : pb::IMessage<Account>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5082,7 +5679,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[2]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5516,7 +6113,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[4]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5842,7 +6439,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[5]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6173,7 +6770,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6621,7 +7218,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6873,22 +7470,22 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
   }
 
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class GroupRootKey : pb::IMessage<GroupRootKey>
+  public sealed partial class ConversationDraft : pb::IMessage<ConversationDraft>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
   #endif
   {
-    private static readonly pb::MessageParser<GroupRootKey> _parser = new pb::MessageParser<GroupRootKey>(() => new GroupRootKey());
+    private static readonly pb::MessageParser<ConversationDraft> _parser = new pb::MessageParser<ConversationDraft>(() => new ConversationDraft());
     private pb::UnknownFieldSet _unknownFields;
     private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<GroupRootKey> Parser { get { return _parser; } }
+    public static pb::MessageParser<ConversationDraft> Parser { get { return _parser; } }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6899,7 +7496,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public GroupRootKey() {
+    public ConversationDraft() {
       OnConstruction();
     }
 
@@ -6907,117 +7504,104 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public GroupRootKey(GroupRootKey other) : this() {
+    public ConversationDraft(ConversationDraft other) : this() {
       _hasBits0 = other._hasBits0;
-      keyID_ = other.keyID_;
-      rootKey_ = other.rootKey_;
-      isCurrent_ = other.isCurrent_;
+      content_ = other.content_ != null ? other.content_.Clone() : null;
+      editTimestampMS_ = other.editTimestampMS_;
+      editorDeviceID_ = other.editorDeviceID_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public GroupRootKey Clone() {
-      return new GroupRootKey(this);
+    public ConversationDraft Clone() {
+      return new ConversationDraft(this);
     }
 
-    /// <summary>Field number for the "keyID" field.</summary>
-    public const int KeyIDFieldNumber = 1;
-    private readonly static string KeyIDDefaultValue = "";
-
-    private string keyID_;
+    /// <summary>Field number for the "content" field.</summary>
+    public const int ContentFieldNumber = 1;
+    private global::Whatsmeow.Proto.WAWebProtobufsE2E.Message content_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public string KeyID {
-      get { return keyID_ ?? KeyIDDefaultValue; }
+    public global::Whatsmeow.Proto.WAWebProtobufsE2E.Message Content {
+      get { return content_; }
       set {
-        keyID_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        content_ = value;
       }
     }
-    /// <summary>Gets whether the "keyID" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasKeyID {
-      get { return keyID_ != null; }
-    }
-    /// <summary>Clears the value of the "keyID" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearKeyID() {
-      keyID_ = null;
-    }
 
-    /// <summary>Field number for the "rootKey" field.</summary>
-    public const int RootKeyFieldNumber = 2;
-    private readonly static pb::ByteString RootKeyDefaultValue = pb::ByteString.Empty;
+    /// <summary>Field number for the "editTimestampMS" field.</summary>
+    public const int EditTimestampMSFieldNumber = 2;
+    private readonly static long EditTimestampMSDefaultValue = 0L;
 
-    private pb::ByteString rootKey_;
+    private long editTimestampMS_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pb::ByteString RootKey {
-      get { return rootKey_ ?? RootKeyDefaultValue; }
-      set {
-        rootKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-    /// <summary>Gets whether the "rootKey" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasRootKey {
-      get { return rootKey_ != null; }
-    }
-    /// <summary>Clears the value of the "rootKey" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearRootKey() {
-      rootKey_ = null;
-    }
-
-    /// <summary>Field number for the "isCurrent" field.</summary>
-    public const int IsCurrentFieldNumber = 3;
-    private readonly static bool IsCurrentDefaultValue = false;
-
-    private bool isCurrent_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool IsCurrent {
-      get { if ((_hasBits0 & 1) != 0) { return isCurrent_; } else { return IsCurrentDefaultValue; } }
+    public long EditTimestampMS {
+      get { if ((_hasBits0 & 1) != 0) { return editTimestampMS_; } else { return EditTimestampMSDefaultValue; } }
       set {
         _hasBits0 |= 1;
-        isCurrent_ = value;
+        editTimestampMS_ = value;
       }
     }
-    /// <summary>Gets whether the "isCurrent" field is set</summary>
+    /// <summary>Gets whether the "editTimestampMS" field is set</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasIsCurrent {
+    public bool HasEditTimestampMS {
       get { return (_hasBits0 & 1) != 0; }
     }
-    /// <summary>Clears the value of the "isCurrent" field</summary>
+    /// <summary>Clears the value of the "editTimestampMS" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearIsCurrent() {
+    public void ClearEditTimestampMS() {
       _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "editorDeviceID" field.</summary>
+    public const int EditorDeviceIDFieldNumber = 3;
+    private readonly static uint EditorDeviceIDDefaultValue = 0;
+
+    private uint editorDeviceID_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public uint EditorDeviceID {
+      get { if ((_hasBits0 & 2) != 0) { return editorDeviceID_; } else { return EditorDeviceIDDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        editorDeviceID_ = value;
+      }
+    }
+    /// <summary>Gets whether the "editorDeviceID" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasEditorDeviceID {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "editorDeviceID" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEditorDeviceID() {
+      _hasBits0 &= ~2;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
-      return Equals(other as GroupRootKey);
+      return Equals(other as ConversationDraft);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(GroupRootKey other) {
+    public bool Equals(ConversationDraft other) {
       if (ReferenceEquals(other, null)) {
         return false;
       }
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if (KeyID != other.KeyID) return false;
-      if (RootKey != other.RootKey) return false;
-      if (IsCurrent != other.IsCurrent) return false;
+      if (!object.Equals(Content, other.Content)) return false;
+      if (EditTimestampMS != other.EditTimestampMS) return false;
+      if (EditorDeviceID != other.EditorDeviceID) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -7025,9 +7609,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (HasKeyID) hash ^= KeyID.GetHashCode();
-      if (HasRootKey) hash ^= RootKey.GetHashCode();
-      if (HasIsCurrent) hash ^= IsCurrent.GetHashCode();
+      if (content_ != null) hash ^= Content.GetHashCode();
+      if (HasEditTimestampMS) hash ^= EditTimestampMS.GetHashCode();
+      if (HasEditorDeviceID) hash ^= EditorDeviceID.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -7046,17 +7630,17 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (HasKeyID) {
+      if (content_ != null) {
         output.WriteRawTag(10);
-        output.WriteString(KeyID);
+        output.WriteMessage(Content);
       }
-      if (HasRootKey) {
-        output.WriteRawTag(18);
-        output.WriteBytes(RootKey);
+      if (HasEditTimestampMS) {
+        output.WriteRawTag(16);
+        output.WriteInt64(EditTimestampMS);
       }
-      if (HasIsCurrent) {
+      if (HasEditorDeviceID) {
         output.WriteRawTag(24);
-        output.WriteBool(IsCurrent);
+        output.WriteUInt32(EditorDeviceID);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -7068,17 +7652,17 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (HasKeyID) {
+      if (content_ != null) {
         output.WriteRawTag(10);
-        output.WriteString(KeyID);
+        output.WriteMessage(Content);
       }
-      if (HasRootKey) {
-        output.WriteRawTag(18);
-        output.WriteBytes(RootKey);
+      if (HasEditTimestampMS) {
+        output.WriteRawTag(16);
+        output.WriteInt64(EditTimestampMS);
       }
-      if (HasIsCurrent) {
+      if (HasEditorDeviceID) {
         output.WriteRawTag(24);
-        output.WriteBool(IsCurrent);
+        output.WriteUInt32(EditorDeviceID);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -7090,14 +7674,14 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (HasKeyID) {
-        size += 1 + pb::CodedOutputStream.ComputeStringSize(KeyID);
+      if (content_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Content);
       }
-      if (HasRootKey) {
-        size += 1 + pb::CodedOutputStream.ComputeBytesSize(RootKey);
+      if (HasEditTimestampMS) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(EditTimestampMS);
       }
-      if (HasIsCurrent) {
-        size += 1 + 1;
+      if (HasEditorDeviceID) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(EditorDeviceID);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -7107,18 +7691,21 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(GroupRootKey other) {
+    public void MergeFrom(ConversationDraft other) {
       if (other == null) {
         return;
       }
-      if (other.HasKeyID) {
-        KeyID = other.KeyID;
+      if (other.content_ != null) {
+        if (content_ == null) {
+          Content = new global::Whatsmeow.Proto.WAWebProtobufsE2E.Message();
+        }
+        Content.MergeFrom(other.Content);
       }
-      if (other.HasRootKey) {
-        RootKey = other.RootKey;
+      if (other.HasEditTimestampMS) {
+        EditTimestampMS = other.EditTimestampMS;
       }
-      if (other.HasIsCurrent) {
-        IsCurrent = other.IsCurrent;
+      if (other.HasEditorDeviceID) {
+        EditorDeviceID = other.EditorDeviceID;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -7140,15 +7727,18 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
-            KeyID = input.ReadString();
+            if (content_ == null) {
+              Content = new global::Whatsmeow.Proto.WAWebProtobufsE2E.Message();
+            }
+            input.ReadMessage(Content);
             break;
           }
-          case 18: {
-            RootKey = input.ReadBytes();
+          case 16: {
+            EditTimestampMS = input.ReadInt64();
             break;
           }
           case 24: {
-            IsCurrent = input.ReadBool();
+            EditorDeviceID = input.ReadUInt32();
             break;
           }
         }
@@ -7171,15 +7761,18 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
           case 10: {
-            KeyID = input.ReadString();
+            if (content_ == null) {
+              Content = new global::Whatsmeow.Proto.WAWebProtobufsE2E.Message();
+            }
+            input.ReadMessage(Content);
             break;
           }
-          case 18: {
-            RootKey = input.ReadBytes();
+          case 16: {
+            EditTimestampMS = input.ReadInt64();
             break;
           }
           case 24: {
-            IsCurrent = input.ReadBool();
+            EditorDeviceID = input.ReadUInt32();
             break;
           }
         }
@@ -7204,7 +7797,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7467,7 +8060,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7884,7 +8477,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8144,7 +8737,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8408,7 +9001,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8726,7 +9319,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9875,7 +10468,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10246,7 +10839,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10281,6 +10874,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       isLottie_ = other.isLottie_;
       imageHash_ = other.imageHash_;
       isAvatarSticker_ = other.isAvatarSticker_;
+      audio_ = other.audio_ != null ? other.audio_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -10661,6 +11255,18 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       _hasBits0 &= ~64;
     }
 
+    /// <summary>Field number for the "audio" field.</summary>
+    public const int AudioFieldNumber = 15;
+    private global::Whatsmeow.Proto.WAWebProtobufSyncAction.StickerAudio audio_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Whatsmeow.Proto.WAWebProtobufSyncAction.StickerAudio Audio {
+      get { return audio_; }
+      set {
+        audio_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -10690,6 +11296,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       if (IsLottie != other.IsLottie) return false;
       if (ImageHash != other.ImageHash) return false;
       if (IsAvatarSticker != other.IsAvatarSticker) return false;
+      if (!object.Equals(Audio, other.Audio)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -10711,6 +11318,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       if (HasIsLottie) hash ^= IsLottie.GetHashCode();
       if (HasImageHash) hash ^= ImageHash.GetHashCode();
       if (HasIsAvatarSticker) hash ^= IsAvatarSticker.GetHashCode();
+      if (audio_ != null) hash ^= Audio.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -10785,6 +11393,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(112);
         output.WriteBool(IsAvatarSticker);
       }
+      if (audio_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(Audio);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -10851,6 +11463,10 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
         output.WriteRawTag(112);
         output.WriteBool(IsAvatarSticker);
       }
+      if (audio_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(Audio);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -10902,6 +11518,9 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (HasIsAvatarSticker) {
         size += 1 + 1;
+      }
+      if (audio_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Audio);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -10956,6 +11575,12 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
       }
       if (other.HasIsAvatarSticker) {
         IsAvatarSticker = other.IsAvatarSticker;
+      }
+      if (other.audio_ != null) {
+        if (audio_ == null) {
+          Audio = new global::Whatsmeow.Proto.WAWebProtobufSyncAction.StickerAudio();
+        }
+        Audio.MergeFrom(other.Audio);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -11030,6 +11655,13 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
           }
           case 112: {
             IsAvatarSticker = input.ReadBool();
+            break;
+          }
+          case 122: {
+            if (audio_ == null) {
+              Audio = new global::Whatsmeow.Proto.WAWebProtobufSyncAction.StickerAudio();
+            }
+            input.ReadMessage(Audio);
             break;
           }
         }
@@ -11107,6 +11739,13 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
             IsAvatarSticker = input.ReadBool();
             break;
           }
+          case 122: {
+            if (audio_ == null) {
+              Audio = new global::Whatsmeow.Proto.WAWebProtobufSyncAction.StickerAudio();
+            }
+            input.ReadMessage(Audio);
+            break;
+          }
         }
       }
     }
@@ -11129,7 +11768,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11367,7 +12006,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11631,7 +12270,7 @@ namespace Whatsmeow.Proto.WAWebProtobufsHistorySync {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Whatsmeow.Proto.WAWebProtobufsHistorySync.WAWebProtobufsHistorySyncReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

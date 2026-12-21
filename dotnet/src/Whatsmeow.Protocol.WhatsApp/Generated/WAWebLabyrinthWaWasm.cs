@@ -236,65 +236,68 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
             "dGl2ZUVwb2NoSUQYBiACKARSDWFjdGl2ZUVwb2NoSUQijQEKGlByZXBhcmVB",
             "ZGRQZWVyRGV2aWNlT3V0cHV0Ek0KB3N1Y2Nlc3MYASABKAsyMS5XQVdlYkxh",
             "YnlyaW50aFdhV2FzbS5QcmVwYXJlQWRkUGVlckRldmljZVN1Y2Nlc3NIAFIH",
-            "c3VjY2VzcxIWCgVlcnJvchgCIAEoCUgAUgVlcnJvckIICgZyZXN1bHQixgEK",
+            "c3VjY2VzcxIWCgVlcnJvchgCIAEoCUgAUgVlcnJvckIICgZyZXN1bHQi5gIK",
             "G1ByZXBhcmVBZGRQZWVyRGV2aWNlU3VjY2VzcxJLCgllbnJvbG1lbnQYASAC",
             "KAsyLS5XQVdlYkxhYnlyaW50aFdhV2FzbS5QcmVwYXJlQWRkRGV2aWNlU3Vj",
             "Y2Vzc1IJZW5yb2xtZW50EiIKDHNlcnZlckRhdGFJRBgCIAIoBFIMc2VydmVy",
             "RGF0YUlEEjYKFmNvbXBhbmlvbkRldmljZUJpbmRpbmcYAyACKAxSFmNvbXBh",
-            "bmlvbkRldmljZUJpbmRpbmciIwohQ29tcGFuaW9uVGVzdE1lc3NhZ2VUaHJl",
-            "YWRJZElucHV0Ip0BCiJDb21wYW5pb25UZXN0TWVzc2FnZVRocmVhZElkT3V0",
-            "cHV0ElUKB3N1Y2Nlc3MYASABKAsyOS5XQVdlYkxhYnlyaW50aFdhV2FzbS5D",
-            "b21wYW5pb25UZXN0TWVzc2FnZVRocmVhZElkU3VjY2Vzc0gAUgdzdWNjZXNz",
-            "EhYKBWVycm9yGAIgASgJSABSBWVycm9yQggKBnJlc3VsdCJBCiNDb21wYW5p",
-            "b25UZXN0TWVzc2FnZVRocmVhZElkU3VjY2VzcxIaCgh0aHJlYWRJRBgBIAIo",
-            "CVIIdGhyZWFkSUQiPgoeUGFyc2VDb21wYW5pb25UZXN0TWVzc2FnZUlucHV0",
-            "EhwKCXBsYWludGV4dBgBIAIoDFIJcGxhaW50ZXh0IpcBCh9QYXJzZUNvbXBh",
-            "bmlvblRlc3RNZXNzYWdlT3V0cHV0ElIKB3N1Y2Nlc3MYASABKAsyNi5XQVdl",
-            "YkxhYnlyaW50aFdhV2FzbS5QYXJzZUNvbXBhbmlvblRlc3RNZXNzYWdlU3Vj",
-            "Y2Vzc0gAUgdzdWNjZXNzEhYKBWVycm9yGAIgASgJSABSBWVycm9yQggKBnJl",
-            "c3VsdCJECiBQYXJzZUNvbXBhbmlvblRlc3RNZXNzYWdlU3VjY2VzcxIgCgtj",
-            "cmVhdGVkQXRNUxgBIAIoBFILY3JlYXRlZEF0TVMitAwKEkxhYnlyaW50aFdh",
-            "Q29tbWFuZBJXChFjcmVhdGVCYWNrdXBJbnB1dBgBIAEoCzInLldBV2ViTGFi",
-            "eXJpbnRoV2FXYXNtLkNyZWF0ZUJhY2t1cElucHV0SABSEWNyZWF0ZUJhY2t1",
-            "cElucHV0El0KE2VuY3J5cHRNZXNzYWdlSW5wdXQYAiABKAsyKS5XQVdlYkxh",
-            "YnlyaW50aFdhV2FzbS5FbmNyeXB0TWVzc2FnZUlucHV0SABSE2VuY3J5cHRN",
-            "ZXNzYWdlSW5wdXQSXQoTZGVjcnlwdE1lc3NhZ2VJbnB1dBgDIAEoCzIpLldB",
-            "V2ViTGFieXJpbnRoV2FXYXNtLkRlY3J5cHRNZXNzYWdlSW5wdXRIAFITZGVj",
-            "cnlwdE1lc3NhZ2VJbnB1dBJUChBvcmZUaHJlYWRJRElucHV0GAQgASgLMiYu",
-            "V0FXZWJMYWJ5cmludGhXYVdhc20uT3JmVGhyZWFkSWRJbnB1dEgAUhBvcmZU",
-            "aHJlYWRJRElucHV0EmMKFWRlcml2ZU1lc3NhZ2VLZXlJbnB1dBgFIAEoCzIr",
-            "LldBV2ViTGFieXJpbnRoV2FXYXNtLkRlcml2ZU1lc3NhZ2VLZXlJbnB1dEgA",
-            "UhVkZXJpdmVNZXNzYWdlS2V5SW5wdXQSVAoQcm90YXRlRXBvY2hJbnB1dBgG",
-            "IAEoCzImLldBV2ViTGFieXJpbnRoV2FXYXNtLlJvdGF0ZUVwb2NoSW5wdXRI",
-            "AFIQcm90YXRlRXBvY2hJbnB1dBJyChpkZXJpdmVWaXJ0dWFsRGV2aWNlSURJ",
-            "bnB1dBgHIAEoCzIwLldBV2ViTGFieXJpbnRoV2FXYXNtLkRlcml2ZVZpcnR1",
-            "YWxEZXZpY2VJZElucHV0SABSGmRlcml2ZVZpcnR1YWxEZXZpY2VJRElucHV0",
-            "EmMKFXByZXBhcmVBZGREZXZpY2VJbnB1dBgIIAEoCzIrLldBV2ViTGFieXJp",
-            "bnRoV2FXYXNtLlByZXBhcmVBZGREZXZpY2VJbnB1dEgAUhVwcmVwYXJlQWRk",
-            "RGV2aWNlSW5wdXQSdQobY29tcHV0ZUNsaWVudFNlYWxUb2tlbklucHV0GAkg",
-            "ASgLMjEuV0FXZWJMYWJ5cmludGhXYVdhc20uQ29tcHV0ZUNsaWVudFNlYWxU",
-            "b2tlbklucHV0SABSG2NvbXB1dGVDbGllbnRTZWFsVG9rZW5JbnB1dBJpChdv",
-            "cGVuU2VhbGVkVGhyZWFkSURJbnB1dBgKIAEoCzItLldBV2ViTGFieXJpbnRo",
-            "V2FXYXNtLk9wZW5TZWFsZWRUaHJlYWRJZElucHV0SABSF29wZW5TZWFsZWRU",
-            "aHJlYWRJRElucHV0ElcKEWRlcml2ZUVwb2Noc0lucHV0GAsgASgLMicuV0FX",
-            "ZWJMYWJ5cmludGhXYVdhc20uRGVyaXZlRXBvY2hzSW5wdXRIAFIRZGVyaXZl",
-            "RXBvY2hzSW5wdXQSVwoRc2VhbFRocmVhZElESW5wdXQYDCABKAsyJy5XQVdl",
-            "YkxhYnlyaW50aFdhV2FzbS5TZWFsVGhyZWFkSWRJbnB1dEgAUhFzZWFsVGhy",
-            "ZWFkSURJbnB1dBJvChlwcmVwYXJlQWRkUGVlckRldmljZUlucHV0GA0gASgL",
-            "Mi8uV0FXZWJMYWJ5cmludGhXYVdhc20uUHJlcGFyZUFkZFBlZXJEZXZpY2VJ",
-            "bnB1dEgAUhlwcmVwYXJlQWRkUGVlckRldmljZUlucHV0EocBCiFjb21wYW5p",
-            "b25UZXN0TWVzc2FnZVRocmVhZElESW5wdXQYDiABKAsyNy5XQVdlYkxhYnly",
-            "aW50aFdhV2FzbS5Db21wYW5pb25UZXN0TWVzc2FnZVRocmVhZElkSW5wdXRI",
-            "AFIhY29tcGFuaW9uVGVzdE1lc3NhZ2VUaHJlYWRJRElucHV0En4KHnBhcnNl",
-            "Q29tcGFuaW9uVGVzdE1lc3NhZ2VJbnB1dBgPIAEoCzI0LldBV2ViTGFieXJp",
-            "bnRoV2FXYXNtLlBhcnNlQ29tcGFuaW9uVGVzdE1lc3NhZ2VJbnB1dEgAUh5w",
-            "YXJzZUNvbXBhbmlvblRlc3RNZXNzYWdlSW5wdXRCDgoMY29tbWFuZElucHV0",
-            "QuUBChhjb20uV0FXZWJMYWJ5cmludGhXYVdhc21CGVdBV2ViTGFieXJpbnRo",
-            "V2FXYXNtUHJvdG9QAVouZ28ubWF1LmZpL3doYXRzbWVvdy9wcm90by93YVdl",
-            "YkxhYnlyaW50aFdhV2FzbaICA1dYWKoCJFdoYXRzbWVvdy5Qcm90by5XQVdl",
-            "YkxhYnlyaW50aFdhV2FzbcoCFFdBV2ViTGFieXJpbnRoV2FXYXNt4gIgV0FX",
-            "ZWJMYWJ5cmludGhXYVdhc21cR1BCTWV0YWRhdGHqAhRXQVdlYkxhYnlyaW50",
-            "aFdhV2FzbQ=="));
+            "bmlvbkRldmljZUJpbmRpbmcSKgoQaGlzdG9yeVN0YXJ0VGltZRgEIAEoBFIQ",
+            "aGlzdG9yeVN0YXJ0VGltZRIwChNpZGVudGl0eUJpbmRpbmdCbG9iGAUgASgM",
+            "UhNpZGVudGl0eUJpbmRpbmdCbG9iEkAKG2JpbmRpbmdTaWdCeUxhYnlyaW50",
+            "aERldmljZRgGIAEoDFIbYmluZGluZ1NpZ0J5TGFieXJpbnRoRGV2aWNlIiMK",
+            "IUNvbXBhbmlvblRlc3RNZXNzYWdlVGhyZWFkSWRJbnB1dCKdAQoiQ29tcGFu",
+            "aW9uVGVzdE1lc3NhZ2VUaHJlYWRJZE91dHB1dBJVCgdzdWNjZXNzGAEgASgL",
+            "MjkuV0FXZWJMYWJ5cmludGhXYVdhc20uQ29tcGFuaW9uVGVzdE1lc3NhZ2VU",
+            "aHJlYWRJZFN1Y2Nlc3NIAFIHc3VjY2VzcxIWCgVlcnJvchgCIAEoCUgAUgVl",
+            "cnJvckIICgZyZXN1bHQiQQojQ29tcGFuaW9uVGVzdE1lc3NhZ2VUaHJlYWRJ",
+            "ZFN1Y2Nlc3MSGgoIdGhyZWFkSUQYASACKAlSCHRocmVhZElEIj4KHlBhcnNl",
+            "Q29tcGFuaW9uVGVzdE1lc3NhZ2VJbnB1dBIcCglwbGFpbnRleHQYASACKAxS",
+            "CXBsYWludGV4dCKXAQofUGFyc2VDb21wYW5pb25UZXN0TWVzc2FnZU91dHB1",
+            "dBJSCgdzdWNjZXNzGAEgASgLMjYuV0FXZWJMYWJ5cmludGhXYVdhc20uUGFy",
+            "c2VDb21wYW5pb25UZXN0TWVzc2FnZVN1Y2Nlc3NIAFIHc3VjY2VzcxIWCgVl",
+            "cnJvchgCIAEoCUgAUgVlcnJvckIICgZyZXN1bHQiRAogUGFyc2VDb21wYW5p",
+            "b25UZXN0TWVzc2FnZVN1Y2Nlc3MSIAoLY3JlYXRlZEF0TVMYASACKARSC2Ny",
+            "ZWF0ZWRBdE1TIrQMChJMYWJ5cmludGhXYUNvbW1hbmQSVwoRY3JlYXRlQmFj",
+            "a3VwSW5wdXQYASABKAsyJy5XQVdlYkxhYnlyaW50aFdhV2FzbS5DcmVhdGVC",
+            "YWNrdXBJbnB1dEgAUhFjcmVhdGVCYWNrdXBJbnB1dBJdChNlbmNyeXB0TWVz",
+            "c2FnZUlucHV0GAIgASgLMikuV0FXZWJMYWJ5cmludGhXYVdhc20uRW5jcnlw",
+            "dE1lc3NhZ2VJbnB1dEgAUhNlbmNyeXB0TWVzc2FnZUlucHV0El0KE2RlY3J5",
+            "cHRNZXNzYWdlSW5wdXQYAyABKAsyKS5XQVdlYkxhYnlyaW50aFdhV2FzbS5E",
+            "ZWNyeXB0TWVzc2FnZUlucHV0SABSE2RlY3J5cHRNZXNzYWdlSW5wdXQSVAoQ",
+            "b3JmVGhyZWFkSURJbnB1dBgEIAEoCzImLldBV2ViTGFieXJpbnRoV2FXYXNt",
+            "Lk9yZlRocmVhZElkSW5wdXRIAFIQb3JmVGhyZWFkSURJbnB1dBJjChVkZXJp",
+            "dmVNZXNzYWdlS2V5SW5wdXQYBSABKAsyKy5XQVdlYkxhYnlyaW50aFdhV2Fz",
+            "bS5EZXJpdmVNZXNzYWdlS2V5SW5wdXRIAFIVZGVyaXZlTWVzc2FnZUtleUlu",
+            "cHV0ElQKEHJvdGF0ZUVwb2NoSW5wdXQYBiABKAsyJi5XQVdlYkxhYnlyaW50",
+            "aFdhV2FzbS5Sb3RhdGVFcG9jaElucHV0SABSEHJvdGF0ZUVwb2NoSW5wdXQS",
+            "cgoaZGVyaXZlVmlydHVhbERldmljZUlESW5wdXQYByABKAsyMC5XQVdlYkxh",
+            "YnlyaW50aFdhV2FzbS5EZXJpdmVWaXJ0dWFsRGV2aWNlSWRJbnB1dEgAUhpk",
+            "ZXJpdmVWaXJ0dWFsRGV2aWNlSURJbnB1dBJjChVwcmVwYXJlQWRkRGV2aWNl",
+            "SW5wdXQYCCABKAsyKy5XQVdlYkxhYnlyaW50aFdhV2FzbS5QcmVwYXJlQWRk",
+            "RGV2aWNlSW5wdXRIAFIVcHJlcGFyZUFkZERldmljZUlucHV0EnUKG2NvbXB1",
+            "dGVDbGllbnRTZWFsVG9rZW5JbnB1dBgJIAEoCzIxLldBV2ViTGFieXJpbnRo",
+            "V2FXYXNtLkNvbXB1dGVDbGllbnRTZWFsVG9rZW5JbnB1dEgAUhtjb21wdXRl",
+            "Q2xpZW50U2VhbFRva2VuSW5wdXQSaQoXb3BlblNlYWxlZFRocmVhZElESW5w",
+            "dXQYCiABKAsyLS5XQVdlYkxhYnlyaW50aFdhV2FzbS5PcGVuU2VhbGVkVGhy",
+            "ZWFkSWRJbnB1dEgAUhdvcGVuU2VhbGVkVGhyZWFkSURJbnB1dBJXChFkZXJp",
+            "dmVFcG9jaHNJbnB1dBgLIAEoCzInLldBV2ViTGFieXJpbnRoV2FXYXNtLkRl",
+            "cml2ZUVwb2Noc0lucHV0SABSEWRlcml2ZUVwb2Noc0lucHV0ElcKEXNlYWxU",
+            "aHJlYWRJRElucHV0GAwgASgLMicuV0FXZWJMYWJ5cmludGhXYVdhc20uU2Vh",
+            "bFRocmVhZElkSW5wdXRIAFIRc2VhbFRocmVhZElESW5wdXQSbwoZcHJlcGFy",
+            "ZUFkZFBlZXJEZXZpY2VJbnB1dBgNIAEoCzIvLldBV2ViTGFieXJpbnRoV2FX",
+            "YXNtLlByZXBhcmVBZGRQZWVyRGV2aWNlSW5wdXRIAFIZcHJlcGFyZUFkZFBl",
+            "ZXJEZXZpY2VJbnB1dBKHAQohY29tcGFuaW9uVGVzdE1lc3NhZ2VUaHJlYWRJ",
+            "RElucHV0GA4gASgLMjcuV0FXZWJMYWJ5cmludGhXYVdhc20uQ29tcGFuaW9u",
+            "VGVzdE1lc3NhZ2VUaHJlYWRJZElucHV0SABSIWNvbXBhbmlvblRlc3RNZXNz",
+            "YWdlVGhyZWFkSURJbnB1dBJ+Ch5wYXJzZUNvbXBhbmlvblRlc3RNZXNzYWdl",
+            "SW5wdXQYDyABKAsyNC5XQVdlYkxhYnlyaW50aFdhV2FzbS5QYXJzZUNvbXBh",
+            "bmlvblRlc3RNZXNzYWdlSW5wdXRIAFIecGFyc2VDb21wYW5pb25UZXN0TWVz",
+            "c2FnZUlucHV0Qg4KDGNvbW1hbmRJbnB1dELlAQoYY29tLldBV2ViTGFieXJp",
+            "bnRoV2FXYXNtQhlXQVdlYkxhYnlyaW50aFdhV2FzbVByb3RvUAFaLmdvLm1h",
+            "dS5maS93aGF0c21lb3cvcHJvdG8vd2FXZWJMYWJ5cmludGhXYVdhc22iAgNX",
+            "WFiqAiRXaGF0c21lb3cuUHJvdG8uV0FXZWJMYWJ5cmludGhXYVdhc23KAhRX",
+            "QVdlYkxhYnlyaW50aFdhV2FzbeICIFdBV2ViTGFieXJpbnRoV2FXYXNtXEdQ",
+            "Qk1ldGFkYXRh6gIUV0FXZWJMYWJ5cmludGhXYVdhc20="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -349,7 +352,7 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.DeriveEpochsSuccess), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.DeriveEpochsSuccess.Parser, new[]{ "Epochs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceInput), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceInput.Parser, new[]{ "AdvSecret", "SealedPayload", "BackupID", "UserID", "CompanionIdentityPub", "ActiveEpochID" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceOutput), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceOutput.Parser, new[]{ "Success", "Error" }, new[]{ "Result" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceSuccess), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceSuccess.Parser, new[]{ "Enrolment", "ServerDataID", "CompanionDeviceBinding" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceSuccess), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.PrepareAddPeerDeviceSuccess.Parser, new[]{ "Enrolment", "ServerDataID", "CompanionDeviceBinding", "HistoryStartTime", "IdentityBindingBlob", "BindingSigByLabyrinthDevice" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdInput), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdInput.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdOutput), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdOutput.Parser, new[]{ "Success", "Error" }, new[]{ "Result" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdSuccess), global::Whatsmeow.Proto.WAWebLabyrinthWaWasm.CompanionTestMessageThreadIdSuccess.Parser, new[]{ "ThreadID" }, null, null, null, null),
@@ -17766,6 +17769,9 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       enrolment_ = other.enrolment_ != null ? other.enrolment_.Clone() : null;
       serverDataID_ = other.serverDataID_;
       companionDeviceBinding_ = other.companionDeviceBinding_;
+      historyStartTime_ = other.historyStartTime_;
+      identityBindingBlob_ = other.identityBindingBlob_;
+      bindingSigByLabyrinthDevice_ = other.bindingSigByLabyrinthDevice_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -17840,6 +17846,85 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       companionDeviceBinding_ = null;
     }
 
+    /// <summary>Field number for the "historyStartTime" field.</summary>
+    public const int HistoryStartTimeFieldNumber = 4;
+    private readonly static ulong HistoryStartTimeDefaultValue = 0UL;
+
+    private ulong historyStartTime_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ulong HistoryStartTime {
+      get { if ((_hasBits0 & 2) != 0) { return historyStartTime_; } else { return HistoryStartTimeDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        historyStartTime_ = value;
+      }
+    }
+    /// <summary>Gets whether the "historyStartTime" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasHistoryStartTime {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "historyStartTime" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearHistoryStartTime() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "identityBindingBlob" field.</summary>
+    public const int IdentityBindingBlobFieldNumber = 5;
+    private readonly static pb::ByteString IdentityBindingBlobDefaultValue = pb::ByteString.Empty;
+
+    private pb::ByteString identityBindingBlob_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString IdentityBindingBlob {
+      get { return identityBindingBlob_ ?? IdentityBindingBlobDefaultValue; }
+      set {
+        identityBindingBlob_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "identityBindingBlob" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasIdentityBindingBlob {
+      get { return identityBindingBlob_ != null; }
+    }
+    /// <summary>Clears the value of the "identityBindingBlob" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIdentityBindingBlob() {
+      identityBindingBlob_ = null;
+    }
+
+    /// <summary>Field number for the "bindingSigByLabyrinthDevice" field.</summary>
+    public const int BindingSigByLabyrinthDeviceFieldNumber = 6;
+    private readonly static pb::ByteString BindingSigByLabyrinthDeviceDefaultValue = pb::ByteString.Empty;
+
+    private pb::ByteString bindingSigByLabyrinthDevice_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString BindingSigByLabyrinthDevice {
+      get { return bindingSigByLabyrinthDevice_ ?? BindingSigByLabyrinthDeviceDefaultValue; }
+      set {
+        bindingSigByLabyrinthDevice_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "bindingSigByLabyrinthDevice" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBindingSigByLabyrinthDevice {
+      get { return bindingSigByLabyrinthDevice_ != null; }
+    }
+    /// <summary>Clears the value of the "bindingSigByLabyrinthDevice" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBindingSigByLabyrinthDevice() {
+      bindingSigByLabyrinthDevice_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -17858,6 +17943,9 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       if (!object.Equals(Enrolment, other.Enrolment)) return false;
       if (ServerDataID != other.ServerDataID) return false;
       if (CompanionDeviceBinding != other.CompanionDeviceBinding) return false;
+      if (HistoryStartTime != other.HistoryStartTime) return false;
+      if (IdentityBindingBlob != other.IdentityBindingBlob) return false;
+      if (BindingSigByLabyrinthDevice != other.BindingSigByLabyrinthDevice) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -17868,6 +17956,9 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       if (enrolment_ != null) hash ^= Enrolment.GetHashCode();
       if (HasServerDataID) hash ^= ServerDataID.GetHashCode();
       if (HasCompanionDeviceBinding) hash ^= CompanionDeviceBinding.GetHashCode();
+      if (HasHistoryStartTime) hash ^= HistoryStartTime.GetHashCode();
+      if (HasIdentityBindingBlob) hash ^= IdentityBindingBlob.GetHashCode();
+      if (HasBindingSigByLabyrinthDevice) hash ^= BindingSigByLabyrinthDevice.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -17898,6 +17989,18 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
         output.WriteRawTag(26);
         output.WriteBytes(CompanionDeviceBinding);
       }
+      if (HasHistoryStartTime) {
+        output.WriteRawTag(32);
+        output.WriteUInt64(HistoryStartTime);
+      }
+      if (HasIdentityBindingBlob) {
+        output.WriteRawTag(42);
+        output.WriteBytes(IdentityBindingBlob);
+      }
+      if (HasBindingSigByLabyrinthDevice) {
+        output.WriteRawTag(50);
+        output.WriteBytes(BindingSigByLabyrinthDevice);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -17920,6 +18023,18 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
         output.WriteRawTag(26);
         output.WriteBytes(CompanionDeviceBinding);
       }
+      if (HasHistoryStartTime) {
+        output.WriteRawTag(32);
+        output.WriteUInt64(HistoryStartTime);
+      }
+      if (HasIdentityBindingBlob) {
+        output.WriteRawTag(42);
+        output.WriteBytes(IdentityBindingBlob);
+      }
+      if (HasBindingSigByLabyrinthDevice) {
+        output.WriteRawTag(50);
+        output.WriteBytes(BindingSigByLabyrinthDevice);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -17938,6 +18053,15 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       }
       if (HasCompanionDeviceBinding) {
         size += 1 + pb::CodedOutputStream.ComputeBytesSize(CompanionDeviceBinding);
+      }
+      if (HasHistoryStartTime) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt64Size(HistoryStartTime);
+      }
+      if (HasIdentityBindingBlob) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(IdentityBindingBlob);
+      }
+      if (HasBindingSigByLabyrinthDevice) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(BindingSigByLabyrinthDevice);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -17962,6 +18086,15 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
       }
       if (other.HasCompanionDeviceBinding) {
         CompanionDeviceBinding = other.CompanionDeviceBinding;
+      }
+      if (other.HasHistoryStartTime) {
+        HistoryStartTime = other.HistoryStartTime;
+      }
+      if (other.HasIdentityBindingBlob) {
+        IdentityBindingBlob = other.IdentityBindingBlob;
+      }
+      if (other.HasBindingSigByLabyrinthDevice) {
+        BindingSigByLabyrinthDevice = other.BindingSigByLabyrinthDevice;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -17997,6 +18130,18 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
             CompanionDeviceBinding = input.ReadBytes();
             break;
           }
+          case 32: {
+            HistoryStartTime = input.ReadUInt64();
+            break;
+          }
+          case 42: {
+            IdentityBindingBlob = input.ReadBytes();
+            break;
+          }
+          case 50: {
+            BindingSigByLabyrinthDevice = input.ReadBytes();
+            break;
+          }
         }
       }
     #endif
@@ -18029,6 +18174,18 @@ namespace Whatsmeow.Proto.WAWebLabyrinthWaWasm {
           }
           case 26: {
             CompanionDeviceBinding = input.ReadBytes();
+            break;
+          }
+          case 32: {
+            HistoryStartTime = input.ReadUInt64();
+            break;
+          }
+          case 42: {
+            IdentityBindingBlob = input.ReadBytes();
+            break;
+          }
+          case 50: {
+            BindingSigByLabyrinthDevice = input.ReadBytes();
             break;
           }
         }
