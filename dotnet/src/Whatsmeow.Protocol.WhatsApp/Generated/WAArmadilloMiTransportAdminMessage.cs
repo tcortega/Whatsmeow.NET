@@ -26,7 +26,7 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           string.Concat(
             "Ckt3YUFybWFkaWxsb01pVHJhbnNwb3J0QWRtaW5NZXNzYWdlL1dBQXJtYWRp",
             "bGxvTWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2UucHJvdG8SIldBQXJtYWRpbGxv",
-            "TWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2UiyW8KF01pVHJhbnNwb3J0QWRtaW5N",
+            "TWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2UioXAKF01pVHJhbnNwb3J0QWRtaW5N",
             "ZXNzYWdlEnoKEGNoYXRUaGVtZUNoYW5nZWQYASABKAsyTC5XQUFybWFkaWxs",
             "b01pVHJhbnNwb3J0QWRtaW5NZXNzYWdlLk1pVHJhbnNwb3J0QWRtaW5NZXNz",
             "YWdlLkNoYXRUaGVtZUNoYW5nZWRIAFIQY2hhdFRoZW1lQ2hhbmdlZBJ3Cg9u",
@@ -287,71 +287,73 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
             "D2lzQWxidW1DcmVhdGlvbhgEIAEoCFIPaXNBbGJ1bUNyZWF0aW9uGmAKGlht",
             "YXRNZXNzZW5nZXJRUkNvZGVTY2FubmVkEiIKDHJlY2VpdmVyTmFtZRgBIAEo",
             "CVIMcmVjZWl2ZXJOYW1lEh4KCnNlbmRlck5hbWUYAiABKAlSCnNlbmRlck5h",
-            "bWUagwEKGVhtYXRNZXNzYWdpbmdMaW1pdFNoYXJpbmcSHgoKc2VuZGVyTmFt",
+            "bWUa2wEKGVhtYXRNZXNzYWdpbmdMaW1pdFNoYXJpbmcSHgoKc2VuZGVyTmFt",
             "ZRgBIAEoCVIKc2VuZGVyTmFtZRIaCghzZW5kZXJJRBgCIAEoCVIIc2VuZGVy",
             "SUQSKgoQbGltaXRTaGFyaW5nVHlwZRgDIAEoCVIQbGltaXRTaGFyaW5nVHlw",
-            "ZRr0AQoOWG1hdE1hZ2ljV29yZHMSLAoRbmV3TWFnaWNXb3JkQ291bnQYASAB",
-            "KANSEW5ld01hZ2ljV29yZENvdW50EjQKFXJlbW92ZWRNYWdpY1dvcmRDb3Vu",
-            "dBgCIAEoA1IVcmVtb3ZlZE1hZ2ljV29yZENvdW50EhwKCW1hZ2ljV29yZBgD",
-            "IAEoCVIJbWFnaWNXb3JkEiAKC2Vtb2ppRWZmZWN0GAQgASgJUgtlbW9qaUVm",
-            "ZmVjdBIgCgtpc0FsbEVkaXRlZBgFIAEoCFILaXNBbGxFZGl0ZWQSHAoJdGhl",
-            "bWVOYW1lGAYgASgJUgl0aGVtZU5hbWUa3wUKC1htYXRMaW5rQ1RBEjYKFmxp",
-            "bmtDdGFYbWF0UHJpbWFyeVRleHQYASABKAlSFmxpbmtDdGFYbWF0UHJpbWFy",
-            "eVRleHQSLgoSbGlua0N0YVhtYXRDdGFUZXh0GAIgASgJUhJsaW5rQ3RhWG1h",
-            "dEN0YVRleHQSLAoRbGlua0N0YVhtYXRDdGFVUkwYAyABKAlSEWxpbmtDdGFY",
-            "bWF0Q3RhVVJMEjIKFGxpbmtDdGFYbWF0Q3RhSW9zVVJMGAQgASgJUhRsaW5r",
-            "Q3RhWG1hdEN0YUlvc1VSTBIeCgphbmRyb2lkVXJpGAUgASgJUgphbmRyb2lk",
-            "VXJpEhoKCGFzeW5jVVJMGAYgASgJUghhc3luY1VSTBIkCg13d3dJc0FzeW5j",
-            "VVJMGAcgASgIUg13d3dJc0FzeW5jVVJMEiIKDG1zaXRlRW5hYmxlZBgIIAEo",
-            "CFIMbXNpdGVFbmFibGVkEiwKEWhpZGVVcmlJbkZhbGxiYWNrGAkgASgIUhFo",
-            "aWRlVXJpSW5GYWxsYmFjaxI2ChZzaG93Q29uZmlybWF0aW9uRGlhbG9nGAog",
-            "ASgIUhZzaG93Q29uZmlybWF0aW9uRGlhbG9nEiIKDGdyYXBoUGF5bG9hZBgL",
-            "IAEoCVIMZ3JhcGhQYXlsb2FkEiYKDmlkZW50aWZpZXJOYW1lGAwgASgJUg5p",
-            "ZGVudGlmaWVyTmFtZRIaCgh0aHJlYWRJRBgNIAEoCVIIdGhyZWFkSUQSLAoR",
-            "aGlkZUN0YUluRmFsbGJhY2sYDiABKAhSEWhpZGVDdGFJbkZhbGxiYWNrEkIK",
-            "HGN0eEFkQ29udmVyc2F0aW9uU3RhcnRlckluZm8YDyABKAlSHGN0eEFkQ29u",
-            "dmVyc2F0aW9uU3RhcnRlckluZm8SFgoGZmJtVXJpGBAgASgJUgZmYm1VcmkS",
-            "KAoPaW5pdGlhdG9yVXNlcklEGBEgASgJUg9pbml0aWF0b3JVc2VySUQaqwEK",
-            "K1htYXRJbnN0YW50R2FtZUVuY3J5cHRlZER5bmFtaWNDdXN0b21VcGRhdGUS",
-            "HgoKc2VuZGVyTmFtZRgBIAEoCVIKc2VuZGVyTmFtZRJAChttdXRlTWFuYWdl",
-            "bWVudEFkbWluVGV4dFR5cGUYAiABKAlSG211dGVNYW5hZ2VtZW50QWRtaW5U",
-            "ZXh0VHlwZRIaCghnYW1lTmFtZRgDIAEoCVIIZ2FtZU5hbWUatwEKI1htYXRG",
-            "cmllbmRSZXF1ZXN0Q29uZmlybWVkRW5jcnlwdGVkEiQKDW90aGVyVXNlck5h",
-            "bWUYASABKAlSDW90aGVyVXNlck5hbWUSJgoOaXNUdXJuT25Db2hvcnQYAiAB",
-            "KAlSDmlzVHVybk9uQ29ob3J0EkIKHHVzZXJXaG9BY2NlcHRlZEZyaWVuZFJl",
-            "cXVlc3QYAyABKAlSHHVzZXJXaG9BY2NlcHRlZEZyaWVuZFJlcXVlc3QauwIK",
-            "F1htYXREaXNhcHBlYXJpbmdTZXR0aW5nEjgKF2Rpc2FwcGVhcmluZ1NldHRp",
-            "bmdUaW1lGAEgASgDUhdkaXNhcHBlYXJpbmdTZXR0aW5nVGltZRI+ChpvbGRE",
-            "aXNhcHBlYXJpbmdTZXR0aW5nVGltZRgCIAEoA1Iab2xkRGlzYXBwZWFyaW5n",
-            "U2V0dGluZ1RpbWUSQgocZGlzYXBwZWFyaW5nU2V0dGluZ0FjdG9yRmJpZBgD",
-            "IAEoA1IcZGlzYXBwZWFyaW5nU2V0dGluZ0FjdG9yRmJpZBIwChNuZXdFcGhl",
-            "bWVyYWxpdHlUeXBlGAQgASgDUhNuZXdFcGhlbWVyYWxpdHlUeXBlEjAKE29s",
-            "ZEVwaGVtZXJhbGl0eVR5cGUYBSABKANSE29sZEVwaGVtZXJhbGl0eVR5cGUa",
-            "wgEKGkRpc2FwcGVhcmluZ1NldHRpbmdDaGFuZ2VkEk4KImRpc2FwcGVhcmlu",
-            "Z1NldHRpbmdEdXJhdGlvblNlY29uZHMYASABKAVSImRpc2FwcGVhcmluZ1Nl",
-            "dHRpbmdEdXJhdGlvblNlY29uZHMSVAolb2xkRGlzYXBwZWFyaW5nU2V0dGlu",
-            "Z0R1cmF0aW9uU2Vjb25kcxgCIAEoBVIlb2xkRGlzYXBwZWFyaW5nU2V0dGlu",
-            "Z0R1cmF0aW9uU2Vjb25kcxotCgtJY29uQ2hhbmdlZBIeCgp0aHJlYWRJY29u",
-            "GAEgASgJUgp0aHJlYWRJY29uGs4BCgdMaW5rQ3RhEnwKDnVrT3NhQWRtaW5U",
-            "ZXh0GAEgASgLMlIuV0FBcm1hZGlsbG9NaVRyYW5zcG9ydEFkbWluTWVzc2Fn",
-            "ZS5NaVRyYW5zcG9ydEFkbWluTWVzc2FnZS5MaW5rQ3RhLlVrT3NhQWRtaW5U",
-            "ZXh0SABSDnVrT3NhQWRtaW5UZXh0GjoKDlVrT3NhQWRtaW5UZXh0EigKD2lu",
-            "aXRpYXRvclVzZXJJRBgCIAEoCVIPaW5pdGlhdG9yVXNlcklEQgkKB2NvbnRl",
-            "bnQaNAoUUXVpY2tSZWFjdGlvbkNoYW5nZWQSHAoJZW1vamlOYW1lGAEgASgJ",
-            "UgllbW9qaU5hbWUaMAoQR3JvdXBOYW1lQ2hhbmdlZBIcCglncm91cE5hbWUY",
-            "ASABKAlSCWdyb3VwTmFtZRpRCg9OaWNrbmFtZUNoYW5nZWQSIgoMdGFyZ2V0",
-            "VXNlcklEGAEgASgJUgx0YXJnZXRVc2VySUQSGgoIbmlja25hbWUYAiABKAlS",
-            "CG5pY2tuYW1lGm4KEENoYXRUaGVtZUNoYW5nZWQSHAoJdGhlbWVOYW1lGAEg",
-            "ASgJUgl0aGVtZU5hbWUSHgoKdGhlbWVFbW9qaRgCIAEoCVIKdGhlbWVFbW9q",
-            "aRIcCgl0aGVtZVR5cGUYAyABKAVSCXRoZW1lVHlwZUIJCgdjb250ZW50QscC",
-            "CiZjb20uV0FBcm1hZGlsbG9NaVRyYW5zcG9ydEFkbWluTWVzc2FnZUInV0FB",
-            "cm1hZGlsbG9NaVRyYW5zcG9ydEFkbWluTWVzc2FnZVByb3RvUAFaPGdvLm1h",
-            "dS5maS93aGF0c21lb3cvcHJvdG8vd2FBcm1hZGlsbG9NaVRyYW5zcG9ydEFk",
-            "bWluTWVzc2FnZaICA1dYWKoCMldoYXRzbWVvdy5Qcm90by5XQUFybWFkaWxs",
-            "b01pVHJhbnNwb3J0QWRtaW5NZXNzYWdlygIiV0FBcm1hZGlsbG9NaVRyYW5z",
-            "cG9ydEFkbWluTWVzc2FnZeICLldBQXJtYWRpbGxvTWlUcmFuc3BvcnRBZG1p",
-            "bk1lc3NhZ2VcR1BCTWV0YWRhdGHqAiJXQUFybWFkaWxsb01pVHJhbnNwb3J0",
-            "QWRtaW5NZXNzYWdl"));
+            "ZRIiCgxzaGFyaW5nTGV2ZWwYBCABKAlSDHNoYXJpbmdMZXZlbBIyChRwcmV2",
+            "aW91c1NoYXJpbmdMZXZlbBgFIAEoCVIUcHJldmlvdXNTaGFyaW5nTGV2ZWwa",
+            "9AEKDlhtYXRNYWdpY1dvcmRzEiwKEW5ld01hZ2ljV29yZENvdW50GAEgASgD",
+            "UhFuZXdNYWdpY1dvcmRDb3VudBI0ChVyZW1vdmVkTWFnaWNXb3JkQ291bnQY",
+            "AiABKANSFXJlbW92ZWRNYWdpY1dvcmRDb3VudBIcCgltYWdpY1dvcmQYAyAB",
+            "KAlSCW1hZ2ljV29yZBIgCgtlbW9qaUVmZmVjdBgEIAEoCVILZW1vamlFZmZl",
+            "Y3QSIAoLaXNBbGxFZGl0ZWQYBSABKAhSC2lzQWxsRWRpdGVkEhwKCXRoZW1l",
+            "TmFtZRgGIAEoCVIJdGhlbWVOYW1lGt8FCgtYbWF0TGlua0NUQRI2ChZsaW5r",
+            "Q3RhWG1hdFByaW1hcnlUZXh0GAEgASgJUhZsaW5rQ3RhWG1hdFByaW1hcnlU",
+            "ZXh0Ei4KEmxpbmtDdGFYbWF0Q3RhVGV4dBgCIAEoCVISbGlua0N0YVhtYXRD",
+            "dGFUZXh0EiwKEWxpbmtDdGFYbWF0Q3RhVVJMGAMgASgJUhFsaW5rQ3RhWG1h",
+            "dEN0YVVSTBIyChRsaW5rQ3RhWG1hdEN0YUlvc1VSTBgEIAEoCVIUbGlua0N0",
+            "YVhtYXRDdGFJb3NVUkwSHgoKYW5kcm9pZFVyaRgFIAEoCVIKYW5kcm9pZFVy",
+            "aRIaCghhc3luY1VSTBgGIAEoCVIIYXN5bmNVUkwSJAoNd3d3SXNBc3luY1VS",
+            "TBgHIAEoCFINd3d3SXNBc3luY1VSTBIiCgxtc2l0ZUVuYWJsZWQYCCABKAhS",
+            "DG1zaXRlRW5hYmxlZBIsChFoaWRlVXJpSW5GYWxsYmFjaxgJIAEoCFIRaGlk",
+            "ZVVyaUluRmFsbGJhY2sSNgoWc2hvd0NvbmZpcm1hdGlvbkRpYWxvZxgKIAEo",
+            "CFIWc2hvd0NvbmZpcm1hdGlvbkRpYWxvZxIiCgxncmFwaFBheWxvYWQYCyAB",
+            "KAlSDGdyYXBoUGF5bG9hZBImCg5pZGVudGlmaWVyTmFtZRgMIAEoCVIOaWRl",
+            "bnRpZmllck5hbWUSGgoIdGhyZWFkSUQYDSABKAlSCHRocmVhZElEEiwKEWhp",
+            "ZGVDdGFJbkZhbGxiYWNrGA4gASgIUhFoaWRlQ3RhSW5GYWxsYmFjaxJCChxj",
+            "dHhBZENvbnZlcnNhdGlvblN0YXJ0ZXJJbmZvGA8gASgJUhxjdHhBZENvbnZl",
+            "cnNhdGlvblN0YXJ0ZXJJbmZvEhYKBmZibVVyaRgQIAEoCVIGZmJtVXJpEigK",
+            "D2luaXRpYXRvclVzZXJJRBgRIAEoCVIPaW5pdGlhdG9yVXNlcklEGqsBCitY",
+            "bWF0SW5zdGFudEdhbWVFbmNyeXB0ZWREeW5hbWljQ3VzdG9tVXBkYXRlEh4K",
+            "CnNlbmRlck5hbWUYASABKAlSCnNlbmRlck5hbWUSQAobbXV0ZU1hbmFnZW1l",
+            "bnRBZG1pblRleHRUeXBlGAIgASgJUhttdXRlTWFuYWdlbWVudEFkbWluVGV4",
+            "dFR5cGUSGgoIZ2FtZU5hbWUYAyABKAlSCGdhbWVOYW1lGrcBCiNYbWF0RnJp",
+            "ZW5kUmVxdWVzdENvbmZpcm1lZEVuY3J5cHRlZBIkCg1vdGhlclVzZXJOYW1l",
+            "GAEgASgJUg1vdGhlclVzZXJOYW1lEiYKDmlzVHVybk9uQ29ob3J0GAIgASgJ",
+            "Ug5pc1R1cm5PbkNvaG9ydBJCChx1c2VyV2hvQWNjZXB0ZWRGcmllbmRSZXF1",
+            "ZXN0GAMgASgJUhx1c2VyV2hvQWNjZXB0ZWRGcmllbmRSZXF1ZXN0GrsCChdY",
+            "bWF0RGlzYXBwZWFyaW5nU2V0dGluZxI4ChdkaXNhcHBlYXJpbmdTZXR0aW5n",
+            "VGltZRgBIAEoA1IXZGlzYXBwZWFyaW5nU2V0dGluZ1RpbWUSPgoab2xkRGlz",
+            "YXBwZWFyaW5nU2V0dGluZ1RpbWUYAiABKANSGm9sZERpc2FwcGVhcmluZ1Nl",
+            "dHRpbmdUaW1lEkIKHGRpc2FwcGVhcmluZ1NldHRpbmdBY3RvckZiaWQYAyAB",
+            "KANSHGRpc2FwcGVhcmluZ1NldHRpbmdBY3RvckZiaWQSMAoTbmV3RXBoZW1l",
+            "cmFsaXR5VHlwZRgEIAEoA1ITbmV3RXBoZW1lcmFsaXR5VHlwZRIwChNvbGRF",
+            "cGhlbWVyYWxpdHlUeXBlGAUgASgDUhNvbGRFcGhlbWVyYWxpdHlUeXBlGsIB",
+            "ChpEaXNhcHBlYXJpbmdTZXR0aW5nQ2hhbmdlZBJOCiJkaXNhcHBlYXJpbmdT",
+            "ZXR0aW5nRHVyYXRpb25TZWNvbmRzGAEgASgFUiJkaXNhcHBlYXJpbmdTZXR0",
+            "aW5nRHVyYXRpb25TZWNvbmRzElQKJW9sZERpc2FwcGVhcmluZ1NldHRpbmdE",
+            "dXJhdGlvblNlY29uZHMYAiABKAVSJW9sZERpc2FwcGVhcmluZ1NldHRpbmdE",
+            "dXJhdGlvblNlY29uZHMaLQoLSWNvbkNoYW5nZWQSHgoKdGhyZWFkSWNvbhgB",
+            "IAEoCVIKdGhyZWFkSWNvbhrOAQoHTGlua0N0YRJ8Cg51a09zYUFkbWluVGV4",
+            "dBgBIAEoCzJSLldBQXJtYWRpbGxvTWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2Uu",
+            "TWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2UuTGlua0N0YS5Va09zYUFkbWluVGV4",
+            "dEgAUg51a09zYUFkbWluVGV4dBo6Cg5Va09zYUFkbWluVGV4dBIoCg9pbml0",
+            "aWF0b3JVc2VySUQYAiABKAlSD2luaXRpYXRvclVzZXJJREIJCgdjb250ZW50",
+            "GjQKFFF1aWNrUmVhY3Rpb25DaGFuZ2VkEhwKCWVtb2ppTmFtZRgBIAEoCVIJ",
+            "ZW1vamlOYW1lGjAKEEdyb3VwTmFtZUNoYW5nZWQSHAoJZ3JvdXBOYW1lGAEg",
+            "ASgJUglncm91cE5hbWUaUQoPTmlja25hbWVDaGFuZ2VkEiIKDHRhcmdldFVz",
+            "ZXJJRBgBIAEoCVIMdGFyZ2V0VXNlcklEEhoKCG5pY2tuYW1lGAIgASgJUghu",
+            "aWNrbmFtZRpuChBDaGF0VGhlbWVDaGFuZ2VkEhwKCXRoZW1lTmFtZRgBIAEo",
+            "CVIJdGhlbWVOYW1lEh4KCnRoZW1lRW1vamkYAiABKAlSCnRoZW1lRW1vamkS",
+            "HAoJdGhlbWVUeXBlGAMgASgFUgl0aGVtZVR5cGVCCQoHY29udGVudELHAgom",
+            "Y29tLldBQXJtYWRpbGxvTWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2VCJ1dBQXJt",
+            "YWRpbGxvTWlUcmFuc3BvcnRBZG1pbk1lc3NhZ2VQcm90b1ABWjxnby5tYXUu",
+            "Zmkvd2hhdHNtZW93L3Byb3RvL3dhQXJtYWRpbGxvTWlUcmFuc3BvcnRBZG1p",
+            "bk1lc3NhZ2WiAgNXWFiqAjJXaGF0c21lb3cuUHJvdG8uV0FBcm1hZGlsbG9N",
+            "aVRyYW5zcG9ydEFkbWluTWVzc2FnZcoCIldBQXJtYWRpbGxvTWlUcmFuc3Bv",
+            "cnRBZG1pbk1lc3NhZ2XiAi5XQUFybWFkaWxsb01pVHJhbnNwb3J0QWRtaW5N",
+            "ZXNzYWdlXEdQQk1ldGFkYXRh6gIiV0FBcm1hZGlsbG9NaVRyYW5zcG9ydEFk",
+            "bWluTWVzc2FnZQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -388,7 +390,7 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumContentRemoval), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumContentRemoval.Parser, new[]{ "SharedAlbumID", "RemovedContentMap", "RemovedContentCount", "AlbumTitle" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumContentRemoval.Types.RemovedContentTuple), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumContentRemoval.Types.RemovedContentTuple.Parser, new[]{ "Key", "Value" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumAddition), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerSharedAlbumAddition.Parser, new[]{ "SharedAlbumID", "AlbumTitle", "NumOfAttachments", "IsAlbumCreation" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerQRCodeScanned), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessengerQRCodeScanned.Parser, new[]{ "ReceiverName", "SenderName" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessagingLimitSharing), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessagingLimitSharing.Parser, new[]{ "SenderName", "SenderID", "LimitSharingType" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessagingLimitSharing), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMessagingLimitSharing.Parser, new[]{ "SenderName", "SenderID", "LimitSharingType", "SharingLevel", "PreviousSharingLevel" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMagicWords), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatMagicWords.Parser, new[]{ "NewMagicWordCount", "RemovedMagicWordCount", "MagicWord", "EmojiEffect", "IsAllEdited", "ThemeName" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatLinkCTA), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatLinkCTA.Parser, new[]{ "LinkCtaXmatPrimaryText", "LinkCtaXmatCtaText", "LinkCtaXmatCtaURL", "LinkCtaXmatCtaIosURL", "AndroidUri", "AsyncURL", "WwwIsAsyncURL", "MsiteEnabled", "HideUriInFallback", "ShowConfirmationDialog", "GraphPayload", "IdentifierName", "ThreadID", "HideCtaInFallback", "CtxAdConversationStarterInfo", "FbmUri", "InitiatorUserID" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatInstantGameEncryptedDynamicCustomUpdate), global::Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage.MiTransportAdminMessage.Types.XmatInstantGameEncryptedDynamicCustomUpdate.Parser, new[]{ "SenderName", "MuteManagementAdminTextType", "GameName" }, null, null, null, null),
@@ -12992,6 +12994,8 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           senderName_ = other.senderName_;
           senderID_ = other.senderID_;
           limitSharingType_ = other.limitSharingType_;
+          sharingLevel_ = other.sharingLevel_;
+          previousSharingLevel_ = other.previousSharingLevel_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -13079,6 +13083,58 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           limitSharingType_ = null;
         }
 
+        /// <summary>Field number for the "sharingLevel" field.</summary>
+        public const int SharingLevelFieldNumber = 4;
+        private readonly static string SharingLevelDefaultValue = "";
+
+        private string sharingLevel_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string SharingLevel {
+          get { return sharingLevel_ ?? SharingLevelDefaultValue; }
+          set {
+            sharingLevel_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+        /// <summary>Gets whether the "sharingLevel" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasSharingLevel {
+          get { return sharingLevel_ != null; }
+        }
+        /// <summary>Clears the value of the "sharingLevel" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearSharingLevel() {
+          sharingLevel_ = null;
+        }
+
+        /// <summary>Field number for the "previousSharingLevel" field.</summary>
+        public const int PreviousSharingLevelFieldNumber = 5;
+        private readonly static string PreviousSharingLevelDefaultValue = "";
+
+        private string previousSharingLevel_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string PreviousSharingLevel {
+          get { return previousSharingLevel_ ?? PreviousSharingLevelDefaultValue; }
+          set {
+            previousSharingLevel_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+        /// <summary>Gets whether the "previousSharingLevel" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasPreviousSharingLevel {
+          get { return previousSharingLevel_ != null; }
+        }
+        /// <summary>Clears the value of the "previousSharingLevel" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearPreviousSharingLevel() {
+          previousSharingLevel_ = null;
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -13097,6 +13153,8 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           if (SenderName != other.SenderName) return false;
           if (SenderID != other.SenderID) return false;
           if (LimitSharingType != other.LimitSharingType) return false;
+          if (SharingLevel != other.SharingLevel) return false;
+          if (PreviousSharingLevel != other.PreviousSharingLevel) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -13107,6 +13165,8 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           if (HasSenderName) hash ^= SenderName.GetHashCode();
           if (HasSenderID) hash ^= SenderID.GetHashCode();
           if (HasLimitSharingType) hash ^= LimitSharingType.GetHashCode();
+          if (HasSharingLevel) hash ^= SharingLevel.GetHashCode();
+          if (HasPreviousSharingLevel) hash ^= PreviousSharingLevel.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -13137,6 +13197,14 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
             output.WriteRawTag(26);
             output.WriteString(LimitSharingType);
           }
+          if (HasSharingLevel) {
+            output.WriteRawTag(34);
+            output.WriteString(SharingLevel);
+          }
+          if (HasPreviousSharingLevel) {
+            output.WriteRawTag(42);
+            output.WriteString(PreviousSharingLevel);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -13159,6 +13227,14 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
             output.WriteRawTag(26);
             output.WriteString(LimitSharingType);
           }
+          if (HasSharingLevel) {
+            output.WriteRawTag(34);
+            output.WriteString(SharingLevel);
+          }
+          if (HasPreviousSharingLevel) {
+            output.WriteRawTag(42);
+            output.WriteString(PreviousSharingLevel);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -13177,6 +13253,12 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           }
           if (HasLimitSharingType) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(LimitSharingType);
+          }
+          if (HasSharingLevel) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(SharingLevel);
+          }
+          if (HasPreviousSharingLevel) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(PreviousSharingLevel);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -13198,6 +13280,12 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
           }
           if (other.HasLimitSharingType) {
             LimitSharingType = other.LimitSharingType;
+          }
+          if (other.HasSharingLevel) {
+            SharingLevel = other.SharingLevel;
+          }
+          if (other.HasPreviousSharingLevel) {
+            PreviousSharingLevel = other.PreviousSharingLevel;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -13230,6 +13318,14 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
                 LimitSharingType = input.ReadString();
                 break;
               }
+              case 34: {
+                SharingLevel = input.ReadString();
+                break;
+              }
+              case 42: {
+                PreviousSharingLevel = input.ReadString();
+                break;
+              }
             }
           }
         #endif
@@ -13259,6 +13355,14 @@ namespace Whatsmeow.Proto.WAArmadilloMiTransportAdminMessage {
               }
               case 26: {
                 LimitSharingType = input.ReadString();
+                break;
+              }
+              case 34: {
+                SharingLevel = input.ReadString();
+                break;
+              }
+              case 42: {
+                PreviousSharingLevel = input.ReadString();
                 break;
               }
             }

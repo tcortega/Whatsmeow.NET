@@ -77,7 +77,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-github.com/coder/websocket v1.8.15 LICENSE.txt (ISC)
+github.com/coder/websocket v1.8.16 LICENSE.txt (ISC)
 ================================================================================
 Copyright (c) 2025 Coder
 
@@ -238,7 +238,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-github.com/petermattis/goid v0.0.0-20261109124353-7cfa343ad0ab LICENSE (Apache-2.0)
+github.com/petermattis/goid v0.0.0-20261216001037-62aa10022a66 LICENSE (Apache-2.0)
 ================================================================================
 Apache License
                            Version 2.0, January 2004
@@ -1262,7 +1262,7 @@ Public License instead of this License.  But first, please read
 <http://www.gnu.org/philosophy/why-not-lgpl.html>.
 
 ================================================================================
-go.mau.fi/util v0.11.1 LICENSE (MPL-2.0)
+go.mau.fi/util v0.12.0 LICENSE (MPL-2.0)
 ================================================================================
 Mozilla Public License Version 2.0
 ==================================
@@ -1639,7 +1639,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ================================================================================
-go.mau.fi/whatsmeow v0.0.0-20261130232652-189ca997a8a8 LICENSE (MPL-2.0)
+go.mau.fi/whatsmeow v0.0.0-20261222190848-64f7de68a738 LICENSE (MPL-2.0)
 ================================================================================
 Mozilla Public License Version 2.0
 ==================================
@@ -2017,7 +2017,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 
 ================================================================================
-golang.org/x/crypto v0.59.0 LICENSE (BSD-3-Clause)
+golang.org/x/crypto v0.62.0 LICENSE (BSD-3-Clause)
 ================================================================================
 Copyright 2009 The Go Authors.
 
@@ -2048,7 +2048,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-golang.org/x/crypto v0.59.0 PATENTS (LicenseRef-Google-Patents)
+golang.org/x/crypto v0.62.0 PATENTS (LicenseRef-Google-Patents)
 ================================================================================
 Additional IP Rights Grant (Patents)
 
@@ -2074,7 +2074,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 
 ================================================================================
-golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 LICENSE (BSD-3-Clause)
+golang.org/x/exp v0.0.0-20261214193729-c46b427933ef LICENSE (BSD-3-Clause)
 ================================================================================
 Copyright 2009 The Go Authors.
 
@@ -2105,7 +2105,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 PATENTS (LicenseRef-Google-Patents)
+golang.org/x/exp v0.0.0-20261214193729-c46b427933ef PATENTS (LicenseRef-Google-Patents)
 ================================================================================
 Additional IP Rights Grant (Patents)
 
@@ -2131,7 +2131,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 
 ================================================================================
-golang.org/x/net v0.62.0 LICENSE (BSD-3-Clause)
+golang.org/x/net v0.65.0 LICENSE (BSD-3-Clause)
 ================================================================================
 Copyright 2009 The Go Authors.
 
@@ -2162,7 +2162,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-golang.org/x/net v0.62.0 PATENTS (LicenseRef-Google-Patents)
+golang.org/x/net v0.65.0 PATENTS (LicenseRef-Google-Patents)
 ================================================================================
 Additional IP Rights Grant (Patents)
 
@@ -2245,7 +2245,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 
 ================================================================================
-golang.org/x/sys v0.50.0 LICENSE (BSD-3-Clause)
+golang.org/x/sys v0.51.0 LICENSE (BSD-3-Clause)
 ================================================================================
 Copyright 2009 The Go Authors.
 
@@ -2276,7 +2276,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-golang.org/x/sys v0.50.0 PATENTS (LicenseRef-Google-Patents)
+golang.org/x/sys v0.51.0 PATENTS (LicenseRef-Google-Patents)
 ================================================================================
 Additional IP Rights Grant (Patents)
 
@@ -2302,7 +2302,7 @@ rights granted to you under this License for this implementation of Go
 shall terminate as of the date such litigation is filed.
 
 ================================================================================
-golang.org/x/text v0.44.0 LICENSE (BSD-3-Clause)
+golang.org/x/text v0.45.0 LICENSE (BSD-3-Clause)
 ================================================================================
 Copyright 2009 The Go Authors.
 
@@ -2333,7 +2333,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-golang.org/x/text v0.44.0 PATENTS (LicenseRef-Google-Patents)
+golang.org/x/text v0.45.0 PATENTS (LicenseRef-Google-Patents)
 ================================================================================
 Additional IP Rights Grant (Patents)
 
